@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-11-28T08:14:19.842264+00:00",
+  "last_updated": "2026-11-29T07:48:05.497495+00:00",
   "articles": [
+    {
+      "id": "383b6d1640104579",
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-11-28T18:16:29+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "This week we look at prefab startup Boxabl’s struggles, Asian electricity demand, SpaceX’s “Starmind” satellite constellation, Anthropic’s internal compute use, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. Housekeeping items this week:\nOrigins of Efficiency is on a16z’s gift guide of 300 books.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-11-29T07:47:44.536339+00:00"
+    },
     {
       "id": "5ac618fc91151524",
       "title": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure",
@@ -7789,23 +7806,6 @@
       "signal": "",
       "estimated_read_minutes": 2,
       "fetched_at": "2026-09-18T04:57:45.394910+00:00"
-    },
-    {
-      "id": "8a50bbfb7ddf5e0f",
-      "title": "Meet the innovators under 35 shaping climate tech",
-      "url": "https://www.technologyreview.com/2026/09/17/1144251/innovators-shaping-climate-tech/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-17T10:00:00+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "MedTech"
-      ],
-      "excerpt": "Each year, the editorial team at MIT Technology Review puts together a list of 35 innovators under 35—a group of researchers, inventors, and other young minds worth following. The team worked on the newest edition of the list for months, and the final slate includes nine individuals from all over the world in the climate and energy category. Each one has a fascinating story and is tackling an important challenge.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-09-18T04:57:43.408089+00:00"
     }
   ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://webinars.on24.com/wileyevents/ResponsibleAI",
-    "source": "IEEE Spectrum",
-    "reason": "scrape_failed",
-    "timestamp": "2026-09-22T05:13:31.027949+00:00"
-  },
-  {
     "source": "Stellaris",
     "reason": "scrape_index_returned_no_links",
     "timestamp": "2026-09-22T05:13:39.898272+00:00"
@@ -530,5 +524,10 @@
     "source": "Stellaris",
     "reason": "scrape_index_returned_no_links",
     "timestamp": "2026-11-28T08:14:03.003144+00:00"
+  },
+  {
+    "source": "Stellaris",
+    "reason": "scrape_index_returned_no_links",
+    "timestamp": "2026-11-29T07:47:54.716538+00:00"
   }
 ]
