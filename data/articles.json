@@ -1,6 +1,192 @@
 {
-  "last_updated": "2026-11-30T08:49:22.064372+00:00",
+  "last_updated": "2026-12-01T16:24:28.295598+00:00",
   "articles": [
+    {
+      "id": "c4df7bca2a5e40b3",
+      "title": "Bengaluru Innovation Report 2026 Architecting The National Frontier Of Deep Tech Sovereign Ai And Advanced Manufacturing",
+      "url": "https://3one4capital.com/blogs/bengaluru-innovation-report-2026-architecting-the-national-frontier-of-deep-tech-sovereign-ai-and-advanced-manufacturing",
+      "source_name": "3one4 Capital",
+      "source_type": "blog",
+      "published_at": "2026-12-01T16:24:12.152847+00:00",
+      "sectors": [
+        "MedTech",
+        "Semiconductors"
+      ],
+      "excerpt": "This is the fifth edition emerging from this partnership, reflecting a decade of collaboration between the firm and Bengaluru’s tech ecosystem. Bengaluru's economic story was forged in the laboratories and workshops of the Indian Institute of Science (IISc), Hindustan Aeronautics Limited (HAL), Bharat Electronics Limited (BEL), Bharat Earth Movers Limited (BEML), and the Indian Space Research Organisation (ISRO). Generational public investments in heavy manufacturing, aerospace, and computing established a culture of technical problem-solving that continues to compound even today.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-01T16:24:12.153289+00:00"
+    },
+    {
+      "id": "8d8e31b5f74993da",
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-01T14:00:01+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a journalist.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-01T16:24:06.418016+00:00"
+    },
+    {
+      "id": "c97f1e77f5d35fce",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-11-30T13:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Provided byGreater Zurich Area\nZurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-01T16:24:05.568626+00:00"
+    },
+    {
+      "id": "1695048fac6a4b5a",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-11-30T13:10:00+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks—or whether they will remain forever obscure to us. Even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-01T16:24:05.030014+00:00"
+    },
+    {
+      "id": "869fa5709944f22b",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "In partnership withTata Communications\nEnterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-01T16:24:04.388616+00:00"
+    },
+    {
+      "id": "7796d838d1911874",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "In association withCrowdStrike\nA sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-01T16:24:03.853573+00:00"
+    },
+    {
+      "id": "6b0d891a82aca919",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-01T13:10:00+00:00",
+      "sectors": [
+        "AI Infrastructure",
+        "Quantum Computing",
+        "Cybersecurity"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually\nAfter days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks. The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-01T16:24:03.319731+00:00"
+    },
+    {
+      "id": "2e90d8a4a2f792a8",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "MedTech",
+        "Semiconductors"
+      ],
+      "excerpt": "In partnership withOutshift by Cisco\nFor decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-01T16:24:02.781602+00:00"
+    },
+    {
+      "id": "d23e9376e96e41a8",
+      "title": "What Our Super El Niño Winter Has in Store",
+      "url": "https://heatmap.news/climate/winter-el-nino",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-11-27T15:18:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "They come from some of the leading experts in the field of extreme weather — respectively: Daniel Swain, a climate scientist at the University of California Agriculture and Natural Resources; Zeke Hausfather, the climate research lead at Stripe and research scientist at Berkeley Earth; and Andrew Leising, a research oceanographer at NOAA Fisheries’ Southwest Fisheries Science Center. And as El Niño reaches its peak in the next few weeks — the National Oceanic and Atmospheric Administration’s Climate Prediction Center gives a greater than 79% chance that a strong to very strong event continues through January, February, and March 2027 — we have yet to see some of the most dramatic effects of this record-breaking phenomenon. Coastal Flooding\nWhere: The West Coast\nKing tides, Kelvin waves, coastal erosion.",
+      "signal": "",
+      "estimated_read_minutes": 11,
+      "fetched_at": "2026-12-01T16:24:01.451744+00:00"
+    },
+    {
+      "id": "d3a17cf75342475e",
+      "title": "Transcript: How to Think About Climate Giving in 2026",
+      "url": "https://heatmap.news/podcast/shift-key-164-giving-green-transcript",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-11-30T10:00:02+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Subscribe to “Shift Key” and find this episode on Apple Podcasts, Spotify, Amazon, YouTube, or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Robinson Meyer:\nHello, it’s Monday, November 30, and many people are starting to think about their end-of-year giving.",
+      "signal": "",
+      "estimated_read_minutes": 33,
+      "fetched_at": "2026-12-01T16:24:00.904219+00:00"
+    },
+    {
+      "id": "4234bf7249e7a059",
+      "title": "How to Think About Climate Giving in 2026",
+      "url": "https://heatmap.news/podcast/shift-key-164-giving-green",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-11-30T10:10:03+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Robinson Meyer:\nHello, it’s Monday, November 30, and many people are starting to think about their end-of-year giving. Giving Tuesday, the final of our commerce-themed unofficial observances here in the Anglosphere, is coming up. And on Shift Key, we have something of an annual tradition around it.",
+      "signal": "",
+      "estimated_read_minutes": 33,
+      "fetched_at": "2026-12-01T16:24:00.355464+00:00"
+    },
+    {
+      "id": "f99654c7296f9663",
+      "title": "It’s Time to Re-Regulate Our Electricity Markets",
+      "url": "https://heatmap.news/ideas/cost-of-service-regulation",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-11-30T12:32:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Robinson Meyer:\nHello, it’s Monday, November 30, and many people are starting to think about their end-of-year giving. Giving Tuesday, the final of our commerce-themed unofficial observances here in the Anglosphere, is coming up. And on Shift Key, we have something of an annual tradition around it.",
+      "signal": "",
+      "estimated_read_minutes": 33,
+      "fetched_at": "2026-12-01T16:23:59.798858+00:00"
+    },
     {
       "id": "383b6d1640104579",
       "title": "Reading List 11/28/2026",
@@ -7617,195 +7803,6 @@
       "signal": "",
       "estimated_read_minutes": 3,
       "fetched_at": "2026-09-20T05:08:42.966260+00:00"
-    },
-    {
-      "id": "bdb12dc25aa57d95",
-      "title": "Odisha Plans To Set Up A ‘Silicon Valley’ To Woo Semiconductor Companies",
-      "url": "https://inc42.com/buzz/odisha-plans-to-set-up-a-silicon-valley-to-woo-semiconductor-companies/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-09-18T13:55:09+00:00",
-      "sectors": [
-        "Semiconductors"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-09-19T04:50:34.602304+00:00"
-    },
-    {
-      "id": "03b4cec753b93d15",
-      "title": "Turning Tech Talent Into Leadership Legacy",
-      "url": "https://spectrum.ieee.org/tech-talent-into-leadership-legacy",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-18T18:00:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "It requires moving away from making decisions on your own to mentoring others, making strategic decisions for the organization, and collaborating with coworkers from different generations. The shift in mindset is known as “legacy leadership,” a philosophy whereby success is no longer measured by personal achievements but by how effectively a senior leader empowers others. To help seasoned professionals and senior experts navigate the transition, the inaugural IEEE International Leadership Conference (ILC) will provide attendees practical advice on cultivating collaborations and guiding emerging talent.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-09-19T04:50:21.568738+00:00"
-    },
-    {
-      "id": "a93848d2340a6508",
-      "title": "The specter of AI-enabled bioweapons is a wake-up call for biotech",
-      "url": "https://www.technologyreview.com/2026/09/18/1144329/the-specter-of-ai-enabled-bioweapons-is-a-wake-up-call-for-biotech/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-18T09:00:00+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "MedTech",
-        "AI Infrastructure"
-      ],
-      "excerpt": "In recent weeks, leaders of some of the biggest AI companies have warned that the very tech they are developing is dangerous. Last weekend, Anthropic CEO Dario Amodei argued that AI carries serious risk and that progress should be slowed. OpenAI CEO Sam Altman responded on X: “I agree with Dario that we need to pace the frontier.”\nThose posts came a few days after the AI researcher Jacob Coxon announced that he was leaving a role at Anthropic, charging that neither it nor OpenAI (where he had also worked) was acting responsibly.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-19T04:50:20.528082+00:00"
-    },
-    {
-      "id": "4dda8f85870cc300",
-      "title": "The Download: AI’s extinction risk and bioweapons threat",
-      "url": "https://www.technologyreview.com/2026/09/18/1142577/the-download-ai-extinction-threat-bioweapons/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-18T12:10:00+00:00",
-      "sectors": [
-        "Defence",
-        "MedTech",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Your questions, answered\nOn Wednesday, MIT Technology Review hosted a live Roundtables event that asked the question many seem to be asking right now: could AI really kill us all? But attendees had more questions than we had time to answer, so we asked senior AI editor Will Douglas Heaven and AI reporter Grace Huckins to tackle some of the best ones.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-09-19T04:50:19.860835+00:00"
-    },
-    {
-      "id": "0753bfcfc33d97b5",
-      "title": "Exclusive: Inertia Announces a New Fusion Milestone",
-      "url": "https://heatmap.news/climate-tech/inertia-fusion-energy-gain",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T12:00:07+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-09-19T04:50:18.150921+00:00"
-    },
-    {
-      "id": "0fb26aa08aa963cd",
-      "title": "Oil Prices Dip as U.S. Meets with Houthis",
-      "url": "https://heatmap.news/am/oil-trump-houthis",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T12:02:17+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-09-19T04:50:17.564405+00:00"
-    },
-    {
-      "id": "caa7fc2605aea4df",
-      "title": "Nuclear Is Cheaper Than We Think It Is",
-      "url": "https://heatmap.news/energy/nuclear-cost-ap1000",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T14:42:05+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-09-19T04:50:16.715934+00:00"
-    },
-    {
-      "id": "a4daa85ee9b2d795",
-      "title": "The Bipartisan Buddies With a Plan to Fix Transmission",
-      "url": "https://heatmap.news/politics/evans-peters-transmission",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T16:29:36+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-09-19T04:50:16.123878+00:00"
-    },
-    {
-      "id": "2995577b7d0d30ff",
-      "title": "The Case for a Data Center Dividend",
-      "url": "https://heatmap.news/plus/the-fight/qa/bitcoin-policy-institute-data-center-dividend",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T21:06:49+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 18,
-      "fetched_at": "2026-09-19T04:50:15.531741+00:00"
-    },
-    {
-      "id": "fcff6023d51bf3f4",
-      "title": "A Big Battery Relief in New York",
-      "url": "https://heatmap.news/plus/the-fight/hotspots/east-hampton-new-york-battery-fire",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-18T21:23:21+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 18,
-      "fetched_at": "2026-09-19T04:50:14.945427+00:00"
-    },
-    {
-      "id": "bad599b0f13740f9",
-      "title": "Applied Materials Commits $5 Bn To Boost India’s Semiconductor Ecosystem",
-      "url": "https://inc42.com/buzz/applied-materials-commits-5-bn-to-boost-indias-semiconductor-ecosystem/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-09-17T11:09:28+00:00",
-      "sectors": [
-        "Semiconductors"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-09-18T04:58:08.540934+00:00"
-    },
-    {
-      "id": "9b2901f8d0fe9d84",
-      "title": "Single-Phase Direct Liquid Cooling Is Proven for the Next Decade of Ultra-Dense Compute",
-      "url": "https://content.knowledgehub.wiley.com/single-phase-direct-liquid-cooling-is-proven-for-the-next-decade-of-ultra-dense-compute/",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-16T13:24:18+00:00",
-      "sectors": [
-        "AI Infrastructure",
-        "Semiconductors"
-      ],
-      "excerpt": "This White Paper provides a comprehensive overview of how single-phase direct liquid cooling manages the rising thermal demands of AI and high-performance computing, and how it compares with two-phase and immersion approaches. What you will learn about:\n- Why rising compute density has made heat the central design constraint in AI and high-performance computing, where individual processors now exceed 1,000 watts and racks dissipate more than 100 kilowatts. - How semiconductors respond to excess heat through thermal throttling, and why maintaining thermal margin supports higher performance and longer hardware life.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-09-18T04:57:45.394910+00:00"
     }
   ]
 }
