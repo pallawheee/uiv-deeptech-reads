@@ -1,6 +1,179 @@
 {
-  "last_updated": "2026-12-01T16:24:28.295598+00:00",
+  "last_updated": "2026-12-02T21:50:38.654677+00:00",
   "articles": [
+    {
+      "id": "7624f9494bead251",
+      "title": "Blog",
+      "url": "https://3one4capital.com/blog",
+      "source_name": "3one4 Capital",
+      "source_type": "blog",
+      "published_at": "2026-12-02T21:50:21.316858+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "December 1, 2026\n6 mins\nBengaluru Innovation Report 2026: Architecting the National Frontier of Deep Tech, Sovereign AI, and Advanced Manufacturing\nPranav Pai and Achuuth Karthick\nRead More\nNovember 25, 2026\n7 mins\nD2C’s Next Wave Will Be Won on Merchandising, Measurement, and Memory\nAnand Batra\nRead More\nNovember 13, 2026\n6 mins\nIt's Time To Swim Upstream in The Electronics Value Chain\nSonal Saldanha\nRead More\nNovember 12, 2026\n5 mins\nThe National Innovation Index: What India Should Measure Instead of Unicorns\nPranav Pai\nRead More\nNovember 9, 2026\n6 mins\nWhy We're Backing Neufin Energy: A Better Way for Indian Businesses to Buy Energy\nPranav Pai, Sonal Saldanha and Achuuth Karthick\nRead More\nNovember 5, 2026\n6 mins\nSystems Thinking for India's Next Decade | Shri Sanjeev Sanyal and Siddarth Pai\nAchuuth Karthick\nRead More\nNovember 3, 2026\n5 mins\nIndia's Carbon Market is Ready. Ashwini Thulsaram\nRead More\nNovember 2, 2026\n6 mins\nAce Blend Raises $9.91 Million Led by 3one4 Capital to Engineer Clinical Trust\nAchuuth Karthick\nRead More\nNovember 2, 2026\n5 mins\nBuilding the Next Industrial Era: Emergent Japan 2026 and the India-Japan Technology Corridor\nAchuuth Karthick\nRead More\nOctober 28, 2026\n5 mins\nFounder Mode Casebook: Documenting the Craft of Company Building\nAchuuth Karthick\nRead More\nOctober 26, 2026\n9 mins\nIndia's Energy Tech Transition Has Begun. Founders Will Build the National Champions That Power It.",
+      "signal": "",
+      "estimated_read_minutes": 12,
+      "fetched_at": "2026-12-02T21:50:21.317407+00:00"
+    },
+    {
+      "id": "55262ba6b813e9de",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-02T10:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate"
+      ],
+      "excerpt": "Available only for MIT Technology Review subscribers. Thursday, December 10, 2026\nAs 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead.",
+      "signal": "",
+      "estimated_read_minutes": 2,
+      "fetched_at": "2026-12-02T21:50:14.375852+00:00"
+    },
+    {
+      "id": "2aeb103a05f0a207",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-02T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China\nAfter repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred. Huang's admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China's hands.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-02T21:50:13.823366+00:00"
+    },
+    {
+      "id": "b09a78c4eeaf6008",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-02T17:01:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-02T21:50:13.232423+00:00"
+    },
+    {
+      "id": "2c7bb7f0fdd6914c",
+      "title": "Voters Overturn the World’s Last Major Nuclear Phaseouts",
+      "url": "https://heatmap.news/am/spain-nuclear-opec",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-11-30T12:39:44+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“This is a breakthrough moment and the start of a new chapter for our industry’s ability to deliver more low-cost, reliable, clean energy to all,” Heather O’Neill, the president and CEO of Advanced Energy United, said in a statement. Edith Naegele, CEO of the Independent Petroleum Association of America, said in a separate statement, “Today marks a major victory for the American people and for the independent producers who supply more than 85% of onshore oil and 90% of onshore natural gas production.”\nEnvironmental groups mostly renounced the bill’s passage, with the Union of Concerned Scientists’ CEO Gretchen Goldman calling the legislation “full of major giveaways to the fossil fuel industry,” and the League of Conservation Voters president Pete Maysmith warning that it hands “corporate project developers much more power while making it harder for states, communities, and Tribes to understand, improve or stop harmful projects.” The climate advocacy group Evergreen Action, meanwhile, applauded its passage, calling the bill “urgent and necessary to combat rising household bills and the worsening climate crisis,” while also acknowledging that it “came with real, painful tradeoffs.”\nThe bill starkly divided the Democratic caucus, with proponents arguing that its potential to unlock clean energy was worth its risks, while opponents warned against unleashing an explosion of fossil fuel projects. “This creates a level playing field for energy, and I believe on that level playing field, clean energy is going to win,” California Representative Josh Harder told me a few hours before voting in favor of the bill.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-02T21:50:10.901859+00:00"
+    },
+    {
+      "id": "57f36a5d74cb81d8",
+      "title": "The House Is Set to Vote on Permitting Reform",
+      "url": "https://heatmap.news/am/house-baaja-vote",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-01T12:47:24+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "The House of Representatives is set to vote on permitting reform\nPermitting reform is headed to the floor of the House of Representatives. Following a more than four-hour hearing on Monday, the House Committee on Rules voted 8 to 5 to approve a rule that brings the Senate-passed Bipartisan American Affordability and Jobs Act to the floor with no amendments allowed. Representative Chip Roy, a Texas Republican who sought to weaken provisions that benefit transmission developers, joined Democrats as the only GOP nay vote.",
+      "signal": "",
+      "estimated_read_minutes": 11,
+      "fetched_at": "2026-12-02T21:50:10.322213+00:00"
+    },
+    {
+      "id": "193a3cd72c28a8e0",
+      "title": "The Big Bipartisan Permitting Reform Bill Is Headed to Trump’s Desk",
+      "url": "https://heatmap.news/politics/baaja-passes-house",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-01T23:00:27+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "The final vote came out 249 to 176, with 46 Democrats voting in favor. That result was not a given when the day began. It was initially unclear whether Republicans would have enough bodies present to clear a procedural hurdle to approve a final vote.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-02T21:50:09.752155+00:00"
+    },
+    {
+      "id": "593cc2ddbba04f1a",
+      "title": "Congress Passes Permitting Reform",
+      "url": "https://heatmap.news/am/baaja-passes",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-02T12:29:20+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“This is a breakthrough moment and the start of a new chapter for our industry’s ability to deliver more low-cost, reliable, clean energy to all,” Heather O’Neill, the president and CEO of Advanced Energy United, said in a statement. Edith Naegele, CEO of the Independent Petroleum Association of America, said in a separate statement, “Today marks a major victory for the American people and for the independent producers who supply more than 85% of onshore oil and 90% of onshore natural gas production.”\nEnvironmental groups mostly renounced the bill’s passage, with the Union of Concerned Scientists’ CEO Gretchen Goldman calling the legislation “full of major giveaways to the fossil fuel industry,” and the League of Conservation Voters president Pete Maysmith warning that it hands “corporate project developers much more power while making it harder for states, communities, and Tribes to understand, improve or stop harmful projects.” The climate advocacy group Evergreen Action, meanwhile, applauded its passage, calling the bill “urgent and necessary to combat rising household bills and the worsening climate crisis,” while also acknowledging that it “came with real, painful tradeoffs.”\nThe bill starkly divided the Democratic caucus, with proponents arguing that its potential to unlock clean energy was worth its risks, while opponents warned against unleashing an explosion of fossil fuel projects. “This creates a level playing field for energy, and I believe on that level playing field, clean energy is going to win,” California Representative Josh Harder told me a few hours before voting in favor of the bill.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-02T21:50:09.191752+00:00"
+    },
+    {
+      "id": "38d9ec05537f9694",
+      "title": "Mantel Captures Its First CO2 at a Québec Paper Mill",
+      "url": "https://heatmap.news/climate-tech/mantel-carbon-capture",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-02T13:00:02+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“This is a breakthrough moment and the start of a new chapter for our industry’s ability to deliver more low-cost, reliable, clean energy to all,” Heather O’Neill, the president and CEO of Advanced Energy United, said in a statement. Edith Naegele, CEO of the Independent Petroleum Association of America, said in a separate statement, “Today marks a major victory for the American people and for the independent producers who supply more than 85% of onshore oil and 90% of onshore natural gas production.”\nEnvironmental groups mostly renounced the bill’s passage, with the Union of Concerned Scientists’ CEO Gretchen Goldman calling the legislation “full of major giveaways to the fossil fuel industry,” and the League of Conservation Voters president Pete Maysmith warning that it hands “corporate project developers much more power while making it harder for states, communities, and Tribes to understand, improve or stop harmful projects.” The climate advocacy group Evergreen Action, meanwhile, applauded its passage, calling the bill “urgent and necessary to combat rising household bills and the worsening climate crisis,” while also acknowledging that it “came with real, painful tradeoffs.”\nThe bill starkly divided the Democratic caucus, with proponents arguing that its potential to unlock clean energy was worth its risks, while opponents warned against unleashing an explosion of fossil fuel projects. “This creates a level playing field for energy, and I believe on that level playing field, clean energy is going to win,” California Representative Josh Harder told me a few hours before voting in favor of the bill.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-02T21:50:08.546852+00:00"
+    },
+    {
+      "id": "3af43ec8eb31025e",
+      "title": "The World Is on Track to Pass 2 Degrees of Warming by 2050",
+      "url": "https://heatmap.news/climate/2c-el-nino",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-02T20:50:22+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“This is a breakthrough moment and the start of a new chapter for our industry’s ability to deliver more low-cost, reliable, clean energy to all,” Heather O’Neill, the president and CEO of Advanced Energy United, said in a statement. Edith Naegele, CEO of the Independent Petroleum Association of America, said in a separate statement, “Today marks a major victory for the American people and for the independent producers who supply more than 85% of onshore oil and 90% of onshore natural gas production.”\nEnvironmental groups mostly renounced the bill’s passage, with the Union of Concerned Scientists’ CEO Gretchen Goldman calling the legislation “full of major giveaways to the fossil fuel industry,” and the League of Conservation Voters president Pete Maysmith warning that it hands “corporate project developers much more power while making it harder for states, communities, and Tribes to understand, improve or stop harmful projects.” The climate advocacy group Evergreen Action, meanwhile, applauded its passage, calling the bill “urgent and necessary to combat rising household bills and the worsening climate crisis,” while also acknowledging that it “came with real, painful tradeoffs.”\nThe bill starkly divided the Democratic caucus, with proponents arguing that its potential to unlock clean energy was worth its risks, while opponents warned against unleashing an explosion of fossil fuel projects. “This creates a level playing field for energy, and I believe on that level playing field, clean energy is going to win,” California Representative Josh Harder told me a few hours before voting in favor of the bill.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-02T21:50:07.857856+00:00"
+    },
+    {
+      "id": "ae409ca7b927d783",
+      "title": "My Essay on Michael Levin in LIFE",
+      "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
+      "source_name": "Not Boring",
+      "source_type": "substack",
+      "published_at": "2026-12-02T13:57:37+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Join 284,829 smart, curious folks by subscribing here:\nHi friends 👋,\nHappy Wednesday! This is a short letter to point you towards a longer essay I wrote for LIFE Magazine on Michael Levin. You can read it here: Does a Worm Have Thoughts?",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-02T21:50:06.008557+00:00"
+    },
     {
       "id": "c4df7bca2a5e40b3",
       "title": "Bengaluru Innovation Report 2026 Architecting The National Frontier Of Deep Tech Sovereign Ai And Advanced Manufacturing",
@@ -7634,175 +7807,6 @@
       "signal": "",
       "estimated_read_minutes": 25,
       "fetched_at": "2026-09-23T04:57:59.795433+00:00"
-    },
-    {
-      "id": "9bd61c2f5414bae2",
-      "title": "What’s a Utility to Do When Everyone Is Mad at Them?",
-      "url": "https://heatmap.news/daily/exelon-permitting-reform",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-22T21:17:17+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-09-23T04:57:59.187734+00:00"
-    },
-    {
-      "id": "9e2fe5bb45456928",
-      "title": "Indias Defence Procurement Is Creating Sovereign Capabilities Every Government Buyer Must Now Follow",
-      "url": "https://3one4capital.com/blogs/indias-defence-procurement-is-creating-sovereign-capabilities-every-government-buyer-must-now-follow",
-      "source_name": "3one4 Capital",
-      "source_type": "blog",
-      "published_at": "2026-09-22T05:13:38.593440+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "Defence has now become the first arm of the state that is building indigenous ecosystems. This is the framework that Railways, Power, Telecom, Health and the states can adopt at almost no additional fiscal cost. The Draft Defence Acquisition Procedure 2026 changes what the Indian state is buying when it buys a weapon.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-09-22T05:13:38.594013+00:00"
-    },
-    {
-      "id": "7624f9494bead251",
-      "title": "Blog",
-      "url": "https://3one4capital.com/blog",
-      "source_name": "3one4 Capital",
-      "source_type": "blog",
-      "published_at": "2026-09-22T05:13:35.730100+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "September 21, 2026\n5 mins\nThe Architecture of High-Agency Talent. How 3one4 Capital Builds Venture Judgment Through Direct Execution. Achuuth Karthick\nRead More\nSeptember 17, 2026\n6 mins\nEngineering Enduring Value.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-09-22T05:13:35.730654+00:00"
-    },
-    {
-      "id": "73690f7cc66e716d",
-      "title": "This Digital Radio Gets Messages to the World’s Remotest Locations",
-      "url": "https://spectrum.ieee.org/hermes-shortwave-radio-digital-data",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-21T13:00:04+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "But these radios come with some drawbacks—a significant one being that, unlike satellite communications, their transmission rates for digital data are typically measured in just hundreds of bits per second. Peter Bloom\nPeter Bloom is the founder of Rhizomatica, a nonprofit that works with remote, indigenous, and off-grid communities around the world to build shortwave and cellular-communication infrastructure. Peter Bloom is the founder of Rhizomatica, a Philadelphia-based nonprofit that has open-sourced a digital shortwave-radio set called the High-frequency Emergency and Rural Multimedia Exchange System, or HERMES.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-09-22T05:13:28.504577+00:00"
-    },
-    {
-      "id": "8964eed3da707780",
-      "title": "The US spent billions on border surveillance. Why can’t it catch people before they die?",
-      "url": "https://www.technologyreview.com/2026/09/21/1144166/border-towers-surveillance-investigation/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-21T12:00:00+00:00",
-      "sectors": [
-        "Defence",
-        "Robotics"
-      ],
-      "excerpt": "Why can’t it catch people before they die? Surveillance towers, increasingly powered by AI, promised faster responses to crossings. Our investigation of deaths near the towers found they are failing to deliver.",
-      "signal": "",
-      "estimated_read_minutes": 49,
-      "fetched_at": "2026-09-22T05:13:27.225457+00:00"
-    },
-    {
-      "id": "7754d0f907349b50",
-      "title": "4 ways to address the failures we found along the US border’s “virtual wall”",
-      "url": "https://www.technologyreview.com/2026/09/21/1144164/border-towers-surveillance-policy-recommendations/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-21T12:00:00+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "Here’s how to strengthen federal oversight. MIT Technology Review today published our investigation into how many people have died near the “virtual wall” of surveillance towers that the US government has installed along the US-Mexico border. We found cases of people who walked undetected through areas surveilled by advanced, AI-enabled towers and later died nearby, where their bodies remained unnoticed for weeks or months.",
-      "signal": "",
-      "estimated_read_minutes": 9,
-      "fetched_at": "2026-09-22T05:13:26.515569+00:00"
-    },
-    {
-      "id": "ab5bab3508a25ffb",
-      "title": "The Download: investigating deaths at the US border’s “virtual wall”",
-      "url": "https://www.technologyreview.com/2026/09/21/1144834/the-download-investigating-deaths-at-the-us-borders-virtual-wall/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-21T12:20:00+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "The US spent billions on border surveillance. Why can’t it catch people before they die? When José Morales Bernal crossed the border into the US in April 2024, the day before his 32nd birthday, he was within range of three surveillance towers equipped with cameras and AI to automatically detect and track people.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-22T05:13:25.670271+00:00"
-    },
-    {
-      "id": "7b33e20e1a3395c7",
-      "title": "Trump Strikes a New Greenland Deal",
-      "url": "https://heatmap.news/am/trump-greenland-data-centers",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-21T12:26:01+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 19,
-      "fetched_at": "2026-09-22T05:13:23.391135+00:00"
-    },
-    {
-      "id": "adf98638b7dc9181",
-      "title": "How the Hyundai Ioniq 5 Became America’s Most Successful Non-Tesla",
-      "url": "https://heatmap.news/electric-vehicles/hyundai-ioniq-5-success",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-21T16:49:06+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 20,
-      "fetched_at": "2026-09-22T05:13:22.463530+00:00"
-    },
-    {
-      "id": "2a90b2c0eb599aa1",
-      "title": "The Carbon Removal Crowd Is Feeling Cautiously Optimistic",
-      "url": "https://heatmap.news/daily/carbon-removal-climate-week",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-21T23:02:22+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 19,
-      "fetched_at": "2026-09-22T05:13:21.602578+00:00"
-    },
-    {
-      "id": "8d6d9c452cb2f789",
-      "title": "Reading List 09/19/2026",
-      "url": "https://www.construction-physics.com/p/reading-list-09192026",
-      "source_name": "Construction Physics",
-      "source_type": "substack",
-      "published_at": "2026-09-19T12:03:09+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "This week we look at AirBnB’s housing accelerator, rising steel prices, a resurgence of US coal power, low-head dams, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. Housing and Cities\nHalina Bennet on what she’s learned from a year of covering housing for Matt Yglesias’ substack Slow Boring.",
-      "signal": "",
-      "estimated_read_minutes": 3,
-      "fetched_at": "2026-09-20T05:08:42.966260+00:00"
     }
   ]
 }
