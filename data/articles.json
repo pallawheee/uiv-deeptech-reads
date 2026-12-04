@@ -1,6 +1,150 @@
 {
-  "last_updated": "2026-12-02T21:50:38.654677+00:00",
+  "last_updated": "2026-12-04T01:19:15.715038+00:00",
   "articles": [
+    {
+      "id": "57511a015f6b13a7",
+      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+      "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-03T19:00:01+00:00",
+      "sectors": [
+        "Climate",
+        "MedTech",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions. The program, a key IEEE Educational Activities initiative, grew significantly this year, expanding its hands-on programs to 1,003 aspiring engineers in the United States.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-04T01:18:50.397084+00:00"
+    },
+    {
+      "id": "6f04a24b79d6cc88",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-03T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. How renewables can work together for cheaper power\n—Casey Crownhart\nA partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-04T01:18:49.336812+00:00"
+    },
+    {
+      "id": "30c810b4a78b9e39",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "In association withMastercard\nThe golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-04T01:18:48.567468+00:00"
+    },
+    {
+      "id": "f08cd80d61568c0b",
+      "title": "The Permitting Bill Contains a Little Treat for Uranium Enrichers",
+      "url": "https://heatmap.news/energy/baaja-uranium-enrichment",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-02T21:30:55+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "Only American environmental review laws are now seen by some as too powerful or laden with veto points. Only American electricity laws are inadequate to the modern-day challenges of load growth and decarbonization. Because, in fact, permitting reform is a global phenomenon.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-04T01:18:46.444442+00:00"
+    },
+    {
+      "id": "a9ee38b212af38f0",
+      "title": "What Martin Heinrich Learned From the Permitting Reform Saga",
+      "url": "https://heatmap.news/daily/heinrich-permitting-reform",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T00:56:38+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "coverage of the Bipartisan American Affordability and Jobs Act — the permitting reform bill that passed the House yesterday and is now headed to Donald Trump’s desk — then you would think it’s an entirely America-specific phenomenon. Only American politicians, you’d think, are worried about permitting delays for large-scale projects. Only American environmental review laws are now seen by some as too powerful or laden with veto points.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-04T01:18:45.756317+00:00"
+    },
+    {
+      "id": "d84fefa8160ddadd",
+      "title": "France Is Making Plans for 14 New Reactors",
+      "url": "https://heatmap.news/am/france-nuclear-canada-permitting",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T12:15:07+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "Only American environmental review laws are now seen by some as too powerful or laden with veto points. Only American electricity laws are inadequate to the modern-day challenges of load growth and decarbonization. Because, in fact, permitting reform is a global phenomenon.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-04T01:18:45.051858+00:00"
+    },
+    {
+      "id": "ce2d6df6898801fe",
+      "title": "Even a Wet El Niño Winter Won’t Help California Get Over Its Drought",
+      "url": "https://heatmap.news/climate/el-nino-california-rain",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T21:42:28+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "The resulting floods killed at least two people, prompted at least 200 rescue operations, and caused as much as $12 billion in total damage, per an early estimate by Accuweather, though the final accounting of the losses will take many days yet. Despite being a record-breaking storm, “This is the type of event that is unsurprising,” Erik Larson, the climate science lead at Climate X, a risk modeling and data analytics company, told me when we spoke Tuesday morning as the storm was peaking. As I’ve written before, El Niño has shifted the winter storm track south over the United States, into areas unaccustomed to handling huge influxes of rain.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-04T01:18:44.354877+00:00"
+    },
+    {
+      "id": "f0f7ae165eb1f08b",
+      "title": "What Data Centers Hooking Up to the Grid Means for Clean Energy",
+      "url": "https://heatmap.news/jesse-cohen-rmi",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T22:09:03+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "We wound up getting in touch after my colleague Robinson Meyer and I authored an explainer on how the bipartisan permitting deal would impact data center development. The article we wrote went into detail about how faster connection to the energy grid can theoretically mean fewer emissions in the future from behind-the-meter gas generation, but that the bill doesn’t make data center developers choose. A representative for RMI contacted us and brought up the fact that RMI's research found getting to the grid itself meant cheaper energy.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-04T01:18:43.606646+00:00"
+    },
+    {
+      "id": "fd762140733dac69",
+      "title": "Arizona County Claps Back at Attorney General Over Data Center",
+      "url": "https://heatmap.news/plus/the-fight/hotspots/cochise-arizona-spacex-data-center",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T22:09:30+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The following conversation was lightly edited for clarity. How would you distill the problem in the relationship between data center developers and the communities they’re in conflict with? The lack of community engagement, involvement or its voice being reflected in what’s coming into their communities.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-04T01:18:42.979342+00:00"
+    },
     {
       "id": "7624f9494bead251",
       "title": "Blog",
@@ -7665,148 +7809,6 @@
       "signal": "",
       "estimated_read_minutes": 13,
       "fetched_at": "2026-09-24T05:08:15.040190+00:00"
-    },
-    {
-      "id": "ed5020ce915af772",
-      "title": "Everything That Happened at Heatmap House",
-      "url": "https://heatmap.news/climate/heatmap-house-2026",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T22:59:44+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 17,
-      "fetched_at": "2026-09-24T05:08:14.136833+00:00"
-    },
-    {
-      "id": "6b5570a9e8149a27",
-      "title": "Sol Foundry Raises $4 Mn To Automate Email Commitments With AI",
-      "url": "https://inc42.com/buzz/sol-foundry-raises-4-mn-to-automate-email-commitments-with-ai/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-09-22T15:00:53+00:00",
-      "sectors": [
-        "Semiconductors"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-09-23T04:58:17.358977+00:00"
-    },
-    {
-      "id": "1b36850f9db76c2c",
-      "title": "Barbara Mazzolai Wants to Build a New Field of Robotics",
-      "url": "https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-22T14:00:04+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate"
-      ],
-      "excerpt": "Now she wants to ensure the technology she builds gives back to the environment, too. After starting her career as a biologist, a chance opportunity saw Mazzolai switch streams to engineering and become an early pioneer of bioinspired robotics. Building on her knowledge of biology’s ability to solve a diverse set of problems, she has developed robots based on octopuses, plant roots, and even seeds.",
-      "signal": "",
-      "estimated_read_minutes": 8,
-      "fetched_at": "2026-09-23T04:58:05.996750+00:00"
-    },
-    {
-      "id": "5abcd11803083fe3",
-      "title": "Don’t be fooled by this summer of AI hype",
-      "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-22T11:04:51+00:00",
-      "sectors": [
-        "AI Infrastructure",
-        "Cybersecurity"
-      ],
-      "excerpt": "It’s been a busy few months for AI hype. At the end of April, Anthropic claimed that its model Claude Mythos is better at finding software vulnerabilities than most security experts. Then we had the OpenAI–Hugging Face hacking incident, after which Anthropic (proudly) and Meta (reluctantly) disclosed similar incidents involving their models.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-23T04:58:04.391797+00:00"
-    },
-    {
-      "id": "dfaf1de1a7331691",
-      "title": "The Download: why AI’s latest breakthroughs and fears may be more hype than reality",
-      "url": "https://www.technologyreview.com/2026/09/22/1144910/the-download-dont-believe-ai-hype/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-22T12:10:00+00:00",
-      "sectors": [
-        "MedTech",
-        "AI Infrastructure",
-        "Cybersecurity"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Don’t be fooled by this summer of AI hype\n—Timnit Gebru, executive director of the Distributed AI Research Institute (DAIR), and Emily M. Bender, professor of linguistics at the University of Washington\nIt’s been a busy few months for AI hype, with companies making breathless claims about hacking, mathematical breakthroughs, and the prospect of self-improving superintelligence.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-09-23T04:58:03.785299+00:00"
-    },
-    {
-      "id": "bae54219cda11cde",
-      "title": "Roundtables: The Deadly Failures of The Virtual Border Wall",
-      "url": "https://www.technologyreview.com/2026/09/22/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-22T13:42:05+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Available only for MIT Technology Review subscribers. The US has spent billions building a “virtual wall” of surveillance towers along its southern border over the past 25 years, promising they will help detect and apprehend border crossers and save lives. But a groundbreaking investigation by MIT Technology Review has documented over a thousand people who moved through areas watched by these towers without being reached or apprehended, and who ultimately died there.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-09-23T04:58:03.149282+00:00"
-    },
-    {
-      "id": "dc91e0d2194c511d",
-      "title": "Record-High Diesel Prices Are Becoming a Political Emergency for Trump",
-      "url": "https://heatmap.news/am/diesel-prices-el-nino",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-22T12:17:56+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-09-23T04:58:01.102413+00:00"
-    },
-    {
-      "id": "a7c8d90012161ad2",
-      "title": "The Next Frontier of Attribution Science Has Arrived",
-      "url": "https://heatmap.news/climate/europe-heat-paris-agreement",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-22T13:00:07+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-09-23T04:58:00.445402+00:00"
-    },
-    {
-      "id": "260111a8e220a419",
-      "title": "The Future Climate Benefits of AI Are Worth the Risks",
-      "url": "https://heatmap.news/ideas/ai-climate-benefits",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-22T16:31:06+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-09-23T04:57:59.795433+00:00"
     }
   ]
 }
