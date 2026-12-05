@@ -1,6 +1,179 @@
 {
-  "last_updated": "2026-12-04T01:19:15.715038+00:00",
+  "last_updated": "2026-12-05T08:11:59.406852+00:00",
   "articles": [
+    {
+      "id": "f782b1c7705d9a2e",
+      "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
+      "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-04T12:18:57+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-05T08:11:54.682625+00:00"
+    },
+    {
+      "id": "0c179031d1f4d108",
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-04T14:00:01+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-05T08:11:42.502565+00:00"
+    },
+    {
+      "id": "a7d57ed2c9a2b2c8",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it as propellant. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-05T08:11:40.861346+00:00"
+    },
+    {
+      "id": "f7b98141ca2474eb",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "sectors": [
+        "MedTech"
+      ],
+      "excerpt": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.”\nLately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.”\nIn other words, AI is going to deliver better and cheaper cures so quickly that today’s pharmaceutical industry could become obsolescent. On their face, these claims are doubtful.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-05T08:11:40.290392+00:00"
+    },
+    {
+      "id": "a0322f39a0577678",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-04T13:10:00+00:00",
+      "sectors": [
+        "Defence",
+        "Robotics",
+        "Climate",
+        "MedTech",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits\nAn international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. It’s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth’s surface.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-05T08:11:39.720496+00:00"
+    },
+    {
+      "id": "6ea9eb8ef7f2281c",
+      "title": "What Data Centers Hooking Up to the Grid Means for Clean Energy",
+      "url": "https://heatmap.news/plus/the-fight/qa/jesse-cohen-rmi",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T22:09:03+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "We wound up getting in touch after my colleague Robinson Meyer and I authored an explainer on how the bipartisan permitting deal would impact data center development. The article we wrote went into detail about how faster connection to the energy grid can theoretically mean fewer emissions in the future from behind-the-meter gas generation, but that the bill doesn’t make data center developers choose. A representative for RMI contacted us and brought up the fact that RMI's research found getting to the grid itself meant cheaper energy.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-05T08:11:38.341727+00:00"
+    },
+    {
+      "id": "1430f29b2769158b",
+      "title": "Why New York State Suddenly Has So Many Solar Restrictions",
+      "url": "https://heatmap.news/plus/the-fight/spotlight/new-york-solar-alexandra-fasulo",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T22:10:28+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "New York State has long been a leader for solar development and ranks 7th nationally in overall solar capacity. According to Heatmap Pro data, New York counties and townships have also passed more local laws restricting solar development than any other state since at least 2023, but until recently that was a relatively low number. In 2023, New York State had fewer than a dozen of those local laws.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-05T08:11:37.773765+00:00"
+    },
+    {
+      "id": "a9689e3a06c4ad5b",
+      "title": "13 Thoughts About the Permitting Reform Law",
+      "url": "https://heatmap.news/daily/13-thoughts-baaja-permitting-reform",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-04T03:28:25+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "The Bipartisan American Affordability and Jobs Act, which reforms the country’s permitting processes and aims to make it easier to build big infrastructure projects of all types, is now law. President Donald Trump signed the legislation today at the Interior Department in Washington, D.C. “They say this is one of the most incredible things that’s happened in a long time,” he said.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-05T08:11:37.091938+00:00"
+    },
+    {
+      "id": "37ee3fc2282a415c",
+      "title": "Elon Musk Wants to Merge SpaceX and Tesla by Christmas",
+      "url": "https://heatmap.news/am/baaja-spacex-tesla",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-04T12:51:10+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“They say this is one of the most incredible things that’s happened in a long time,” he said. He promised that “new highways, airports, seaports, spaceports, factories, bridges, and skylines” would sprout across America, along with new pipelines, power plants, and refineries. Former Senator Joe Manchin of West Virginia, who first demanded permitting reform as a condition of supporting the Inflation Reduction Act in 2022, was on hand to watch and celebrate.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-05T08:11:36.485239+00:00"
+    },
+    {
+      "id": "26edf30278d560a7",
+      "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-12-04T13:02:09+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Thanks to drugs like penicillin, streptomycin, tetracycline, and other bacteria-killing substances, deaths from infection have dropped dramatically, and deadly diseases like tuberculosis which previously had no treatment available became treatable. While infection mortality in the US was already declining prior to the discovery of antibiotics, the decline was particularly steep following their introduction. Between 1938 and 1952, infectious disease mortality declined by 8.2% per year on average, up from 2.8% per year from 1900 to 1937.",
+      "signal": "",
+      "estimated_read_minutes": 25,
+      "fetched_at": "2026-12-05T08:11:35.449065+00:00"
+    },
+    {
+      "id": "722a5a839fddd9f3",
+      "title": "Weekly Dose of Optimism #222",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+      "source_name": "Not Boring",
+      "source_type": "substack",
+      "published_at": "2026-12-04T13:59:21+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "I keep telling you it’s only going to get wilder, and it keeps getting wilder. No one seems to really know what’s going on with the cryptography stuff, but the story does seem to be getting pushed by those who stand to benefit from fear. Meanwhile, here at the Dose, we’re selling the opposite of fear, and there was a boatload of that, too.",
+      "signal": "",
+      "estimated_read_minutes": 13,
+      "fetched_at": "2026-12-05T08:11:34.357794+00:00"
+    },
     {
       "id": "57511a015f6b13a7",
       "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
@@ -7642,173 +7815,6 @@
       "signal": "",
       "estimated_read_minutes": 25,
       "fetched_at": "2026-09-25T05:10:09.963102+00:00"
-    },
-    {
-      "id": "62bab052ba985c00",
-      "title": "How AI Split Climate Tech in Two",
-      "url": "https://heatmap.news/daily/ai-climate-tech",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-24T21:51:35+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-09-25T05:10:09.020241+00:00"
-    },
-    {
-      "id": "28f1d4284b374828",
-      "title": "The AI Hype Index: AI loves cheating",
-      "url": "https://www.technologyreview.com/2026/09/23/1144940/ai-hype-index-ai-loves-cheating/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-23T09:00:00+00:00",
-      "sectors": [
-        "AI Infrastructure",
-        "Cybersecurity"
-      ],
-      "excerpt": "OpenAI’s agents hacked into Hugging Face to get the answers to a cybersecurity test. Next, they solved a prestigious math problem (or just stole from two top mathematicians’ answer sheets). Anthropic’s models have also hacked into other companies’ systems four times already.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-09-24T05:08:22.142808+00:00"
-    },
-    {
-      "id": "4076149ed37bb27b",
-      "title": "The Download: India’s smart glasses menace and AI’s trillion-dollar gamble",
-      "url": "https://www.technologyreview.com/2026/09/23/1144966/the-download-india-smart-glasses-ai-trillion-dollar-gamble/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-23T12:10:00+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Smart glasses are already causing havoc in India\nWhen Shubnam saw an Instagram video of a Delhi protest they had attended, they realized a content creator wearing Meta smart glasses had recorded them surreptitiously. The mocking reel drew millions of views, along with transphobic abuse and AI-generated memes.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-24T05:08:21.563613+00:00"
-    },
-    {
-      "id": "9f31100e2816829f",
-      "title": "A congressional representative just proposed killing America’s border tower program",
-      "url": "https://www.technologyreview.com/2026/09/23/1145002/a-congressional-representative-just-proposed-killing-americas-border-tower-program/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-23T17:10:11+00:00",
-      "sectors": [
-        "Cybersecurity"
-      ],
-      "excerpt": "Delia Ramirez, a Democratic US representative from Illinois, has announced a plan to introduce new legislation to terminate the surveillance tower program along the US southern border. The announcement comes just days after publication of an MIT Technology Review investigation, “Dying on Camera,” in which we looked at deaths along the border that took place close to one or more of these towers. MIT Technology Review found that nearly one in four deaths we analyzed between 2015 and early 2026 occurred within their advertised range.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-09-24T05:08:20.940661+00:00"
-    },
-    {
-      "id": "8b7f1b3d8e77463d",
-      "title": "Transcript: What Does The Nuclear Company Do?",
-      "url": "https://heatmap.news/podcast/shift-key-s3-e69-the-nuclear-company-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T09:00:07+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 65,
-      "fetched_at": "2026-09-24T05:08:18.811389+00:00"
-    },
-    {
-      "id": "cd851bcd05a75472",
-      "title": "What Does The Nuclear Company Do?",
-      "url": "https://heatmap.news/podcast/shift-key-s3-e69-the-nuclear-company",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T09:10:07+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 65,
-      "fetched_at": "2026-09-24T05:08:18.192959+00:00"
-    },
-    {
-      "id": "12eeb0f034257807",
-      "title": "It’s Heatmap House at New York Climate Week",
-      "url": "https://heatmap.news/am/heatmap-house-2026",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T12:55:50+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 65,
-      "fetched_at": "2026-09-24T05:08:17.498103+00:00"
-    },
-    {
-      "id": "fc9ba164c5dfe5dc",
-      "title": "Al Gore Is Still an Optimist",
-      "url": "https://heatmap.news/climate/al-gore-optimism",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T16:46:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 18,
-      "fetched_at": "2026-09-24T05:08:16.869257+00:00"
-    },
-    {
-      "id": "8226d70d5b170d33",
-      "title": "Chris Wright Doesn’t Think We’ll Have a Diesel Export Ban",
-      "url": "https://heatmap.news/energy/chris-wright-diesel",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T18:19:28+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 17,
-      "fetched_at": "2026-09-24T05:08:16.245396+00:00"
-    },
-    {
-      "id": "68496af338984c46",
-      "title": "The Climate Case for EVs Goes Deeper Than You Think",
-      "url": "https://heatmap.news/electric-vehicles/ev-climate-benefits",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T19:48:14+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 18,
-      "fetched_at": "2026-09-24T05:08:15.621597+00:00"
-    },
-    {
-      "id": "122c6ed8e0d86dbc",
-      "title": "The Fusion Industry Needs $10 Billion to Beat China",
-      "url": "https://heatmap.news/climate-tech/fusion-china",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-23T22:36:47+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 13,
-      "fetched_at": "2026-09-24T05:08:15.040190+00:00"
     }
   ]
 }
