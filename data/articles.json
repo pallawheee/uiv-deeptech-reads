@@ -1,6 +1,85 @@
 {
-  "last_updated": "2026-12-05T08:11:59.406852+00:00",
+  "last_updated": "2026-12-06T07:57:32.028647+00:00",
   "articles": [
+    {
+      "id": "084aab5d8b8f0666",
+      "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+      "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-05T11:18:42+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-06T07:57:29.524896+00:00"
+    },
+    {
+      "id": "f0c221de1ec78c04",
+      "title": "India Has Opened Its Research Funding To Private Companies It Must Not Fund Them Like A Lender",
+      "url": "https://3one4capital.com/blogs/india-has-opened-its-research-funding-to-private-companies-it-must-not-fund-them-like-a-lender",
+      "source_name": "3one4 Capital",
+      "source_type": "blog",
+      "published_at": "2026-12-06T07:57:16.768789+00:00",
+      "sectors": [
+        "Climate",
+        "Semiconductors"
+      ],
+      "excerpt": "Its terms still carry the old instinct to guard against failure rather than to build capability, and that will keep the best deep-tech firms away. Over the last five years, the Government of India has done more to revive private research and deep-tech innovation than in the three decades before it. The ₹1 lakh crore Research, Development and Innovation Scheme, the Anusandhan National Research Foundation, and the sector National Missions spanning semiconductors, quantum technology, EVs, artificial intelligence, space tech, nuclear energy, and green hydrogen were each built to collaborate with private enterprise on research that the state had long funded alone.",
+      "signal": "",
+      "estimated_read_minutes": 12,
+      "fetched_at": "2026-12-06T07:57:16.769291+00:00"
+    },
+    {
+      "id": "bb5474a2fc6e08f6",
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-05T14:00:01+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots\nTic-tac-protip: always start with the center square.Naomi Fitter\nOne of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-06T07:57:13.402814+00:00"
+    },
+    {
+      "id": "6959511bfc005101",
+      "title": "Europe’s Tilt Back Toward Nuclear Is Almost Complete",
+      "url": "https://heatmap.news/politics/spain-germany-nuclear",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-04T20:34:45+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "“They say this is one of the most incredible things that’s happened in a long time,” he said. He promised that “new highways, airports, seaports, spaceports, factories, bridges, and skylines” would sprout across America, along with new pipelines, power plants, and refineries. Former Senator Joe Manchin of West Virginia, who first demanded permitting reform as a condition of supporting the Inflation Reduction Act in 2022, was on hand to watch and celebrate.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-06T07:57:11.720232+00:00"
+    },
+    {
+      "id": "fa94b75058add077",
+      "title": "Reading List 12/05/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-12052026",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-12-05T13:02:24+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "This week we look at BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. Housekeeping items this week:\nThe talk I gave at this year’s Progress Conference is up on YouTube.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-06T07:57:10.598304+00:00"
+    },
     {
       "id": "f782b1c7705d9a2e",
       "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
@@ -7738,83 +7817,6 @@
       "signal": "",
       "estimated_read_minutes": 4,
       "fetched_at": "2026-09-25T05:10:15.294298+00:00"
-    },
-    {
-      "id": "a7b74187f674b93d",
-      "title": "AI is dominating the conversation at Climate Week",
-      "url": "https://www.technologyreview.com/2026/09/24/1145048/ai-climate-week/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-24T10:00:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This week, world leaders descended on Manhattan for the UN General Assembly. It’s also New York Climate Week—investors, policymakers, advocates, and journalists are colliding at panels, talks, and fancy dinners. With so many climate voices in one place, the discourse can feel a little louder than usual.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-09-25T05:10:13.903779+00:00"
-    },
-    {
-      "id": "6aa4503b1ddc911c",
-      "title": "The Download: a bid to scrap the virtual wall and AI hits Climate Week",
-      "url": "https://www.technologyreview.com/2026/09/24/1145064/the-download-bid-scrap-virtual-wall-ai-climate-week/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-24T12:10:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. A congressional representative just proposed killing America’s border tower program\nDelia Ramirez, a Democratic US representative from Illinois, has announced plans to introduce legislation to terminate the surveillance tower program along the country’s southern border. The announcement comes just days after publication of an MIT Technology Review investigation, “Dying on Camera,” which looked at deaths near these towers.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-09-25T05:10:13.283195+00:00"
-    },
-    {
-      "id": "099651b5f1ada71c",
-      "title": "Chris Wright Says White House ‘Open to Any Ideas’ on Diesel",
-      "url": "https://heatmap.news/am/wright-gore",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-24T13:12:49+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-09-25T05:10:11.194455+00:00"
-    },
-    {
-      "id": "cdfc400aa372a1ac",
-      "title": "The Energy Trust Gap Is Crashing Our Grid",
-      "url": "https://heatmap.news/ideas/energy-trust-gap",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-24T17:17:35+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-09-25T05:10:10.567672+00:00"
-    },
-    {
-      "id": "cee23f14f8b7cb06",
-      "title": "House Science Leaders Introduce a $10 Billion Fusion Bill",
-      "url": "https://heatmap.news/energy/fusion-bill-obernolte-lofgren",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-24T20:06:35+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-09-25T05:10:09.963102+00:00"
     }
   ]
 }
