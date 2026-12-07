@@ -1,6 +1,21 @@
 {
-  "last_updated": "2026-12-06T07:57:32.028647+00:00",
+  "last_updated": "2026-12-07T08:44:24.720284+00:00",
   "articles": [
+    {
+      "id": "33687b9f941c84e0",
+      "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
+      "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-07T06:55:14+00:00",
+      "sectors": [
+        "MedTech"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-07T08:44:13.549081+00:00"
+    },
     {
       "id": "084aab5d8b8f0666",
       "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
@@ -7802,21 +7817,6 @@
       "signal": "",
       "estimated_read_minutes": 6,
       "fetched_at": "2026-09-25T05:10:15.919752+00:00"
-    },
-    {
-      "id": "3bc6e144c4e139e0",
-      "title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform",
-      "url": "https://spectrum.ieee.org/epics-in-ieee-portable-educational",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-24T18:00:04+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "The resources shortfall limits the students’ opportunities for hands-on learning on cutting-edge applications. A team from ITESO, Universidad Jesuita de Guadalajara, is working to change that. Through the EPICS in IEEE initiative, a multidisciplinary group of 15 engineering students, faculty advisors, and IEEE Guadalajara Section volunteers developed RoboMeshA.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-09-25T05:10:15.294298+00:00"
     }
   ]
 }
