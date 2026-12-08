@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-07T08:44:24.720284+00:00",
+  "last_updated": "2026-12-08T11:06:07.663341+00:00",
   "articles": [
+    {
+      "id": "f9db7d305a0ec491",
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-07T19:00:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "But can the technology help address some of the world’s problems? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunication Union, pushes teams to build AI solutions to problems identified by the United Nations in three categories: agriculture, climate change, and health care.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-08T11:05:45.089493+00:00"
+    },
+    {
+      "id": "b97fdd14b5de5437",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-07T13:10:00+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point”\n—Will Douglas Heaven\nEach time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-08T11:05:43.845033+00:00"
+    },
+    {
+      "id": "8357303e61c7e771",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-07T18:28:21+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-08T11:05:43.253504+00:00"
+    },
+    {
+      "id": "7f28bce2590480aa",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-08T09:40:15+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up.",
+      "signal": "",
+      "estimated_read_minutes": 16,
+      "fetched_at": "2026-12-08T11:05:42.646464+00:00"
+    },
+    {
+      "id": "dad1833ceb7e97c8",
+      "title": "Why New York State Suddenly Has So Many Solar Restrictions",
+      "url": "https://heatmap.news/plus/the-fight/spotlight/new-york-solar-restrictions",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-03T22:10:28+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "New York State has long been a leader for solar development and ranks 7th nationally in overall solar capacity. According to Heatmap Pro data, New York counties and townships have also passed more local laws restricting solar development than any other state since at least 2023, but until recently that was a relatively low number. In 2023, New York State had fewer than a dozen of those local laws.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-08T11:05:40.922172+00:00"
+    },
+    {
+      "id": "4d11940a86e1d177",
+      "title": "New Israeli Government, Same Energy Plans (for Now)",
+      "url": "https://heatmap.news/am/israel-eisenkot-imo",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-07T13:01:41+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "Israel’s opposition leader forms a minority government to oust Benjamin Netanyahu\nIsraeli opposition leader Gadi Eisenkot announced Sunday that he’d formed the coalition needed to topple the government of long-serving Prime Minister Benjamin Netanyahu. A former chief of staff of the Israel Defense Forces, Eisenkot, 66, cobbled together an alliance of liberal and conservative Jewish parties to form a minority “emergency” government, aided but not joined by Arab-led parties who vowed to support an administration led by his center-right Yashar party by either voting for him or abstaining from voting in a bid to lower the threshold required to oust Netanyahu, the most right-wing leader the country has seen since its establishment as a haven for the world’s Jews in 1948. Unlike Palestinians who live in Gaza or the West Bank, Arab Israelis, the majority of whom are Sunni Muslim but also include Christians and Druze, comprise over a fifth of Israel’s citizenry, and in the most recent election won a record number of seats in the Knesset.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-08T11:05:40.146384+00:00"
+    },
+    {
+      "id": "6769e120d789ac7a",
+      "title": "Did Trump Just Sign Away His War on Offshore Wind?",
+      "url": "https://heatmap.news/energy/baaja-offshore-wind",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-07T20:24:39+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "To some, it’s beginning to look like yes. As Heatmap readers are well aware, over the past two years, no form of energy has struggled more at the federal level than electricity generated by offshore wind turbines. Projects such as Atlantic Shores off the coast of New Jersey collapsed under an onslaught of executive actions from the Trump administration; others, including Empire Wind and Coastal Virginia, are plodding along with construction, hoping the federal government won’t introduce more costly delays.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-08T11:05:39.284819+00:00"
+    },
+    {
+      "id": "5b6ed9086a87b4a3",
+      "title": "Big Green Machine",
+      "url": "https://heatmap.news/nrdc-sierra-club-big-green",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T02:06:37+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Spain’s conservative parties won a decisive victory in the recent general election, ending left-wing Prime Minister Pedro Sanchez’s eight-year tenure. The election by no means hinged on energy. Sure, the Socialist Party presided over a record-breaking buildout of solar without a commensurate upgrade to the grid, a major factor in last year’s Iberia-wide blackout.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-08T11:05:38.462222+00:00"
+    },
     {
       "id": "33687b9f941c84e0",
       "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
@@ -7694,129 +7816,6 @@
       "signal": "",
       "estimated_read_minutes": 22,
       "fetched_at": "2026-09-26T05:15:59.390223+00:00"
-    },
-    {
-      "id": "ceb3eac002c80e1d",
-      "title": "Pro-Renewables Super PAC Paying ‘Close Attention’ to Tom Tiffany",
-      "url": "https://heatmap.news/plus/the-fight/qa/investing-in-tomorrow-coalition-tom-tiffany",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T14:24:09+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-09-26T05:15:58.747595+00:00"
-    },
-    {
-      "id": "90b113d9b18c0d9b",
-      "title": "Another Solar Company Trying Gas-Powered Data Center on Federal Lands",
-      "url": "https://heatmap.news/plus/the-fight/hotspots/arevia-idaho-solar-data-center",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T14:27:51+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-09-26T05:15:58.121427+00:00"
-    },
-    {
-      "id": "036b7a68222592a3",
-      "title": "Offshore Wind’s Existential Crisis at Climate Week",
-      "url": "https://heatmap.news/plus/the-fight/spotlight/offshore-wind-permitting-reform",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T15:14:38+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-09-26T05:15:57.525812+00:00"
-    },
-    {
-      "id": "4ccf30bceb3c7d12",
-      "title": "Transcript: Energy Secretary Chris Wright on Trump’s Pro-Nuclear, Pro-Fossil Fuel Agenda",
-      "url": "https://heatmap.news/podcast/shift-key-152-chris-wright-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T18:17:25+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 39,
-      "fetched_at": "2026-09-26T05:15:56.906259+00:00"
-    },
-    {
-      "id": "748508c8b186c35e",
-      "title": "Energy Secretary Chris Wright on Trump’s Pro-Nuclear, Pro-Fossil Fuel Agenda",
-      "url": "https://heatmap.news/podcast/shift-key-152-chris-wright",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T18:18:12+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 43,
-      "fetched_at": "2026-09-26T05:15:56.198729+00:00"
-    },
-    {
-      "id": "9aec3c298146a052",
-      "title": "The Wright Interview and Permitting’s Peril",
-      "url": "https://heatmap.news/daily/wright-recording-permitting",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T21:57:21+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 43,
-      "fetched_at": "2026-09-26T05:15:55.561322+00:00"
-    },
-    {
-      "id": "33a4d4f9b699dd15",
-      "title": "Weekly Dose of Optimism #212",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-212",
-      "source_name": "Not Boring",
-      "source_type": "substack",
-      "published_at": "2026-09-25T12:36:02+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "Feedback on Would We Send Our Kids to HAA?, which I wrote with Alex Danco, has been great - as one person said, if you have kids, want to have kids, or know someone who has kids, you should read it. While we were busy writing, the world’s entrepreneurs and scientists were busy making the world a little bit better. This Week’s Weekly Dose is Brought to you by… Jack & Jill\nOne hire can change your company.",
-      "signal": "",
-      "estimated_read_minutes": 9,
-      "fetched_at": "2026-09-26T05:15:53.222217+00:00"
-    },
-    {
-      "id": "5d9174a2a1413855",
-      "title": "Measure Distant Asteroids With a DIY Rig",
-      "url": "https://spectrum.ieee.org/asteroid-shadow",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-24T13:00:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "But recently I’ve become even more intrigued by a similar phenomenon that doesn’t involve the sun or the moon—something called an asteroid occultation. That’s what happens when an asteroid orbits around the solar system and blocks the light of a distant star you’re viewing from Earth. Like the moon during a solar eclipse, the asteroid casts a predictable moving shadow on a swath of Earth’s surface—a small silhouette in the dim light bathing us from that one star.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-25T05:10:15.919752+00:00"
     }
   ]
 }
