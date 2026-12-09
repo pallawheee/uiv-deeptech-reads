@@ -1,6 +1,171 @@
 {
-  "last_updated": "2026-12-08T11:06:07.663341+00:00",
+  "last_updated": "2026-12-09T11:49:20.956789+00:00",
   "articles": [
+    {
+      "id": "410b7bf0ee605a1a",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-08T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Why nostalgia and retro tech went mainstream this year\nEngaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it’s everywhere. It suddenly feels as if everyone’s using wired headphones, and instant cameras and dumb phones have become shiny “new” status symbols.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-09T11:49:05.304994+00:00"
+    },
+    {
+      "id": "beef92d56e7f1e7f",
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-08T15:54:39+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate"
+      ],
+      "excerpt": "Keep Reading\nMost Popular\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating. The agentic web is here\nWith the rise of personal AI assistants, the internet isn't just for humans anymore. I watched a humanoid robot clean my apartment.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-09T11:49:04.753621+00:00"
+    },
+    {
+      "id": "bf46f0cae61eb4cb",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "It could help robots find their way around. Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-09T11:49:04.220955+00:00"
+    },
+    {
+      "id": "80512726d8c552a1",
+      "title": "Big Green Machine",
+      "url": "https://heatmap.news/daily/nrdc-sierra-club-big-green",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T02:06:37+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:03.098187+00:00"
+    },
+    {
+      "id": "7c53d3e9b6e1a61f",
+      "title": "The Farm Bill Has a Big Win for Ethanol",
+      "url": "https://heatmap.news/am/farm-bill-ethanol",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T13:30:02+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:02.552830+00:00"
+    },
+    {
+      "id": "7f1124c44a054e07",
+      "title": "Can Energy Demand Spark Lasting Innovation?",
+      "url": "https://heatmap.news/podcast/can-energy-demand-spark-lasting-innovation",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T14:29:14+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:02.008104+00:00"
+    },
+    {
+      "id": "7bc1855ea3d2253b",
+      "title": "Transcript: Can Energy Demand Spark Lasting Innovation?",
+      "url": "https://heatmap.news/podcast/transcript-can-energy-demand-spark-lasting-innovation",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T14:30:37+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Subscribe to “Load Bearing” and find this episode on Apple Podcasts, Spotify, Amazon, or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:01.464746+00:00"
+    },
+    {
+      "id": "aab3b2210eec5310",
+      "title": "BAAJA Is Now Law. Here’s What Happens Next.",
+      "url": "https://heatmap.news/politics/baaja-implementation-timeline",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-08T19:27:55+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:00.919058+00:00"
+    },
+    {
+      "id": "24393c745eab3632",
+      "title": "Data Center Non-Disclosure Agreements Might Be Going Away",
+      "url": "https://heatmap.news/daily/data-center-non-disclosure-agreements-might-be-going-away",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-09T00:04:32+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 30,
+      "fetched_at": "2026-12-09T11:49:00.372365+00:00"
+    },
+    {
+      "id": "cc3d82bf2b3c2d7f",
+      "title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "source_name": "Not Boring",
+      "source_type": "substack",
+      "published_at": "2026-12-08T13:57:07+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Join 285,231 smart, curious folks by subscribing here:\nHi friends 👋,\nHappy Tuesday! A few months ago, Tsung Xu (who co-wrote Expanding the Radius of Daily Life with me) introduced me to Jason Marks, the CEO of TELO Trucks. I’d seen pictures of TELOs on twitter and had been curious about the thinking behind smaller trucks, so when we spoke, I asked Jason and he went off on a thrilling extemporaneous riff on the history of automotive industry design, manufacturing, economics, characters, and recent technological developments to explain why now was exactly the time to be building something like TELO, and the chance he’d been waiting for his whole life.",
+      "signal": "",
+      "estimated_read_minutes": 59,
+      "fetched_at": "2026-12-09T11:48:59.106721+00:00"
+    },
     {
       "id": "f9db7d305a0ec491",
       "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
@@ -7660,162 +7825,6 @@
       "signal": "",
       "estimated_read_minutes": 2,
       "fetched_at": "2026-09-29T05:58:12.614961+00:00"
-    },
-    {
-      "id": "f749a2b12db8d493",
-      "title": "Weekend Storms Knock Out Power for Hundreds of Thousands of Americans",
-      "url": "https://heatmap.news/am/storms-power-grid",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-28T11:54:07+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 45,
-      "fetched_at": "2026-09-29T05:58:10.402515+00:00"
-    },
-    {
-      "id": "cd458d3b3ac8dbda",
-      "title": "The Great Solar Repowering",
-      "url": "https://heatmap.news/energy/solar-repowering-study",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-28T13:00:06+00:00",
-      "sectors": [
-        "Climate",
-        "Semiconductors"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-09-29T05:58:09.778866+00:00"
-    },
-    {
-      "id": "6e0464073388b53b",
-      "title": "Scoop: Arevia Power’s ‘Evolution’ From Solar to Gas and Data Centers",
-      "url": "https://heatmap.news/energy/arevia-power-data-centers",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-28T17:57:12+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-09-29T05:58:09.183580+00:00"
-    },
-    {
-      "id": "4429283eceef3f5f",
-      "title": "Should You Trust a Politician’s Pivot on Data Centers?",
-      "url": "https://heatmap.news/ideas/2026-governors-data-centers",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-28T19:27:51+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-09-29T05:58:08.591092+00:00"
-    },
-    {
-      "id": "ec497d4d5f663356",
-      "title": "The Long-Term Risk of Trump’s Fuel Economy Rollback",
-      "url": "https://heatmap.news/daily/trump-cafe-rollback-risk",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-28T23:46:29+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-09-29T05:58:07.993015+00:00"
-    },
-    {
-      "id": "d11fe88d622e8821",
-      "title": "Reading List 2026-09-26",
-      "url": "https://www.construction-physics.com/p/reading-list-2026-09-26",
-      "source_name": "Construction Physics",
-      "source_type": "substack",
-      "published_at": "2026-09-26T10:17:46+00:00",
-      "sectors": [
-        "Robotics",
-        "Semiconductors"
-      ],
-      "excerpt": "This week we look at ASML’s lack of European sales, a California distributed power plant, Starlink as a planetary barometer, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. No essay this week, but a more involved piece about how the AI that powers modern robots works will be out next week.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-09-27T05:30:51.387896+00:00"
-    },
-    {
-      "id": "bc8358dd4329aa49",
-      "title": "Young organs may not be a fountain of youth for recipients",
-      "url": "https://www.technologyreview.com/2026/09/25/1145083/young-organs-may-not-be-a-fountain-of-youth-for-recipients/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-25T09:00:00+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "Around this time last year I was attending an aging conference in Manchester, listening to a talk about fly aging, when my phone started pinging. News outlets were reporting that a hot mic had caught Russia’s and China’s leaders discussing the possibility of living forever. “With the developments of biotechnology, human organs can be continuously transplanted, and people can live younger and younger, and even achieve immortality,” Russia’s Vladimir Putin reportedly told China’s Xi Jinping.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-26T05:16:03.380623+00:00"
-    },
-    {
-      "id": "c2d047e87e05c592",
-      "title": "The Pentagon wants $30 million to build an AI-powered lie detector",
-      "url": "https://www.technologyreview.com/2026/09/25/1145144/pentagon-ai-lie-detector/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-25T09:16:25+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "Experts say AI-enabled lie detection is “the worst of both worlds.”\nThe US government wants to spend $30.3 million over the next five years on an improved form of lie detector, according to a Department of Defense budget request. The program, called Polygraph+ or Polygraph Next, will focus on scoring algorithms that use artificial intelligence and machine learning and on a technique called “standoff sensing,” which refers to the ability to take physiological readings without attaching a device to a subject’s person. According to details of the budget document, which were first reported by Inside Defense, the project will “modernize federal polygraph and credibility assessment technologies” to improve their accuracy and reliability.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-09-26T05:16:02.647432+00:00"
-    },
-    {
-      "id": "a3747e3b7a3a28cc",
-      "title": "The Download: the Pentagon’s AI-powered lie detector and young organ limits",
-      "url": "https://www.technologyreview.com/2026/09/25/1145157/the-download-pentagon-ai-lie-detector-young-organ-limits/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-25T12:10:00+00:00",
-      "sectors": [
-        "Defence",
-        "MedTech"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. The Pentagon wants $30 million to build an AI-powered lie detector\nThe US government wants to spend $30.3 million over the next five years on an improved lie detector, according to a Department of Defense budget request. The program, called “Polygraph+” or “Polygraph Next,” will focus on scoring algorithms that use AI and machine learning, as well as a technique called “standoff sensing,” which can take physiological readings from a person without attaching a device to them.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-26T05:16:01.905673+00:00"
-    },
-    {
-      "id": "a267f503f23ff803",
-      "title": "Permitting Reform Talks Trail Off",
-      "url": "https://heatmap.news/am/permitting-reform-stumble",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-25T11:41:03+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 22,
-      "fetched_at": "2026-09-26T05:15:59.390223+00:00"
     }
   ]
 }
