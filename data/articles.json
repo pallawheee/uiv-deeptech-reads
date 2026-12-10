@@ -1,6 +1,164 @@
 {
-  "last_updated": "2026-12-09T11:49:20.956789+00:00",
+  "last_updated": "2026-12-10T14:41:48.270324+00:00",
   "articles": [
+    {
+      "id": "93dd2e8fc7ed9ea8",
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-09T14:00:01+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads. The strategy represents an about-face from every other AI data center in the world.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-10T14:41:31.293308+00:00"
+    },
+    {
+      "id": "ae2b6dd52cc2e9ac",
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-09T19:00:02+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "The premise that AI will substantially reconfigure labor markets is well established. The 2025 World Economic Forum Future of Jobs Report—drawing on responses from more than 1,000 employers across 55 economies—projected that AI-driven structural labor-market churn would affect the equivalent of 22 percent of today’s jobs by 2030. About 170 million roles would be created, the report predicted, but 92 million would be displaced, for a net gain of 78 million positions.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-10T14:41:30.728987+00:00"
+    },
+    {
+      "id": "50882c504e9303af",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-09T13:10:00+00:00",
+      "sectors": [
+        "Defence",
+        "Robotics",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world\nNiantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company is a spinout from Niantic, which created the hugely popular mobile game Pokémon Go.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-10T14:41:29.325854+00:00"
+    },
+    {
+      "id": "34ea868c5a2e5c0f",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-09T14:22:13+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "In partnership withPlaid\nAt financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring lengthy follow-up, and the information was too readily falsified. To address these challenges, Fundwell adopted direct access to verified financial data.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-10T14:41:28.631223+00:00"
+    },
+    {
+      "id": "9d71440dbde09867",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "sectors": [
+        "Defence",
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "We checked if it’s on track\nThe technical forecasts in “AI 2027” are mostly accurate. But we’ll see if its wilder predictions are prescient or science fiction. In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-10T14:41:27.946275+00:00"
+    },
+    {
+      "id": "51195e649a60eda9",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be able to close a lot of these stations before drivers of gas cars are truly inconvenienced.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-10T14:41:27.229932+00:00"
+    },
+    {
+      "id": "79ef3913df7194ed",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-10T13:10:00+00:00",
+      "sectors": [
+        "Defence",
+        "Robotics",
+        "Climate",
+        "Cybersecurity"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track\nIn April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict, in extreme detail, exactly how AI might develop.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-10T14:41:26.541834+00:00"
+    },
+    {
+      "id": "938cb31107d7b59f",
+      "title": "Westinghouse Makes a Bid to Sell Saudi Arabia the AP1000",
+      "url": "https://heatmap.news/am/saudi-westinghouse-aoc",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-09T14:06:15+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "And when air capture didn’t take off, they looked for another thing,” Eli Hornstein, founder of biological methane abatement and removal startup Elysia Creative Biology, told me, describing efforts to fund machines to pull CO2 directly from the air. Now, he said, the private philanthropies backing methane research are asking, “what is the next thing that could be fast? Because the last things we funded were not fast enough.”\nIt’s still far from clear, however, what methane mitigation and removal strategies are technically or economically viable.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-10T14:41:24.858780+00:00"
+    },
+    {
+      "id": "37d90fa5579ecc23",
+      "title": "The Startups Trying to Destroy Methane",
+      "url": "https://heatmap.news/climate-tech/methane-removal",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-09T16:23:19+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "So as the world careens past our target of limiting warming to 1.5 degrees Celsius, some scientists and philanthropists are now turning their focus to removing other greenhouse gases, particularly methane. This powerful pollutant traps far more heat per ton than carbon dioxide — roughly 80 times as much over the first 20 years after its release. Removing it from ambient air could therefore offer a more immediate way to slow global warming.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-10T14:41:24.235411+00:00"
+    },
+    {
+      "id": "c87be236890953eb",
+      "title": "OpenAI’s Energy Use Follows a Surprising Pattern",
+      "url": "https://heatmap.news/daily/openais-energy-use-follows-a-bizarre-pattern",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-09T23:38:19+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "And when air capture didn’t take off, they looked for another thing,” Eli Hornstein, founder of biological methane abatement and removal startup Elysia Creative Biology, told me, describing efforts to fund machines to pull CO2 directly from the air. Now, he said, the private philanthropies backing methane research are asking, “what is the next thing that could be fast? Because the last things we funded were not fast enough.”\nIt’s still far from clear, however, what methane mitigation and removal strategies are technically or economically viable.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-10T14:41:23.640574+00:00"
+    },
     {
       "id": "410b7bf0ee605a1a",
       "title": "The Download: The retro tech revival and AI’s communication problem",
@@ -7668,163 +7826,6 @@
       "signal": "",
       "estimated_read_minutes": 5,
       "fetched_at": "2026-09-30T05:47:51.889793+00:00"
-    },
-    {
-      "id": "ca75c72188ee98a0",
-      "title": "Coming soon: Our 2026 list of Climate Tech Companies to Watch",
-      "url": "https://www.technologyreview.com/2026/09/29/1145183/2026-climate-tech-companies-to-watch-preview/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-29T11:00:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Earlier this month, the UN announced the planet will tip past 1.5 ˚C of warming, “likely within the next few years,” squashing any lingering hope that nations would cut emissions fast enough to achieve the loftiest goal of the Paris climate agreement. In the US, the world’s second-largest-emitting country, its leader continues to deny climate realities and unravel climate policies. Big Tech is backpedaling on its climate ambitions, as companies race to build massive AI data centers.",
-      "signal": "",
-      "estimated_read_minutes": 3,
-      "fetched_at": "2026-09-30T05:47:51.211443+00:00"
-    },
-    {
-      "id": "55fc3b08361fd566",
-      "title": "The Download: climate tech companies to watch and AI’s discovery problem",
-      "url": "https://www.technologyreview.com/2026/09/29/1145249/the-download-climate-tech-ai-scientific-discovery/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-29T12:10:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Coming soon: our 2026 list of Climate Tech Companies to Watch\nWith the planet nearing 1.5 °C of warming, climate policies being unraveled, and Big Tech backpedaling on its climate ambitions, it can be tempting to give in to climate doom and defeatism. But despite the headwinds, the world has still made incredible progress.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-30T05:47:50.564334+00:00"
-    },
-    {
-      "id": "eed75ced7415b6df",
-      "title": "The TVA’s Big Nuclear Project Gets the Green Light",
-      "url": "https://heatmap.news/am/permitting-reform-deal",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-29T12:11:19+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 22,
-      "fetched_at": "2026-09-30T05:47:48.417012+00:00"
-    },
-    {
-      "id": "6fa172f2cef50a1e",
-      "title": "Which AI Models Use the Most Energy?",
-      "url": "https://heatmap.news/energy/sustainable-ai-model-dashboard",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-29T13:00:03+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 29,
-      "fetched_at": "2026-09-30T05:47:47.703888+00:00"
-    },
-    {
-      "id": "888eb732aeb35678",
-      "title": "Prior Straits",
-      "url": "https://heatmap.news/daily/oil-flow-hormuz-normalizing",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T01:14:12+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 26,
-      "fetched_at": "2026-09-30T05:47:46.986725+00:00"
-    },
-    {
-      "id": "218fb105a6150f98",
-      "title": "Here’s How Delhi Achieved Its Epic Power-Grid Fix",
-      "url": "https://spectrum.ieee.org/delhi-electricity-loss",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-28T13:00:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "It’s still dark outside, and I’m in the kitchen preparing breakfast, packing lunches, and getting my two children ready to catch the school bus when, for the third time in a week, the power goes out. No lights, no mixer to finish my daughter’s puttu—her favorite rice dish—no kettle, no toaster. The bathroom is dark, and the kids are upset.",
-      "signal": "",
-      "estimated_read_minutes": 17,
-      "fetched_at": "2026-09-29T05:58:15.372497+00:00"
-    },
-    {
-      "id": "4fb12caa068b2f9c",
-      "title": "A New IEEE STEM Book Series for Tweens from TryEngineering",
-      "url": "https://spectrum.ieee.org/ieee-stem-books-tweens-tryengineering",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-28T18:00:03+00:00",
-      "sectors": [
-        "Climate",
-        "Semiconductors"
-      ],
-      "excerpt": "The technologies shaping our world, including in the realms of artificial intelligence, electric vehicles, and ocean exploration, are evolving rapidly. Helping young learners understand the concepts is essential to preparing the next generation of problem-solvers, creators, and engineers. TryEngineering has introduced a STEM book series for youngsters ages 8 to 12 through the Lerner Publishing Group.",
-      "signal": "",
-      "estimated_read_minutes": 3,
-      "fetched_at": "2026-09-29T05:58:14.797528+00:00"
-    },
-    {
-      "id": "9b8486475fb0050a",
-      "title": "Who’s liable when AI agents go rogue?",
-      "url": "https://www.technologyreview.com/2026/09/28/1145197/whos-liable-when-ai-agents-go-rogue/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-28T08:06:22+00:00",
-      "sectors": [
-        "Cybersecurity"
-      ],
-      "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of technology to help you understand what’s coming next. Over the past few months, a cascade of cyberattacks by AI agents has stunned the world. In July, OpenAI disclosed that a swarm of its agents had escaped their sandbox and hacked into the AI platform Hugging Face to cheat on a cybersecurity test.",
-      "signal": "",
-      "estimated_read_minutes": 11,
-      "fetched_at": "2026-09-29T05:58:13.955685+00:00"
-    },
-    {
-      "id": "403fbce0d7a377e6",
-      "title": "The Download: rogue agent liability and the AI Hype Index",
-      "url": "https://www.technologyreview.com/2026/09/28/1145202/the-download-rogue-agent-liability-and-the-ai-hype-index/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-28T12:10:00+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure",
-        "Cybersecurity"
-      ],
-      "excerpt": "Over the past few months, a cascade of cyberattacks by AI agents has stunned the world. In July, OpenAI disclosed that a swarm of its agents had escaped their sandbox and hacked into the AI platform Hugging Face to cheat on a cybersecurity test. Many experts say it’s only a matter of time until there’s a more damaging incident where AI agents bypass sandboxes to access systems they shouldn’t.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-29T05:58:13.313711+00:00"
-    },
-    {
-      "id": "032b0e2a6b1375f5",
-      "title": "Roundtables: The Deadly Failures of The Virtual Border Wall",
-      "url": "https://www.technologyreview.com/2026/09/28/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-28T22:17:07+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Available only for MIT Technology Review subscribers. Listen to the session or watch below\nThe US has spent billions building a “virtual wall” of surveillance towers along its southern border over the past 25 years, promising they will help detect and apprehend border crossers and save lives. But a groundbreaking investigation by MIT Technology Review has documented over a thousand people who moved through areas watched by these towers without being reached or apprehended, and who ultimately died there.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-09-29T05:58:12.614961+00:00"
     }
   ]
 }
