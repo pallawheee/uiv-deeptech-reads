@@ -1,6 +1,249 @@
 {
-  "last_updated": "2026-12-10T14:41:48.270324+00:00",
+  "last_updated": "2026-12-11T15:32:02.842990+00:00",
   "articles": [
+    {
+      "id": "78913ed36c7f636c",
+      "title": "The Year Of Neoclouds: India’s Data Centre In The AI Era",
+      "url": "https://inc42.com/features/the-year-of-neoclouds-indias-data-centre-in-the-ai-era/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-11T07:11:38+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-11T15:32:02.342657+00:00"
+    },
+    {
+      "id": "2a594c7738754d22",
+      "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
+      "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-11T10:13:50+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-11T15:32:00.690141+00:00"
+    },
+    {
+      "id": "4712002a023699df",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-11T13:06:01+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-11T15:31:42.138247+00:00"
+    },
+    {
+      "id": "a58b91c7b6c9ff32",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-10T10:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Available only for MIT Technology Review subscribers. Listen to the session or watch below\nAs 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead.",
+      "signal": "",
+      "estimated_read_minutes": 2,
+      "fetched_at": "2026-12-11T15:31:41.336528+00:00"
+    },
+    {
+      "id": "dedb747dae02217f",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid fertilization, or help personalize fertility treatments.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-11T15:31:40.621874+00:00"
+    },
+    {
+      "id": "f2b59930b436ab2a",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "These just missed the cut but are likely to make a splash in the near future. Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-11T15:31:39.932872+00:00"
+    },
+    {
+      "id": "0dc7315e27f72312",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-11T13:10:00+00:00",
+      "sectors": [
+        "Defence",
+        "Robotics",
+        "Climate",
+        "MedTech",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of doctors and scientists exploring ways to improve IVF using AI and automation, from screening sperm to aiding fertilization.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-11T15:31:39.207192+00:00"
+    },
+    {
+      "id": "9323e98a2dbe4ddf",
+      "title": "The Fed Raises Rates — and Signals More Hikes to Come",
+      "url": "https://heatmap.news/am/fed-rate-hike-openai",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-10T12:14:33+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Fed hikes rates, signals it may go even higher\nGone are the days of the post-recession 2010s, when rates were so low that the world’s central banks engaged in a strategy called quantitative easing that pumped money into the economy by buying up government bonds and mortgage-backed securities. On Tuesday, the Federal Reserve raised the benchmark federal interest rates by a quarter point to a range between 4% and 4.25%. The second hike in three months won unanimous approval by the 12-person committee of Fed governors.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-11T15:31:37.091652+00:00"
+    },
+    {
+      "id": "5be57ca42676c427",
+      "title": "What the Permitting Fight Was Really About for Tribes",
+      "url": "https://heatmap.news/ideas/baaja-nhpa-tribes",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-10T15:46:18+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The bill, which expedites federal permitting processes at the expense of tribal rights as well as environmental concerns, is now law. Most coverage and commentary framed the bill as a battle between construction and conservation. This was one important dimension of the bill, though not the one that speaks to hundreds — even thousands — of years of North American history.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-11T15:31:36.438813+00:00"
+    },
+    {
+      "id": "60eeeedded3510be",
+      "title": "Utah to El Niño: Give Us Your Worst!",
+      "url": "https://heatmap.news/adaptation/utah-el-nino-ski",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-10T21:03:21+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The legislation limits both the government’s responsibility to confer with tribes on undertakings that would impact their historic properties and the time and space tribes have to respond. From a tribal perspective, this is a story as old as America: Yet more settlement, extraction, and development — pipelines, data centers, transmission lines, mines, wind farms, oil wells, fracking rigs, etc. — on ancestral tribal lands, and not infrequently at tribes’ expense.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-11T15:31:35.849944+00:00"
+    },
+    {
+      "id": "3f3b1c510cb18f32",
+      "title": "The Enormous Gas-Powered Data Center Behind a Market Dip",
+      "url": "https://heatmap.news/daily/the-enormous-gas-powered-data-center-behind-a-market-dip",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T00:11:42+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The legislation limits both the government’s responsibility to confer with tribes on undertakings that would impact their historic properties and the time and space tribes have to respond. From a tribal perspective, this is a story as old as America: Yet more settlement, extraction, and development — pipelines, data centers, transmission lines, mines, wind farms, oil wells, fracking rigs, etc. — on ancestral tribal lands, and not infrequently at tribes’ expense.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-11T15:31:35.251525+00:00"
+    },
+    {
+      "id": "bc02d7d05f9c19f5",
+      "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+      "url": "https://heatmap.news/am/manchin-ira-europe-electricity",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T12:37:08+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The legislation limits both the government’s responsibility to confer with tribes on undertakings that would impact their historic properties and the time and space tribes have to respond. From a tribal perspective, this is a story as old as America: Yet more settlement, extraction, and development — pipelines, data centers, transmission lines, mines, wind farms, oil wells, fracking rigs, etc. — on ancestral tribal lands, and not infrequently at tribes’ expense.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-11T15:31:34.606163+00:00"
+    },
+    {
+      "id": "a19cf47b0e900f08",
+      "title": "Transcript: Permitting Reform’s Next Big Step Is an Unprecedented FERC-athon",
+      "url": "https://heatmap.news/podcast/shift-key-165-gretchen-kershaw-ferc-baaja-transcript",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T15:05:38+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Subscribe to “Shift Key” and find this episode on Apple Podcasts, Spotify, Amazon, YouTube, or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Robinson Meyer:\nHello, it’s Friday, December 11, and the permitting reform bill was signed into law last week.",
+      "signal": "",
+      "estimated_read_minutes": 53,
+      "fetched_at": "2026-12-11T15:31:34.048568+00:00"
+    },
+    {
+      "id": "3df2f007bcb92952",
+      "title": "Permitting Reform’s Next Big Step Is a FERC-athon",
+      "url": "https://heatmap.news/podcast/shift-key-165-gretchen-kershaw-ferc-baaja",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T15:06:18+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Robinson Meyer:\nHello, it’s Friday, December 11, and the permitting reform bill was signed into law last week. But signing the law is not the end of the story. Now the government needs to implement it.",
+      "signal": "",
+      "estimated_read_minutes": 53,
+      "fetched_at": "2026-12-11T15:31:33.428842+00:00"
+    },
+    {
+      "id": "d08fad4fe6cf5667",
+      "title": "Weekly Dose of Optimism #223",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+      "source_name": "Not Boring",
+      "source_type": "substack",
+      "published_at": "2026-12-11T13:21:41+00:00",
+      "sectors": [
+        "Robotics",
+        "MedTech"
+      ],
+      "excerpt": "This was a pretty magical week, and of course, an optimism-packed one. This Week’s Weekly Dose is brought to you by… Runway\nOver the past couple of months, I’ve been making lots and lots of videos with Runway, including the title gifs and explainers in the Weekly Dose. One idea: make your friends and family personalized videos for the holidays.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-11T15:31:32.066275+00:00"
+    },
     {
       "id": "93dd2e8fc7ed9ea8",
       "title": "New Data Center Demos an Energy-Saving Mode",
@@ -7596,236 +7839,6 @@
       "signal": "",
       "estimated_read_minutes": 6,
       "fetched_at": "2026-10-02T05:58:05.673305+00:00"
-    },
-    {
-      "id": "c2db95e9b2986c0f",
-      "title": "Exclusive: Stellantis-Backed Geothermal Startup Prepares to SPAC",
-      "url": "https://heatmap.news/energy/controlled-thermal-resources-stellantis",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-01T10:00:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 43,
-      "fetched_at": "2026-10-02T05:58:04.295361+00:00"
-    },
-    {
-      "id": "0c092aeab66ac19c",
-      "title": "The Permitting Reform Bill Just Dropped",
-      "url": "https://heatmap.news/am/permitting-reform-baaja",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-01T12:07:09+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 43,
-      "fetched_at": "2026-10-02T05:58:03.714040+00:00"
-    },
-    {
-      "id": "9db23f054c3456a6",
-      "title": "The Climate Tech Winners and Losers of the Senate’s Permitting Bill",
-      "url": "https://heatmap.news/climate-tech/baaja-climate-tech",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-01T23:10:23+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 41,
-      "fetched_at": "2026-10-02T05:58:03.126195+00:00"
-    },
-    {
-      "id": "2400c6adbdf8d1ac",
-      "title": "The Senate Permitting Deal Contains a Data Center Double Tap",
-      "url": "https://heatmap.news/daily/data-center-permitting-deal",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T01:00:45+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 26,
-      "fetched_at": "2026-10-02T05:58:02.323292+00:00"
-    },
-    {
-      "id": "ef80a011de3290fc",
-      "title": "Understanding the AI That Drives Robots",
-      "url": "https://www.construction-physics.com/p/understanding-the-ai-that-drives",
-      "source_name": "Construction Physics",
-      "source_type": "substack",
-      "published_at": "2026-10-01T12:04:36+00:00",
-      "sectors": [
-        "Robotics",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Startups NEURA Robotics and Figure AI raised $1.4 billion and $1 billion, respectively, and Apptronik raised $520 million. China’s Unitree went public, raising roughly $900 million, and Agility Robotics plans to go public via SPAC later this year. A few weeks ago China held the second annual World Humanoid Robot Games, showing humanoid robots performing all manner of impressive physical feats.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-10-02T05:58:01.197571+00:00"
-    },
-    {
-      "id": "93178b4832ae6057",
-      "title": "Building The Material Backbone For Modern Interiors Gravity Secures 15 Million In Equity And Debt",
-      "url": "https://3one4capital.com/blogs/building-the-material-backbone-for-modern-interiors-gravity-secures-15-million-in-equity-and-debt",
-      "source_name": "3one4 Capital",
-      "source_type": "blog",
-      "published_at": "2026-10-01T06:17:55.613049+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Founded by Saurabh Jain and Lalit Mittal, former senior leaders at Livspace, Gravity is building the full-stack operating platform for India's premium interior materials market. By consolidating specialist category businesses across the kitchen and wardrobe sectors onto a unified technology, distribution, and key-account backbone, Gravity solves the deep operational complexity that design-and-build studios, modular showrooms, and architects navigate daily. Modernising India's $15 billion design-specified material market requires consolidating fragmented supplier networks onto a unified, tech-enabled operating platform.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-01T06:17:55.613586+00:00"
-    },
-    {
-      "id": "5891bface3a0f201",
-      "title": "IEEE Celebrates Innovators Shaping the Future",
-      "url": "https://spectrum.ieee.org/ieee-technical-field-awards-2027",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-30T18:00:02+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "The honorees are selected by the IEEE Awards Board based on their extraordinary technical achievements, societal impact, and leadership in specialized engineering disciplines and are approved by the IEEE Board of Directors. “The 2027 IEEE Technical Field Award recipients embody the relentless spirit of innovation and ingenuity that defines our global community,” said Mary Ellen Randall, 2026 IEEE president and CEO in a news release. “Across microelectronics, artificial intelligence, medical robotics, wireless networks, energy conversion, and technical education, their groundbreaking accomplishments continue to push the boundaries of science and solve critical challenges for the benefit of humanity.”\nIEEE Technical Field Award recipients\nIEEE Biomedical Engineering Award\nSponsors: IEEE Engineering in Medicine and Biology, IEEE Circuits and Systems, and IEEE Signal Processing societies\nIEEE Life Fellow Kullervo Hynynen\nSunnybrook Research Institute in Toronto, and the University of Toronto\n“For pioneering contributions to the development, advancement, and clinical translation of therapeutic ultrasound.”\nIEEE Cledo Brunetti Award\nSponsor: The Brunetti Bequest\nIEEE Member Edward Charles Gage\nIEEE Fellow Ganping Ju\nIEEE Fellow Jan-Ulrich Thiele\nSeagate Technology in Cupertino, Calif.",
-      "signal": "",
-      "estimated_read_minutes": 8,
-      "fetched_at": "2026-10-01T06:17:48.552881+00:00"
-    },
-    {
-      "id": "90b4f3c66f173b08",
-      "title": "Transcript: Al Gore on AI, ‘An Inconvenient Truth,’ and the Biggest Surprises of the Past 20 Years",
-      "url": "https://heatmap.news/podcast/shift-key-153-al-gore-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T09:00:06+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 57,
-      "fetched_at": "2026-10-01T06:17:46.293181+00:00"
-    },
-    {
-      "id": "4a05e4eb9e7156a5",
-      "title": "Al Gore on AI, ‘An Inconvenient Truth,’ and the Biggest Surprises of the Past 20 Years",
-      "url": "https://heatmap.news/podcast/shift-key-153-al-gore",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T09:10:06+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 39,
-      "fetched_at": "2026-10-01T06:17:45.645421+00:00"
-    },
-    {
-      "id": "70fed7263b65bbdd",
-      "title": "The Startup Raising $17 Million for Super-Thin, Wall-Mounted Batteries",
-      "url": "https://heatmap.news/climate-tech/novele-series-a",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T12:00:05+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 33,
-      "fetched_at": "2026-10-01T06:17:44.993918+00:00"
-    },
-    {
-      "id": "8a8650c4a0f91f72",
-      "title": "Britain Launches a State-Owned Power Grid Company",
-      "url": "https://heatmap.news/am/great-british-grid",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T12:01:11+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 39,
-      "fetched_at": "2026-10-01T06:17:44.401532+00:00"
-    },
-    {
-      "id": "7689cc19edd85628",
-      "title": "The Senate’s Big Bipartisan Permitting Deal, Explained",
-      "url": "https://heatmap.news/politics/bipartisan-permitting-reform",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-09-30T23:28:39+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 41,
-      "fetched_at": "2026-10-01T06:17:43.757642+00:00"
-    },
-    {
-      "id": "1fcdb6e1411bb7a0",
-      "title": "A Day in the Life of a Roboticist: Charlie Kemp",
-      "url": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-28T21:48:56+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "His interest in robotics began with the grand challenges of artificial intelligence, and his work has taken him from humanoid robots at MIT to assistive robots for older adults and people with disabilities. \"Working at Hello Robot is a rewarding experience,\" he says. \"I love the community using Stretch robots as research and development platforms.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-09-30T05:47:54.440409+00:00"
-    },
-    {
-      "id": "a8e036c9038bdc44",
-      "title": "Tech to Replace Animal Testing Is Almost Ready. Scientists Are Not",
-      "url": "https://spectrum.ieee.org/alternatives-to-animal-testing",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-09-29T13:00:02+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "It was smaller than a USB stick and made of a clear polymer slab containing narrow channels, which were lined with the type of cells that line a lung’s air sacs and blood vessels. When air was pumped through hollow chambers beside the channels, the device rhythmically expanded and contracted—it “breathed.”\nThis lifelike movement was a dramatic change from previous generations of lung models, which typically used static cultures of lung tissue that were unable to simulate the movements essential to lung function. When exposed to inflammatory proteins and bacteria, Ingber’s artificial lung reacted much as living lungs would.",
-      "signal": "",
-      "estimated_read_minutes": 15,
-      "fetched_at": "2026-09-30T05:47:53.302344+00:00"
-    },
-    {
-      "id": "39ee71682adb2844",
-      "title": "Making AI an asset, not an expense",
-      "url": "https://www.technologyreview.com/2026/09/29/1145186/making-ai-an-asset-not-an-expense/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-09-29T10:43:45+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Provided byHPE\nWhen customers talk about AI costs, the conversation usually starts with token prices and ends with access to the latest, most capable model in the cloud. Do they always need that level of capability? But that is often where the conversation goes.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-09-30T05:47:51.889793+00:00"
     }
   ]
 }
