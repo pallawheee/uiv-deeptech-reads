@@ -1,6 +1,100 @@
 {
-  "last_updated": "2026-12-11T15:32:02.842990+00:00",
+  "last_updated": "2026-12-12T14:58:29.190922+00:00",
   "articles": [
+    {
+      "id": "cbcfeb2ed5ffbfdb",
+      "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
+      "url": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-12T09:59:35+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-12T14:58:22.370926+00:00"
+    },
+    {
+      "id": "f5be1c342a452a13",
+      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+      "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-11T19:00:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "The program is supported by multiple IEEE societies and the IEEE Foundation. ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-12T14:58:11.484854+00:00"
+    },
+    {
+      "id": "868effc4f7f41eb8",
+      "title": "What If Data Centers Were Smaller?",
+      "url": "https://heatmap.news/plus/the-fight/qa/karl-andersen-lektra",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T18:12:55+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The notice came after the Army struck agreements for two other data centers at military bases. In March, the military declared that it had selected Carlyle, the global investment firm, to build a hyperscale project at Fort Bliss in Texas, and CyrusOne for a comparably large project at the Dugway Proving Ground in Utah. Army officials didn’t start doing this out of nowhere.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-12T14:58:09.735529+00:00"
+    },
+    {
+      "id": "5046a9ab40b3e654",
+      "title": "The Fish Standing in the Way of an Alabama Data Center",
+      "url": "https://heatmap.news/plus/the-fight/hotspots/project-marvel-qts",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T18:13:44+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The notice came after the Army struck agreements for two other data centers at military bases. In March, the military declared that it had selected Carlyle, the global investment firm, to build a hyperscale project at Fort Bliss in Texas, and CyrusOne for a comparably large project at the Dugway Proving Ground in Utah. Army officials didn’t start doing this out of nowhere.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-12T14:58:09.171581+00:00"
+    },
+    {
+      "id": "2cf05a2756692fec",
+      "title": "These Communities Fought Data Centers. They Might Get Them Anyway.",
+      "url": "https://heatmap.news/plus/the-fight/spotlight/army-data-centers",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-11T18:57:13+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure"
+      ],
+      "excerpt": "But nearly half of the bases that have been identified for potential projects are located in communities that have pushed back hard against data centers. On November 20, the Army published a notice asking for proposals to build “commercial power generation facilities and data centers” at nine different bases across the U.S., with the potential for developers to secure at least a 25-year lease. How this is best understood is that these will be proposals for power plants with an option to build an on-site data center, which has to be for either “Top Secret” clearance-level work or for “large-scale” AI and super-computing practices.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-12T14:58:08.618416+00:00"
+    },
+    {
+      "id": "cd448a46d51a5117",
+      "title": "Reading List 12/12/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-12-12T13:02:22+00:00",
+      "sectors": [
+        "Defence",
+        "Semiconductors"
+      ],
+      "excerpt": "This week we look at single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more. Roughly 2/rds of the reading list is paywalled, so for full access become a paid subscriber. Housekeeping items this week:\nI was a winner in the newsletter category of a16z’s “Cosign Awards.”\nHousing and Cities\nI previously estimated that the single-stair reforms in the 21st Century ROAD to Housing Act were not particularly important — all they did was require HUD to publish recommendations for adopting single-stair reforms — but they’re apparently important enough that some lawmakers are trying to block funding for it at the behest of firefighters who oppose it.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-12T14:58:07.625448+00:00"
+    },
     {
       "id": "78913ed36c7f636c",
       "title": "The Year Of Neoclouds: India’s Data Centre In The AI Era",
@@ -7746,99 +7840,6 @@
       "signal": "",
       "estimated_read_minutes": 12,
       "fetched_at": "2026-10-03T05:33:13.311312+00:00"
-    },
-    {
-      "id": "79f2bdb4b10ff284",
-      "title": "The New Push for Underwater Data Centers",
-      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-ocean",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T20:00:27+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 17,
-      "fetched_at": "2026-10-03T05:33:12.722440+00:00"
-    },
-    {
-      "id": "f5eea0926ff1a7ba",
-      "title": "Miners Struck Gold With the Senate Permitting Bill",
-      "url": "https://heatmap.news/politics/baaja-mining-waste",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T21:07:54+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 16,
-      "fetched_at": "2026-10-03T05:33:12.127039+00:00"
-    },
-    {
-      "id": "02d39c29f80ab912",
-      "title": "Weekly Dose of Optimism #213",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-213",
-      "source_name": "Not Boring",
-      "source_type": "substack",
-      "published_at": "2026-10-02T12:44:11+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "You might notice that the title card looks a little different than it normally does, and you might also notice that our fifth story comes with its own short film. Over the coming quarter, we’re partnering with our friends at Runway to bring the stories we tell here in the Dose and in not boring to life. I am… not a filmmaker, but I am a writer, and it’s wild to be able to make something that feels like a pro video in just a few prompts, and I’ll get better at it as we go.",
-      "signal": "",
-      "estimated_read_minutes": 8,
-      "fetched_at": "2026-10-03T05:33:10.386254+00:00"
-    },
-    {
-      "id": "b0a68bf94cf796d6",
-      "title": "Electricity Theft Is Rampant, but Delhi Found a Fix",
-      "url": "https://spectrum.ieee.org/electricity-theft",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-01T12:00:02+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "This leaking of electricity happens when it vanishes as heat as well as when it is pilfered by thieves and nonpaying customers. More than half of the countries that track these metrics lost at least 10 percent of their electricity in 2023, according to the World Bank. Losses topped 20 percent for 24 of those nations.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-10-02T05:58:07.399408+00:00"
-    },
-    {
-      "id": "a12347319abe5a66",
-      "title": "How smaller, distributed batteries could help the grid",
-      "url": "https://www.technologyreview.com/2026/10/01/1145435/distributed-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-01T10:00:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "If you want to install a big battery in New York City, you have to cut through a notoriously tough tangle of regulations. That’s made it difficult to get large energy storage projects on the grid. Faced with those obstacles, some startups are getting creative, finding ways to use relatively small batteries in unexpected places, from induction stovetops to food carts.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-10-02T05:58:06.281250+00:00"
-    },
-    {
-      "id": "3cc286caf68eb69a",
-      "title": "The Download: AI “mind-reading” and creative uses for small batteries",
-      "url": "https://www.technologyreview.com/2026/10/01/1145592/the-download-ai-mind-reading-small-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-01T12:10:00+00:00",
-      "sectors": [
-        "Defence",
-        "Robotics",
-        "Climate"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. An AI “mind-reading” tool can reconstruct what you’re looking at based on a brain scan\nA new AI tool can guess what you’re looking at just by analyzing your brain scans—and recreate that image with remarkable precision. It can go the other way too, and predict a person’s brain activity based on what they’re looking at.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-02T05:58:05.673305+00:00"
     }
   ]
 }
