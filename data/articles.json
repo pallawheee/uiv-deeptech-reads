@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-13T13:42:26.933768+00:00",
+  "last_updated": "2026-12-14T14:40:15.516686+00:00",
   "articles": [
+    {
+      "id": "0ff723055c28133b",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-14T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves\nDrug companies pay doctors billions of dollars each year for market research. But a wave of startups is betting pharma will try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-14T14:39:56.087926+00:00"
+    },
+    {
+      "id": "ad76a7f13f9bb0ba",
+      "title": "El Niño Threatens the First Four-Season Rice Recession",
+      "url": "https://heatmap.news/am/rice-price-g20",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-14T13:00:49+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The G20 summit kicks off in Miami\nThe G20 is set to gather in Miami today and tomorrow for the latest summit at which President Donald Trump, who is hosting the leaders of the world’s 20 major rich economies at one of his eponymous golf clubs, plans to promote his “energy abundance” agenda and tout the United States’ efforts to ease permitting on energy infrastructure. “The mention of ‘stable energy flows’ resonates with Trump’s calls for Ukraine to halt its attacks against Russian oil refineries,” Enrico D’Ambrogio, an analyst for the European Parliament, wrote in a briefing for the bloc’s lawmakers. “Energy has been a pressing issue for Washington since Iran closed the Strait of Hormuz following the February 2026 U.S.‑Israeli attacks, increasing U.S.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-14T14:39:53.906182+00:00"
+    },
     {
       "id": "cbcfeb2ed5ffbfdb",
       "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
@@ -7809,37 +7841,6 @@
       "signal": "",
       "estimated_read_minutes": 36,
       "fetched_at": "2026-10-03T05:33:14.507843+00:00"
-    },
-    {
-      "id": "95d7345d704c9aa1",
-      "title": "Why the Senate Permitting Bill Isn’t a ‘Grand Bargain’",
-      "url": "https://heatmap.news/plus/the-fight/qa/josh-freed-third-way-permitting",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T19:52:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-10-03T05:33:13.900352+00:00"
-    },
-    {
-      "id": "1908cf194ff003af",
-      "title": "The Solar Opponents Begging Trump to Intervene in Michigan",
-      "url": "https://heatmap.news/plus/the-fight/hotspots/trump-michigan-silver-maple-solar",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T19:55:16+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 12,
-      "fetched_at": "2026-10-03T05:33:13.311312+00:00"
     }
   ]
 }
