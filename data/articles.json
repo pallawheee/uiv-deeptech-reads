@@ -1,6 +1,203 @@
 {
-  "last_updated": "2026-12-14T14:40:15.516686+00:00",
+  "last_updated": "2026-12-15T19:44:29.720979+00:00",
   "articles": [
+    {
+      "id": "033c0dda288393ba",
+      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+      "url": "https://spectrum.ieee.org/tryengineering-at-20",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-14T19:00:01+00:00",
+      "sectors": [
+        "Climate",
+        "Semiconductors"
+      ],
+      "excerpt": "What began as a website featuring 22 lesson plans has grown into a global ecosystem of educational resources, volunteer programs, student experiences, and professional development opportunities that help inspire the next generation of technology innovators. TryEngineering’s 20th anniversary this year provided an opportunity not only to reflect on the program’s history but also to showcase how it evolves to meet the needs of learners, educators, and volunteers. The 20 Ways to Celebrate 20 Years web page highlights new partnerships, resources, programs, and opportunities for engagement.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-15T19:44:08.384792+00:00"
+    },
+    {
+      "id": "8ba9e3582c13b819",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-15T09:00:02+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-15T19:44:07.674537+00:00"
+    },
+    {
+      "id": "47e14c38dd52abbe",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-15T19:44:06.435054+00:00"
+    },
+    {
+      "id": "9e10593572c267f3",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-15T13:10:00+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics\nToday’s robots are great at planning, but they fail to execute these plans reliably or fast enough. To make progress in execution, most of the field has turned to imitation.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-15T19:44:05.856929+00:00"
+    },
+    {
+      "id": "41e5d21ea2d2b862",
+      "title": "Why This Alaska Town Is Setting Ground Rules for Geoengineering",
+      "url": "https://heatmap.news/climate-tech/alaska-geoengineering",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-14T14:11:02+00:00",
+      "sectors": [
+        "Climate",
+        "Semiconductors"
+      ],
+      "excerpt": "Sure sounds like the profile of an internet-poisoned conspiracy theorist. Crackpottery is hardly marginal anymore. The idea that contrails, the line-shaped clouds of ice crystals that form behind aircraft as water vapor from jet engine exhaust freezes onto tiny particles of soot in the air, are, in fact, “chemtrails,” some kind of substance being administered on an unwilling public by a nameless reptilian elite, is a long-debunked but persistent belief.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-15T19:44:03.801676+00:00"
+    },
+    {
+      "id": "e476e609dda2cd7d",
+      "title": "Don’t Ban Chinese Electric Cars Like This",
+      "url": "https://heatmap.news/daily/dont-ban-chinese-electric-cars-like-this",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T01:53:24+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:44:02.982225+00:00"
+    },
+    {
+      "id": "5435b1db970966ad",
+      "title": "Transcript: Why This Is a Make or Break Week for Wildfires",
+      "url": "https://heatmap.news/podcast/shift-key-166-fix-our-forests-act-transcript",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T10:00:05+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "About 75% of the most destructive wildfires in California’s history have happened just since 2015. And UCLA Research published this year found that Western wildfires now burn about 10 times as much acreage each year as they did in 1985. The forests themselves are getting drier.",
+      "signal": "",
+      "estimated_read_minutes": 40,
+      "fetched_at": "2026-12-15T19:44:02.360961+00:00"
+    },
+    {
+      "id": "6ea542b633bbc50f",
+      "title": "Why This Is a Make or Break Week for Anti-Wildfire Policy",
+      "url": "https://heatmap.news/podcast/shift-key-166-fix-our-forests-act",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T10:10:02+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:44:01.757047+00:00"
+    },
+    {
+      "id": "2f8f7c68329deae4",
+      "title": "The Grid Revolution Is Here",
+      "url": "https://heatmap.news/podcast/load-bearing-maria-pope-pge",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T11:15:03+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:44:01.108576+00:00"
+    },
+    {
+      "id": "52739754a44e9634",
+      "title": "Transcript: The Grid Revolution Is Here",
+      "url": "https://heatmap.news/podcast/transcript-load-bearing-maria-pope",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T11:50:03+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Subscribe to “Load Bearing” and find this episode on Apple Podcasts, Spotify, Amazon, or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:44:00.418447+00:00"
+    },
+    {
+      "id": "13ddeecd1f85a079",
+      "title": "New York Sues Over Another Trump Offshore Wind Deal",
+      "url": "https://heatmap.news/am/rwe-offshore-wind-copper",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T12:29:36+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:43:59.716905+00:00"
+    },
+    {
+      "id": "a8ac69a335e50893",
+      "title": "The Right Way to Fix Electricity Markets",
+      "url": "https://heatmap.news/ideas/hybrid-electricity-markets",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T13:53:02+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 38,
+      "fetched_at": "2026-12-15T19:43:59.039364+00:00"
+    },
     {
       "id": "0ff723055c28133b",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -7652,195 +7849,6 @@
       "signal": "",
       "estimated_read_minutes": 2,
       "fetched_at": "2026-10-06T06:39:12.272882+00:00"
-    },
-    {
-      "id": "34256a6f134d6985",
-      "title": "The Supreme Court Kicks Off with a Big Climate Case",
-      "url": "https://heatmap.news/am/scotus-exxon-boulder",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-05T12:00:16+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 16,
-      "fetched_at": "2026-10-06T06:39:09.534750+00:00"
-    },
-    {
-      "id": "02fbfeb7bc8602e5",
-      "title": "The Booming Market for DIY Fire Protection",
-      "url": "https://heatmap.news/adaptation/wildfire-home-hardening",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-05T17:31:36+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 26,
-      "fetched_at": "2026-10-06T06:39:08.660787+00:00"
-    },
-    {
-      "id": "2ed18e990d8759ca",
-      "title": "What a President Can and Can’t Do Under the Senate Permitting Bill",
-      "url": "https://heatmap.news/politics/baaja-executive-actions",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-05T20:38:07+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 31,
-      "fetched_at": "2026-10-06T06:39:07.770818+00:00"
-    },
-    {
-      "id": "4e2d7eeb2b647a33",
-      "title": "Rivian Rolls to a New Record Quarter",
-      "url": "https://heatmap.news/daily/rivian-record-q3-2026",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-05T21:37:15+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 31,
-      "fetched_at": "2026-10-06T06:39:06.869013+00:00"
-    },
-    {
-      "id": "99203639eb51dfe3",
-      "title": "EmTech Future 2026: When AI Meets Everything",
-      "url": "https://www.technologyreview.com/2026/10/05/1145413/emtech-future-2026-when-ai-meets-everything/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-05T04:00:00+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Yossi Matias, Vice President & Head of Google Research, explores how AI is beginning to reshape biology, infrastructure, manufacturing, and science, and why its greatest impact may come when it intersects with other fields. Step inside the newsroom with our MIT Technology Review editors for sharp analysis and unpublished insights from the team that researches and reports on emerging tech daily. There’s much more to discover\nThese are just two sessions from EmTech Future 2026.",
-      "signal": "",
-      "estimated_read_minutes": 3,
-      "fetched_at": "2026-10-05T06:00:43.124447+00:00"
-    },
-    {
-      "id": "5e4eb382d09ec21a",
-      "title": "Reading List 2026-10-03",
-      "url": "https://www.construction-physics.com/p/reading-list-2026-10-03",
-      "source_name": "Construction Physics",
-      "source_type": "substack",
-      "published_at": "2026-10-03T13:14:44+00:00",
-      "sectors": [
-        "Defence",
-        "Semiconductors"
-      ],
-      "excerpt": "This week we look at a Senate permitting reform bill, the potential of Tesla’s Cybercab, the Navy’s $200 billion worth of shipyard renovations, a possible plan to return a SR-71 to service, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. Housing and Cities\nThe senate has released the text for a permitting reform bill, the Bipartisan American Affordability and Jobs Act.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-10-04T06:09:32.196699+00:00"
-    },
-    {
-      "id": "e5addb39494bae71",
-      "title": "Don’t be fooled—LLMs don’t reason",
-      "url": "https://www.technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-02T08:00:00+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "On an afternoon in Seoul in March 2016, I watched a program I helped build put a stone on the fifth line of a Go board in what looked like a gift to its human opponent. Move 37 in game two of the five-game match looked so absurd that some commentators thought it was a programming glitch. AlphaGo won the game, ultimately triumphing 4-1 over Lee Sedol, one of the greatest professional Go players of all time.",
-      "signal": "",
-      "estimated_read_minutes": 8,
-      "fetched_at": "2026-10-03T05:33:18.402168+00:00"
-    },
-    {
-      "id": "ac45dab29c74c577",
-      "title": "A new contest pits competitors against each other in a race to biological youth",
-      "url": "https://www.technologyreview.com/2026/10/02/1145610/younger-contest-race-to-biological-youth/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-02T09:00:00+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "This week, I officially signed up for an unusual competition. One that rewards competitors for getting younger. I recently turned 40, and I don’t need reminding that both time and my chronological age only tick forward.",
-      "signal": "",
-      "estimated_read_minutes": 8,
-      "fetched_at": "2026-10-03T05:33:17.844903+00:00"
-    },
-    {
-      "id": "9969a2d9eef8138c",
-      "title": "The Download: a biological de-aging contest and why LLMs don’t reason",
-      "url": "https://www.technologyreview.com/2026/10/02/1145666/the-download-biological-de-aging-ai-reasoning/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-02T12:10:00+00:00",
-      "sectors": [
-        "MedTech",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. A new contest pits competitors against each other in a race to biological youth\n—Jessica Hamzelou\nThis week, I officially signed up for an unusual competition. One that rewards competitors for getting younger.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-03T05:33:17.279938+00:00"
-    },
-    {
-      "id": "1943d16791bdd105",
-      "title": "Transcript: Governor Mikie Sherrill on Electricity Prices, Nuclear Power, and Building in New Jersey",
-      "url": "https://heatmap.news/podcast/shift-key-154-mikie-sherrill-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T09:10:06+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 36,
-      "fetched_at": "2026-10-03T05:33:15.706879+00:00"
-    },
-    {
-      "id": "a12caa43f10f0fea",
-      "title": "Governor Mikie Sherrill on Electricity Prices, Nuclear Power, and Building in New Jersey",
-      "url": "https://heatmap.news/podcast/shift-key-154-mikie-sherrill",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T09:10:06+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 36,
-      "fetched_at": "2026-10-03T05:33:15.105700+00:00"
-    },
-    {
-      "id": "0695ca9c1ee4b3f2",
-      "title": "Amazon Joins Other Hyperscalers in Saving Existing Nuclear",
-      "url": "https://heatmap.news/am/amazon-constellation-calvert",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-02T12:05:24+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 36,
-      "fetched_at": "2026-10-03T05:33:14.507843+00:00"
     }
   ]
 }
