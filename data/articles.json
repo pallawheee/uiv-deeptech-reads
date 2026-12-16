@@ -1,6 +1,36 @@
 {
-  "last_updated": "2026-12-15T19:44:29.720979+00:00",
+  "last_updated": "2026-12-16T11:51:30.341717+00:00",
   "articles": [
+    {
+      "id": "e790e8facc3ddd41",
+      "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+      "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-16T08:31:46+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-16T11:51:19.135543+00:00"
+    },
+    {
+      "id": "7368f3e3be9959c5",
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having on the world.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-16T11:51:06.449621+00:00"
+    },
     {
       "id": "033c0dda288393ba",
       "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
@@ -7818,37 +7848,6 @@
       "signal": "",
       "estimated_read_minutes": 5,
       "fetched_at": "2026-10-06T06:39:13.570850+00:00"
-    },
-    {
-      "id": "4edf5c84b7a51c43",
-      "title": "The Download: AI’s popularity paradox and EmTech Future 2026",
-      "url": "https://www.technologyreview.com/2026/10/05/1145711/the-download-ai-popularity-paradox-emtech-future-2026/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-05T12:10:00+00:00",
-      "sectors": [
-        "Robotics",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. People really hate AI, so why can’t they get enough? —Will Douglas Heaven\nOver the summer I talked to the CEO of Springboards, a startup building an LLM designed to come up with a wide variety of responses.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-06T06:39:12.923453+00:00"
-    },
-    {
-      "id": "5f53e39dd9e9fc83",
-      "title": "Bringing predictive analytics to the agentic AI era",
-      "url": "https://www.technologyreview.com/2026/10/05/1143813/bringing-predictive-analytics-to-the-agentic-ai-era/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-05T13:29:32+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "In association withTP\nIn 2026, the question for enterprise AI is no longer whether predictive models can outperform statistical forecasts—that argument is settled. The big question now is how to enable predictive systems to act on their own conclusions without drifting from business intent. The frontier has moved from prediction to autonomous decision making, and the gap between leaders and laggards is widening accordingly.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-06T06:39:12.272882+00:00"
     }
   ]
 }
