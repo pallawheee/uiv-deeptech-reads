@@ -1,6 +1,99 @@
 {
-  "last_updated": "2026-12-16T11:51:30.341717+00:00",
+  "last_updated": "2026-12-17T06:19:36.145022+00:00",
   "articles": [
+    {
+      "id": "5eacef3801997d00",
+      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-16T19:00:01+00:00",
+      "sectors": [
+        "Quantum Computing",
+        "Cybersecurity"
+      ],
+      "excerpt": "Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge, which debuted this year. It sought hands-on, accessible, interactive learning resources designed for children ages 5 to 17.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-17T06:19:17.258187+00:00"
+    },
+    {
+      "id": "b252a38a2ae5174e",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-16T13:00:00+00:00",
+      "sectors": [
+        "Quantum Computing"
+      ],
+      "excerpt": "In partnership withCapital One Software\nFrom accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-17T06:19:16.216925+00:00"
+    },
+    {
+      "id": "c53bd663f882149e",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-16T13:30:00+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure",
+        "Cybersecurity"
+      ],
+      "excerpt": "In association withHitachi Vantara and Cisco\nFor 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-17T06:19:15.631208+00:00"
+    },
+    {
+      "id": "1af95666777c6edb",
+      "title": "Cadillac’s EV Renaissance",
+      "url": "https://heatmap.news/electric-vehicles/cadillac-optiq",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-15T17:50:02+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Their retreat was so awkward I thought perhaps their Jeep had scraped our Optiq EV. Instead, it seems they were just gawking at the monarch orange machine. It was a weird feeling for me — and a very good sign for Cadillac.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-17T06:19:14.227174+00:00"
+    },
+    {
+      "id": "d17f37696016c283",
+      "title": "6 Nuclear Deals in 3 Days",
+      "url": "https://heatmap.news/am/nuclear-deals-deep-sea-mining",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-16T13:12:00+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "A fleet of nuclear deals\nThe atoms of the forthcoming nuclear renaissance have yet to split. It’s been a hell of a week for America’s nuclear companies, with at least two major deals per day:\n- On Wednesday, the Department of Energy is set to announce $5 million in federal funding for nuclear waste recycling startup Curio to build a pilot-scale facility by the end of 2027. - Also on Wednesday, the European small modular reactor developer Newcleo is set to launch its demonstration reactor called Precursor.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-17T06:19:13.426003+00:00"
+    },
+    {
+      "id": "c650cb9dc41009b7",
+      "title": "Rivian’s Play to Dominate Robocars",
+      "url": "https://heatmap.news/electric-vehicles/rivian-d2-robotaxi",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-16T17:37:39+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "At the EV maker’s AI and Autonomy Day in the Bay Area, it showed off what it called the D2, a modified version of Rivian’s R2 electric SUV that is purpose-built to serve as a driverless on-demand vehicle, a.k.a. (The R2 and D2 — and here we thought nerd culture references were reserved for Tesla.)\nWe knew this move was coming. Months earlier, Rivian had announced a billion-dollar investment from Uber that would see the Tesla competitor make driverless cars for the rideshare giant.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-17T06:19:12.877921+00:00"
+    },
     {
       "id": "e790e8facc3ddd41",
       "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
@@ -7753,101 +7846,6 @@
       "signal": "",
       "estimated_read_minutes": 7,
       "fetched_at": "2026-10-07T06:16:11.508097+00:00"
-    },
-    {
-      "id": "d1bed99127349613",
-      "title": "Exclusive: Blaze Energy Raises $6.5 Million for Low-Carbon Shipping Retrofits",
-      "url": "https://heatmap.news/climate-tech/blaze-shipping-fuel",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-06T11:00:04+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 31,
-      "fetched_at": "2026-10-07T06:16:09.713883+00:00"
-    },
-    {
-      "id": "919ec461643a98a7",
-      "title": "Greenland Green Lights a Major Rare Earths Mine",
-      "url": "https://heatmap.news/am/greenland-rare-earths",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-06T11:40:34+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-07T06:16:09.110172+00:00"
-    },
-    {
-      "id": "2cb267ec8088b41d",
-      "title": "Exclusive: Data Center Cancellations Top $260 Billion in 2026",
-      "url": "https://heatmap.news/daily/260-billion-data-center-opposition",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-06T22:16:22+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 17,
-      "fetched_at": "2026-10-07T06:16:08.515847+00:00"
-    },
-    {
-      "id": "0b212c3dbb3b0ad5",
-      "title": "India Promised Its Scientists No Dearth Of Resources It Must Now Shift From Frugality To National Capability",
-      "url": "https://3one4capital.com/blogs/india-promised-its-scientists-no-dearth-of-resources-it-must-now-shift-from-frugality-to-national-capability",
-      "source_name": "3one4 Capital",
-      "source_type": "blog",
-      "published_at": "2026-10-06T06:39:21.545122+00:00",
-      "sectors": [
-        "Defence",
-        "Robotics",
-        "Semiconductors",
-        "Quantum Computing"
-      ],
-      "excerpt": "That takes three things beyond just a cheque: conviction in the builders, a value roadmap for the talent, and Indian buyers who purchase Indian R&D for the long term. In September 2024, at the first meeting of the Governing Board of the Anusandhan National Research Foundation, the Prime Minister told India's scientists that there would be no dearth of resources for their endeavours, and that they should have faith. That promise is a genuine turning point, and it means a lot to a nation of builders and innovators to hear their Prime Minister voice this intent.",
-      "signal": "",
-      "estimated_read_minutes": 11,
-      "fetched_at": "2026-10-06T06:39:21.545658+00:00"
-    },
-    {
-      "id": "e9396e7977a42594",
-      "title": "Smart Car Researcher Wants to Eliminate Stoplights",
-      "url": "https://spectrum.ieee.org/smart-car-researcher-eliminate-stoplights",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-02T18:00:02+00:00",
-      "sectors": [
-        "Defence",
-        "Robotics"
-      ],
-      "excerpt": "Lately, his work has focused on a problem nearly every driver knows well: sitting at a red light with no cross traffic in sight, wondering why it takes so long for the light to turn green. Cassandras, an IEEE Life Fellow, is a professor at Boston University, where he headed its systems engineering division, a graduate program he helped create. Christos Cassandras\nEmployer\nBoston University\nTitle\nProfessor\nMember grade\nLife Fellow\nAlma maters\nYale, Stanford, and Harvard\nHe is the recipient of this year’s IEEE Intelligent Transportation Systems Society Outstanding Research Award for his work on autonomous vehicles and the systems that help them drive—work that could one day get rid of traffic lights altogether.",
-      "signal": "",
-      "estimated_read_minutes": 9,
-      "fetched_at": "2026-10-06T06:39:14.979771+00:00"
-    },
-    {
-      "id": "07a3961b77d07a47",
-      "title": "People really hate AI, so why can’t they get enough?",
-      "url": "https://www.technologyreview.com/2026/10/05/1145682/people-really-hate-ai-so-why-cant-they-get-enough/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-05T08:00:00+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Around the world, a love/hate attitude toward AI is very much the vibe right now. Over the summer I talked to the CEO of Springboards, a startup building an LLM that’s designed to come up with a wider variety of responses than its mainstream rivals do. At the start of the call, he said something that’s been stuck in my head since: “We often say that we’re a self-loathing AI company.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-06T06:39:13.570850+00:00"
     }
   ]
 }
