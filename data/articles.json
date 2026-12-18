@@ -1,6 +1,143 @@
 {
-  "last_updated": "2026-12-17T06:19:36.145022+00:00",
+  "last_updated": "2026-12-18T05:43:19.713629+00:00",
   "articles": [
+    {
+      "id": "ae3d9de5f0b57572",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-18T05:43:07.280721+00:00"
+    },
+    {
+      "id": "32534dffa407f994",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Materials used in chips and motors are at the center of global politics. Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card?",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-18T05:43:06.661901+00:00"
+    },
+    {
+      "id": "9bbad7c0f8840e97",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-17T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. These 10 charts show what changed in AI in 2026\nIt’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-18T05:43:06.061355+00:00"
+    },
+    {
+      "id": "02d160b3780ca025",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-17T18:30:17+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "The Alliance for Longevity Science, Arts & Entertainment is connecting screenwriters and scientists. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-18T05:43:05.443387+00:00"
+    },
+    {
+      "id": "9d3ea4379b5830b7",
+      "title": "The Big Two?",
+      "url": "https://heatmap.news/daily/the-big-two",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-17T01:27:46+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "So back in 1940, in the wake of the New Deal, a coalition of Republicans and conservative Democrats in Congress passed what was called the Walter Logan Act. That bill would have subjected the federal agencies, the federal government, to a huge new amount of administrative paperwork and judicial oversight. The bill was meant to weaken the New Deal.",
+      "signal": "",
+      "estimated_read_minutes": 64,
+      "fetched_at": "2026-12-18T05:43:03.853977+00:00"
+    },
+    {
+      "id": "9e1fed8ff344e34f",
+      "title": "The Trump Administration Bets Billions on Fervo Energy",
+      "url": "https://heatmap.news/am/fervo-doe-chevron",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-17T12:39:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "The Trump administration bets billions on Fervo Energy\nIn October, Heatmap hosted an event on federal energy financing in Washington, D.C., where I interviewed Julie Kozeracki, the acting chief investment officer of the Department of Energy’s Office of Energy Dominance Financing. Since the Trump administration took over, the agency’s in-house lender, formerly known as the Loan Programs Office, has refashioned itself into a funder focused primarily on nuclear power. But when I asked Kozeracki on stage whether — when?",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-18T05:43:03.150973+00:00"
+    },
+    {
+      "id": "1aef74b3f5991ad0",
+      "title": "How El Niño Is Already Showing Up in Electricity Bills",
+      "url": "https://heatmap.news/energy/el-nino-electricity-price-hub",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-17T18:45:37+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Five times this month already, temperatures in New York City have peaked at over 60 degrees Fahrenheit, including one day in the 70s. Most recently, on Tuesday, the high was 63 degrees; for context, the daily low for the same date was 8 degrees, with the average temperature for the day just under 40 degrees. This month’s temperatures, in other words, are more typical of an average day in May, or even June.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2026-12-18T05:43:01.949897+00:00"
+    },
+    {
+      "id": "05a9795f0fca45ee",
+      "title": "Transcript: How Well-Meaning Reformers Accidentally Broke the U.S. Government",
+      "url": "https://heatmap.news/podcast/shift-key-167-why-we-cant-have-nice-things-trasncript",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-17T22:33:07+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "So back in 1940, in the wake of the New Deal, a coalition of Republicans and conservative Democrats in Congress passed what was called the Walter Logan Act. That bill would have subjected the federal agencies, the federal government, to a huge new amount of administrative paperwork and judicial oversight. The bill was meant to weaken the New Deal.",
+      "signal": "",
+      "estimated_read_minutes": 64,
+      "fetched_at": "2026-12-18T05:43:01.137583+00:00"
+    },
+    {
+      "id": "845396c6c2bbf7af",
+      "title": "How Well-Meaning Reformers Accidentally Broke the U.S. Government",
+      "url": "https://heatmap.news/podcast/shift-key-167-why-we-cant-have-nice-things",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-17T22:33:42+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "So back in 1940, in the wake of the New Deal, a coalition of Republicans and conservative Democrats in Congress passed what was called the Walter Logan Act. That bill would have subjected the federal agencies, the federal government, to a huge new amount of administrative paperwork and judicial oversight. The bill was meant to weaken the New Deal.",
+      "signal": "",
+      "estimated_read_minutes": 64,
+      "fetched_at": "2026-12-18T05:43:00.207879+00:00"
+    },
     {
       "id": "5eacef3801997d00",
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
@@ -7704,148 +7841,6 @@
       "signal": "",
       "estimated_read_minutes": 5,
       "fetched_at": "2026-10-07T06:16:16.824081+00:00"
-    },
-    {
-      "id": "29f79f05f7a5771b",
-      "title": "Brimstone and its one-stop process for making cleaner cement and critical minerals",
-      "url": "https://www.technologyreview.com/2026/10/06/1145172/2026-climate-tech-companies-to-watch-brimstone-one-stop-process-making-cleaner-cement-critical-minerals/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "If the company can do both, with the same rocks in the same plant, it would unlock a cleaner and more efficient process for manufacturing building materials, aluminum, steel, and more. Brimstone is a code-switching climate tech company for these polarized political times. The US-based startup—part green cement company, part critical mineral producer—is well positioned to sustain its momentum no matter which party is in power.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:16.169635+00:00"
-    },
-    {
-      "id": "5f02ec49f88eef74",
-      "title": "Energy Dome and its carbon dioxide batteries",
-      "url": "https://www.technologyreview.com/2026/10/06/1145032/2026-climate-tech-companies-to-watch-energy-dome-carbon-dioxide-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "There’s a growing need for long-duration storage to meet energy demand and balance out renewables on the grid. Energy Dome uses compressed carbon dioxide gas in its massive grid batteries, which can deliver power for up to 24 hours. As the world races to meet growing electricity demand, solar and onshore wind power have become the cheapest and quickest-to-deploy sources to install on the grid.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:15.578440+00:00"
-    },
-    {
-      "id": "3368ac9a5eb041b4",
-      "title": "X-energy and its helium-cooled nuclear reactors",
-      "url": "https://www.technologyreview.com/2026/10/06/1145025/2026-climate-tech-companies-to-watch-x-energy-helium-cooled-nuclear-reactors/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "X-energy is developing small modular reactors to satisfy some of the planet’s most power-hungry users: industrial manufacturers that need high temperatures to produce billions of tons of concrete, plastics, fibers, and chemicals. Solar panels and wind turbines are great at producing electricity but what heavy industry also needs is raw heat—and lots of it. The manufacture of concrete, glass, and steel, as well as the production of many chemicals, plastics, and fertilizers, are still highly reliant on fossil fuels to produce that heat.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:14.989305+00:00"
-    },
-    {
-      "id": "6388ce75c7621de5",
-      "title": "Form Energy and its iron batteries",
-      "url": "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Form Energy is building iron-based batteries that can store energy for multiple days. The company is ramping up supply at its factory and signing deals for commercial projects. New solar and wind installations produce electricity more affordably than fossil fuels in most places, but their output varies based on season, time of day, and weather.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:14.423819+00:00"
-    },
-    {
-      "id": "0d99da09dce3c017",
-      "title": "WeLion New Energy and its semi-solid-state batteries",
-      "url": "https://www.technologyreview.com/2026/10/06/1144987/2026-climate-tech-companies-to-watch-welion-semi-solid-state-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "WeLion New Energy is on a quest to make safer, better batteries. The company’s semi-solid-state cells could improve safety and offer greater energy density than lithium-ion batteries to power electric cars, boats, and drones. From the EVs that carry commuters home to the ships that transport goods across countries, more and more vehicles around us are powered by batteries.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:13.753268+00:00"
-    },
-    {
-      "id": "24024425cfd7205a",
-      "title": "Here’s how our climate team picked 10 promising companies to watch",
-      "url": "https://www.technologyreview.com/2026/10/06/1144978/2026-climate-tech-companies-to-watch-how-we-chose/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "As the team at MIT Technology Review set out to choose companies for this year’s edition of our annual list of Climate Tech Companies to Watch, the challenge felt more daunting than any year since we started compiling the list in 2023. This year is shaping up to be one of the hottest ever recorded. The world must begin to reduce greenhouse-gas emissions to address the climate crisis, which is already affecting communities around the globe.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:13.188982+00:00"
-    },
-    {
-      "id": "f7599f2b78a5fa4d",
-      "title": "2026 Climate Tech Companies to Watch",
-      "url": "https://www.technologyreview.com/2026/10/06/1143800/2026-climate-tech-companies-to-watch/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Whether early-stage startup or multinational corporation, the businesses we’ve chosen are working on technologies to help us address climate change or adapt to our warming world. There’s an urgent need for these innovators: We must begin to drastically reduce emissions to avoid the deadliest impacts of climate change, while also contending with its harmful effects. We hope that this list highlights the progress the world is making to tackle the climate crisis, as well as the breadth of solutions required.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-10-07T06:16:12.628685+00:00"
-    },
-    {
-      "id": "241e1c86ce584418",
-      "title": "The Download: 10 climate tech companies to watch",
-      "url": "https://www.technologyreview.com/2026/10/06/1145796/the-download-10-climate-tech-companies-to-watch/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T12:10:00+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure",
-        "Semiconductors",
-        "Cybersecurity"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. 10 climate tech companies to watch\nEach year, MIT Technology Review puts together a list of the most promising climate tech companies in the world. This year, the stakes feel higher than ever.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:12.070512+00:00"
-    },
-    {
-      "id": "4935cae44cf2b152",
-      "title": "Weight-loss drugs show signs of slowing biological aging, say drugmakers",
-      "url": "https://www.technologyreview.com/2026/10/06/1145836/weight-loss-drugs-glp1-lilly-novo-aging-clocks/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T16:40:36+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "Popular weight-loss drugs may do more than help people shed pounds. Drug giants Eli Lilly and Novo Nordisk say patients taking their drugs age less quickly, according to readouts from molecular “aging clocks.”\nSuch clocks assess a person’s biological age by looking at changes to DNA that accumulate with time, or, in newer versions, by tracking levels of key proteins. Both companies found that overweight or diabetic patients taking the drugs, called GLP-1s, had reduced biological age compared to those taking a placebo, although the difference varied widely, depending on which type of clock was used, and what organ was tested.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-10-07T06:16:11.508097+00:00"
     }
   ]
 }
