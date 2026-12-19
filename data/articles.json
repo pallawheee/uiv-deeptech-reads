@@ -1,6 +1,194 @@
 {
-  "last_updated": "2026-12-18T05:43:19.713629+00:00",
+  "last_updated": "2026-12-19T05:33:37.208749+00:00",
   "articles": [
+    {
+      "id": "d67a51f9121baee0",
+      "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+      "url": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-18T20:09:50+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-19T05:33:28.707582+00:00"
+    },
+    {
+      "id": "91be6585e8bc0151",
+      "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+      "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-19T02:13:10+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-19T05:33:26.816757+00:00"
+    },
+    {
+      "id": "20e25faa7729d5dc",
+      "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+      "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-19T03:30:39+00:00",
+      "sectors": [
+        "AI Infrastructure"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-19T05:33:24.894558+00:00"
+    },
+    {
+      "id": "aa3c8730cdb9db55",
+      "title": "3One4 Capital At Bengaluru Tech Summit 2026",
+      "url": "https://3one4capital.com/blogs/3one4-capital-at-bengaluru-tech-summit-2026",
+      "source_name": "3one4 Capital",
+      "source_type": "blog",
+      "published_at": "2026-12-19T05:33:21.958996+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "At the 29th Bengaluru Tech Summit, that shift appeared in three concrete places: a fifth-edition report that documented the state's engineering depth, founders who demonstrated working products on stage and on the exhibition floor, and a capital commitment structured for longer development cycles. Over the past decade, Bengaluru has compounded from a global software services hub into India's primary engine for intellectual property and physical engineering. Across three days at the summit, 3one4 Capital joined state leaders, academic researchers, and portfolio founders to examine how patient domestic risk capital can accelerate companies moving from laboratory validation into commercial production.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-19T05:33:21.959439+00:00"
+    },
+    {
+      "id": "58b31395e20b6827",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-18T14:00:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-19T05:33:18.560805+00:00"
+    },
+    {
+      "id": "db3b23ddd3061213",
+      "title": "Powering Progress With Renewable Energy",
+      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-18T19:00:01+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee\nEmployer\nUniversity of Texas at Arlington\nTitle\nElectrical engineering professor and department chair\nMember grade\nLife Fellow\nAlma maters\nNational Taiwan University in Taipei; University of Texas, Arlington\n“You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-19T05:33:17.988970+00:00"
+    },
+    {
+      "id": "89e318dead23de80",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-18T10:00:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power the facilities at least in part through reciprocating engines, which are known to release significant amounts of unburned methane into the air. That’s according to the October figures from Cleanview, a market intelligence firm that tracks data center development.",
+      "signal": "",
+      "estimated_read_minutes": 11,
+      "fetched_at": "2026-12-19T05:33:17.012670+00:00"
+    },
+    {
+      "id": "74b25d94af48d625",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-18T13:10:00+00:00",
+      "sectors": [
+        "MedTech",
+        "AI Infrastructure"
+      ],
+      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Longevity seekers are usually the bad guys. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-19T05:33:16.323001+00:00"
+    },
+    {
+      "id": "67c7f51e8ae94643",
+      "title": "Congress Bans Chinese Cars Until 2042",
+      "url": "https://heatmap.news/am/chinese-car-ban",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-18T13:13:20+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "For more than a year and a half, Heatmap’s pollster, Embold Research, has been gauging people’s feelings about various energy sources, both in general and new construction near their homes. Data from various surveys shows that local support for many types of energy is down, including gas, coal, and nuclear, while wind and solar haven’t changed. “When you ask, do you support nuclear power near where you live?, then the support drops quite dramatically,” Embold senior researcher Irene Kwon told us.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-19T05:33:14.851545+00:00"
+    },
+    {
+      "id": "5355c1a63f334fd1",
+      "title": "Despite Permitting Deal, Trump’s Wind Freeze Is Still On",
+      "url": "https://heatmap.news/energy/wind-permitting-deal-freeze",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-18T19:17:57+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "So back in 1940, in the wake of the New Deal, a coalition of Republicans and conservative Democrats in Congress passed what was called the Walter Logan Act. That bill would have subjected the federal agencies, the federal government, to a huge new amount of administrative paperwork and judicial oversight. The bill was meant to weaken the New Deal.",
+      "signal": "",
+      "estimated_read_minutes": 64,
+      "fetched_at": "2026-12-19T05:33:14.117268+00:00"
+    },
+    {
+      "id": "adec70cb8acd3c8f",
+      "title": "Nuclear Energy Has a Data Center Problem",
+      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-nuclear",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-18T20:10:25+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "After languishing in wake of 2011’s Fukushima Daiichi meltdown in Japan, nuclear energy has enjoyed a return to bipartisan popularity in the United States over the past half-decade. The Biden administration prioritized restarting nuclear reactors as part of its net-zero ambitions, while the second Trump administration doubled down on the technology to achieve American “energy dominance,” but the end result is the same: a path back to relevance for both conventional and advanced nuclear technologies. And yet there is a widening gap between the number of people who support the concept of nuclear energy and what happens when you ask them, how would you feel about a nuclear project in your community?",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-19T05:33:13.515015+00:00"
+    },
+    {
+      "id": "fce68f1a205c15f1",
+      "title": "The Coastal Virginia Offshore Wind Project Has an Unexpected New Defender",
+      "url": "https://heatmap.news/plus/the-fight/hotspots/coastal-virginia-marl",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-18T20:15:22+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "For more than a year and a half, Heatmap’s pollster, Embold Research, has been gauging people’s feelings about various energy sources, both in general and new construction near their homes. Data from various surveys shows that local support for many types of energy is down, including gas, coal, and nuclear, while wind and solar haven’t changed. “When you ask, do you support nuclear power near where you live?, then the support drops quite dramatically,” Embold senior researcher Irene Kwon told us.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-19T05:33:12.910521+00:00"
+    },
     {
       "id": "ae3d9de5f0b57572",
       "title": "These 10 charts show what changed in AI in 2026",
@@ -7655,192 +7843,6 @@
       "signal": "",
       "estimated_read_minutes": 23,
       "fetched_at": "2026-10-09T06:27:04.509381+00:00"
-    },
-    {
-      "id": "b354e6dc64e22a1d",
-      "title": "Exxon Mobil Eyes Its Next Offshore Oil Patch After Guyana: Trinidad and Tobago",
-      "url": "https://heatmap.news/am/exxon-trinidad-tobago",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-08T12:15:01+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-09T06:27:03.887019+00:00"
-    },
-    {
-      "id": "7522950d165a535a",
-      "title": "Big Tech’s Nuclear Hedge",
-      "url": "https://heatmap.news/energy/nuclear-uprates-amazon-google",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-08T15:18:03+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-09T06:27:03.268243+00:00"
-    },
-    {
-      "id": "5b88fe5aabc97037",
-      "title": "Permitting Reform’s Battle Lines Are Taking Shape",
-      "url": "https://heatmap.news/daily/permitting-reform-current-system",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-09T01:03:30+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-10-09T06:27:02.649685+00:00"
-    },
-    {
-      "id": "173bc6abf972673d",
-      "title": "Centre Rejects Elon Musk’s Claim On Starlink, Says Satcom Rules Non-Discriminatory",
-      "url": "https://inc42.com/buzz/centre-rejects-elon-musks-claim-on-starlink-says-satcom-rules-non-discriminatory/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-10-08T05:51:22+00:00",
-      "sectors": [
-        "Defence"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-10-08T06:25:52.154881+00:00"
-    },
-    {
-      "id": "078441f7f5b19b2e",
-      "title": "HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object Interaction",
-      "url": "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-07T13:49:48+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "This White Paper gives robotics researchers and engineers an overview of a new large-scale motion capture dataset built to close the data gap limiting humanoid robot learning. It also shows how policies trained on the dataset transfer to a real humanoid robot. What you will learn about:\n- Why humanoid robot learning, a central problem in embodied AI and Physical AI, needs data that internet video and existing motion capture datasets cannot provide.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-08T06:25:41.057355+00:00"
-    },
-    {
-      "id": "db23c0e6d497c6d6",
-      "title": "IEEE Report Predicts Tech That Will Transform Lives",
-      "url": "https://spectrum.ieee.org/ieee-report-predicts-tech",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-07T18:00:02+00:00",
-      "sectors": [
-        "MedTech"
-      ],
-      "excerpt": "“We are seeing a fundamental shift in how technology evolves,” says IEEE Fellow Dejan Milojicic, chair of the IEEE Future Directions Committee’s Industry Advisory Board, the group responsible for the report. “Artificial intelligence is no longer operating in a vacuum; it is now deeply connected to our energy, infrastructure, and physical systems.” Milojicic, a Hewlett Packard Enterprise Fellow, is a vice president at HPE Labs in Milpitas, Calif. AI underpins many of the report’s 30 technologies and five “megatrends,” which are technology shifts with the potential to reshape industries and everyday life for decades.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-10-08T06:25:39.189829+00:00"
-    },
-    {
-      "id": "da9c28d8b55f5166",
-      "title": "The Download: weight-loss drugs slowing aging and carbon dioxide batteries",
-      "url": "https://www.technologyreview.com/2026/10/07/1145895/the-download-weight-loss-drugs-slow-aging-carbon-dioxide-batteries/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-07T12:10:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Weight-loss drugs show signs of slowing biological aging, say drugmakers\nPopular weight-loss drugs may do more than help people shed pounds. Drugmakers Eli Lilly and Novo Nordisk say patients taking their GLP-1 drugs age less quickly, according to molecular “aging clocks” that track changes in DNA or levels of key proteins.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-08T06:25:37.982956+00:00"
-    },
-    {
-      "id": "e14e8607381b6893",
-      "title": "Transcript: The Tesla Alum Trying to Turn GM Into an American Battery Juggernaut",
-      "url": "https://heatmap.news/podcast/shift-key-155-kurt-kelty-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-07T09:00:05+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 57,
-      "fetched_at": "2026-10-08T06:25:35.905954+00:00"
-    },
-    {
-      "id": "b327fd3d63019aed",
-      "title": "The Tesla Alum Trying to Turn GM Into an American Battery Juggernaut",
-      "url": "https://heatmap.news/podcast/shift-key-155-kurt-kelty",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-07T09:10:04+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 56,
-      "fetched_at": "2026-10-08T06:25:35.256455+00:00"
-    },
-    {
-      "id": "f03639c064d3ebb6",
-      "title": "Google Inks a Deal to Uprate 11 Nuclear Reactors",
-      "url": "https://heatmap.news/am/google-constellation-nuclear",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-07T12:00:52+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 57,
-      "fetched_at": "2026-10-08T06:25:34.546402+00:00"
-    },
-    {
-      "id": "676f4afc4ca9e81f",
-      "title": "The Crucial Hardhat Union That Has Yet to Endorse the Permitting Bill",
-      "url": "https://heatmap.news/energy/baaja-ibew-unions",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-07T20:19:34+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 61,
-      "fetched_at": "2026-10-08T06:25:33.524091+00:00"
-    },
-    {
-      "id": "1315fdceed0c6623",
-      "title": "WaveSave and its portable rubber dam",
-      "url": "https://www.technologyreview.com/2026/10/06/1145208/2026-climate-tech-companies-to-watch-wavesave-portable-rubber-dam/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-06T10:35:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "As sea levels rise and flood risks worsen due to global warming, WaveSave’s easy-to-erect portable dam offers a quick-response tool. People can use the dam to protect themselves and their property, and it can also store freshwater for later use. Communities in Europe, Africa, and Southeast Asia have deployed it successfully.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-07T06:16:16.824081+00:00"
     }
   ]
 }
