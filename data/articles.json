@@ -1,6 +1,51 @@
 {
-  "last_updated": "2026-12-19T05:33:37.208749+00:00",
+  "last_updated": "2026-12-20T05:28:19.817590+00:00",
   "articles": [
+    {
+      "id": "343d807843c20794",
+      "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
+      "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-19T11:12:39+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-20T05:28:16.102349+00:00"
+    },
+    {
+      "id": "d0f49b9a079a8ef4",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-19T14:00:01+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-20T05:28:01.421195+00:00"
+    },
+    {
+      "id": "9eeb7ef326f15310",
+      "title": "Reading List 12/19/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121926",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-12-19T13:02:24+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "This week we look at the US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. No essay this week, but working on an analysis about the history of building technology that should be out next week.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-20T05:27:59.097684+00:00"
+    },
     {
       "id": "d67a51f9121baee0",
       "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
@@ -7797,52 +7842,6 @@
       "signal": "",
       "estimated_read_minutes": 7,
       "fetched_at": "2026-10-09T06:27:07.250232+00:00"
-    },
-    {
-      "id": "feab0ad4868e3e2e",
-      "title": "Roundtables: A Conversation With the Creator of AI-Designed Viruses",
-      "url": "https://www.technologyreview.com/2026/10/08/1146224/roundtables-a-conversation-with-the-creator-of-ai-designed-viruses/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-09T00:08:24+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Available only for MIT Technology Review subscribers. Friday, October 16, 2026\nCan AI design new life forms? In 2025, Stanford University PhD student Samuel King came up with a preliminary answer when he used a generative AI model to propose genetic blueprints for microscopic viruses.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-09T06:27:06.651444+00:00"
-    },
-    {
-      "id": "61dd278b51782f3d",
-      "title": "The Crucial Hardhat Union That Has Yet to Endorse the Permitting Bill",
-      "url": "https://heatmap.news/politics/baaja-ibew-unions",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-07T20:19:34+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 61,
-      "fetched_at": "2026-10-09T06:27:05.119946+00:00"
-    },
-    {
-      "id": "80da6c8f87a4a8d3",
-      "title": "Low-Carbon Steel Company Hertha Metals Breaks Ground in Texas",
-      "url": "https://heatmap.news/climate-tech/hertha-metals-factory",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-08T11:00:05+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-10-09T06:27:04.509381+00:00"
     }
   ]
 }
