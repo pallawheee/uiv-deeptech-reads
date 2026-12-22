@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://event.on24.com/wcc/r/5507421/A45CEFBA43BC7B2A43F265520AFDBA32",
-    "source": "IEEE Spectrum",
-    "reason": "scrape_failed",
-    "timestamp": "2026-10-05T06:00:45.633270+00:00"
-  },
-  {
     "source": "Stellaris",
     "reason": "scrape_index_returned_no_links",
     "timestamp": "2026-10-05T06:00:54.088794+00:00"
@@ -521,5 +515,10 @@
     "source": "Stellaris",
     "reason": "scrape_index_returned_no_links",
     "timestamp": "2026-12-21T06:00:10.667024+00:00"
+  },
+  {
+    "source": "Stellaris",
+    "reason": "scrape_index_returned_no_links",
+    "timestamp": "2026-12-22T06:54:31.102097+00:00"
   }
 ]

@@ -1,6 +1,150 @@
 {
-  "last_updated": "2026-12-21T06:00:24.275307+00:00",
+  "last_updated": "2026-12-22T06:54:45.293699+00:00",
   "articles": [
+    {
+      "id": "18014ebe28c5214f",
+      "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+      "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-21T13:52:28+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure",
+        "Cybersecurity"
+      ],
+      "excerpt": "Securing AI systems, deploying them in real-world settings and lowering operating costs could define the next wave of enterprise AI adoption. Investors see opportunities for Indian startups in AI cybersecurity, robotics, edge computing and technologies that make AI workloads cheaper to run. FOLLOW US FOLLOW US Added to Saved Stories in Login VIEW SAVED STORIES AI is no longer a technology businesses are merely experimenting with.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-22T06:54:41.260564+00:00"
+    },
+    {
+      "id": "8534027eddb6bcc6",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-21T14:00:01+00:00",
+      "sectors": [
+        "Climate",
+        "MedTech"
+      ],
+      "excerpt": "“Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.”\nCochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electrodes inside the cochlea—a spiral-shaped structure in the inner ear.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-22T06:54:27.118747+00:00"
+    },
+    {
+      "id": "7f6d1f5dd57263c0",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "url": "https://spectrum.ieee.org/chinese-memory-industry",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-21T15:00:02+00:00",
+      "sectors": [
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-22T06:54:26.560008+00:00"
+    },
+    {
+      "id": "002dfeabb28cc1e0",
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+      "url": "https://spectrum.ieee.org/career",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-21T19:00:02+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them. To address the challenge, IEEE held its first virtual Global Career Fair on 23 and 24 September. The IEEE Industry Engagement Committee (IEC) organized it with support from the IEEE Technical Activities Board.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-22T06:54:26.008676+00:00"
+    },
+    {
+      "id": "7c3d6a5197b8185d",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. We’d also love to hear your picks … and what we might have missed.",
+      "signal": "",
+      "estimated_read_minutes": 10,
+      "fetched_at": "2026-12-22T06:54:25.217994+00:00"
+    },
+    {
+      "id": "eff93960f46636ce",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-21T13:10:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "The shocking methane math of the data center boom\nIn the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air. Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-22T06:54:24.631314+00:00"
+    },
+    {
+      "id": "1f84f1bd7d95bc9b",
+      "title": "What Does ‘Inclusive Abundance’ Mean for Energy?",
+      "url": "https://heatmap.news/plus/the-fight/qa/inclusive-abundance-baillee-brown",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-18T20:22:27+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Baillee Brown, head of government affairs and external relations for the policy advocacy organization Inclusive Abundance, used to work for one of Congress’ chief permitting hawks, Democratic Representative Scott Peters of California. I first learned about Inclusive Abundance when Brown joined their squadron, but I’ll admit, I didn’t understand what inclusive abundance was. So after President Trump signed the bipartisan permitting bill, I got in touch with the organization to talk about “abundance,” as the legislation itself was seen as a victory for the movement.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-22T06:54:23.182513+00:00"
+    },
+    {
+      "id": "43dffa586944eaa1",
+      "title": "Federal Court Orders Energy Department to Reinstate Terminated Grants",
+      "url": "https://heatmap.news/am/h2-hubs-x-energy",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-21T12:55:55+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "For more than a year and a half, Heatmap’s pollster, Embold Research, has been gauging people’s feelings about various energy sources, both in general and new construction near their homes. Data from various surveys shows that local support for many types of energy is down, including gas, coal, and nuclear, while wind and solar haven’t changed. “When you ask, do you support nuclear power near where you live?, then the support drops quite dramatically,” Embold senior researcher Irene Kwon told us.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-22T06:54:22.504224+00:00"
+    },
+    {
+      "id": "edf47d96eeccec7a",
+      "title": "How Democrats Plan to Investigate Trump on Energy",
+      "url": "https://heatmap.news/politics/democrats-oversight-2027",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-21T15:50:16+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "Representative Robert Garcia, who is to become chairman of the House Oversight Committee, issued a two-word statement: “Lawyer up.” At 11:04 p.m. that night, the next leader of the Senate Finance Committee, Ron Wyden, posted an even shorter missive on the social media site X: “Subpoenas.”\nThe message could have been directed at Donald Trump, his family, his administration, or any number of companies Democrats plan to investigate using their newfound power in Congress next year. The legislative branch has broad authority to hold hearings, call witnesses, and compel documents to uncover corruption and overreach within the executive branch, but Republicans have mostly blocked efforts to do so over the past two years.",
+      "signal": "",
+      "estimated_read_minutes": 12,
+      "fetched_at": "2026-12-22T06:54:21.893606+00:00"
+    },
     {
       "id": "343d807843c20794",
       "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
@@ -7696,152 +7840,6 @@
       "signal": "",
       "estimated_read_minutes": 29,
       "fetched_at": "2026-10-10T06:09:33.173100+00:00"
-    },
-    {
-      "id": "13a744f0a165112d",
-      "title": "Dynamic Electricity Pricing Cuts Both Ways for EVs",
-      "url": "https://heatmap.news/electric-vehicles/electricity-prices-ev-charging",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-09T17:43:02+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 27,
-      "fetched_at": "2026-10-10T06:09:32.490302+00:00"
-    },
-    {
-      "id": "9d91235686152b86",
-      "title": "The Data Center Backlash Is Coming for Permitting Reform",
-      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-permitting",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-09T17:52:54+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-10-10T06:09:31.820537+00:00"
-    },
-    {
-      "id": "f4fe9ee72c3febe2",
-      "title": "Data Center Outrage Catches Up to Renewables Outrage in Michigan",
-      "url": "https://heatmap.news/plus/the-fight/hotspots/michigan-data-centers-midterms",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-09T17:59:08+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-10-10T06:09:31.207135+00:00"
-    },
-    {
-      "id": "a9b273c49e9fc74f",
-      "title": "Why the Wilderness Society Backs a Data Center Moratorium",
-      "url": "https://heatmap.news/plus/the-fight/qa/wilderness-society-data-centers",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-09T18:01:04+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 21,
-      "fetched_at": "2026-10-10T06:09:30.542327+00:00"
-    },
-    {
-      "id": "62811b6b953c230c",
-      "title": "Miko Maker Inner Sky Labs Unveils Foundation Models For Physical AI",
-      "url": "https://inc42.com/buzz/miko-maker-inner-sky-labs-unveils-foundation-models-for-physical-ai/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-10-08T11:41:08+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-10-09T06:27:26.199071+00:00"
-    },
-    {
-      "id": "d07e6967ea51e852",
-      "title": "Building a safer path to autonomous industrial AI",
-      "url": "https://www.technologyreview.com/2026/10/08/1144020/building-a-safer-path-to-autonomous-industrial-ai/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-08T08:17:32+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "In partnership withAVEVA\nIndustrial AI is entering a new phase. After decades of predictive analytics and other specialized applications, advances in foundation models, physical AI, and agentic AI are making it possible to automate more complex tasks across industrial environments. But unlike AI that operates purely in the digital world, industrial AI can interact directly with physical systems, where an unexpected decision can have consequences for safety, reliability, and critical infrastructure.",
-      "signal": "",
-      "estimated_read_minutes": 28,
-      "fetched_at": "2026-10-09T06:27:09.049077+00:00"
-    },
-    {
-      "id": "5779b78eb98d9c87",
-      "title": "AI breakthroughs in robotics won’t change your life any time soon",
-      "url": "https://www.technologyreview.com/2026/10/08/1145923/ai-breakthroughs-in-robotics-wont-change-your-life-any-time-soon/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-08T09:00:00+00:00",
-      "sectors": [
-        "Robotics",
-        "AI Infrastructure",
-        "Semiconductors"
-      ],
-      "excerpt": "The question is whether the same techniques that fueled AI’s recent progress will be enough to get there, or if an entirely new path is required. The story is a collaboration between MIT Technology Review and Aventine, a non-profit research foundation that creates and supports content about how technology and science are changing the way we live. A robot shaped like a human—white with a black head and torso—has been popping up on video feeds.",
-      "signal": "",
-      "estimated_read_minutes": 18,
-      "fetched_at": "2026-10-09T06:27:08.437283+00:00"
-    },
-    {
-      "id": "b0bbe83c7af630df",
-      "title": "Why we’re watching these climate tech companies",
-      "url": "https://www.technologyreview.com/2026/10/08/1145920/climate-tech-companies-list/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-08T10:00:00+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "It’s an annual project that the MIT Technology Review team puts together. Our goal is to highlight some of the promising, interesting advances and firms we think are worth paying attention to in the world of climate and energy technology. The list is always a little ray of hope for me—there are some fascinating ideas out there for changing how we power our world or moving away from fossil fuels to reduce the greenhouse-gas emissions that cause climate change.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-09T06:27:07.845261+00:00"
-    },
-    {
-      "id": "3685c1f117776242",
-      "title": "The Download: AI roadblocks for humanoids and portable rubber dams",
-      "url": "https://www.technologyreview.com/2026/10/08/1146045/the-download-ai-roadblocks-humanoids-portable-rubber-dams/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-08T12:10:00+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. AI breakthroughs in robotics won’t change your life any time soon\nThe hype around humanoid robots is reaching fever pitch. Much of it comes from the idea that the same AI advances behind ChatGPT and Claude could enable robots to imitate human movement the way chatbots imitate human language.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-10-09T06:27:07.250232+00:00"
     }
   ]
 }
