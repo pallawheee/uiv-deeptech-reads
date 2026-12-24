@@ -1,6 +1,101 @@
 {
-  "last_updated": "2026-12-23T06:22:52.405980+00:00",
+  "last_updated": "2026-12-24T06:32:02.616433+00:00",
   "articles": [
+    {
+      "id": "e1d252eadd3f2b29",
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-23T12:17:45+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down.",
+      "signal": "",
+      "estimated_read_minutes": 12,
+      "fetched_at": "2026-12-24T06:31:45.387327+00:00"
+    },
+    {
+      "id": "8b034b7acaf9d4e2",
+      "title": "Guarding the Planet from Solar Storms",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-23T14:00:01+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission, which will search for earthlike exoplanets.",
+      "signal": "",
+      "estimated_read_minutes": 6,
+      "fetched_at": "2026-12-24T06:31:44.801823+00:00"
+    },
+    {
+      "id": "2dc8c439c741853f",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-24T06:31:43.640227+00:00"
+    },
+    {
+      "id": "408876f1cfb2b121",
+      "title": "The U.S. Is Preparing to Attack Cuba",
+      "url": "https://heatmap.news/am/cuba-raid-usa-rare-earth",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-23T12:42:01+00:00",
+      "sectors": [
+        "Defence",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the Federal Energy Regulatory Commission, a veteran of the Natural Resources Defense Council and the Energy Foundation, and principal at 804 Advisory. Editor’s note: After publication of this series began, Heatmap learned from Allison that her spouse is the CEO of Copia Power, an independent power producer that also develops data centers. Allison Clements:\nOnEnergy is making data centers grid safe.",
+      "signal": "",
+      "estimated_read_minutes": 34,
+      "fetched_at": "2026-12-24T06:31:41.982291+00:00"
+    },
+    {
+      "id": "9abc30efde1464f7",
+      "title": "Now Is the Time to Prepare for 2027’s Extreme Heat",
+      "url": "https://heatmap.news/adaptation/2027-heat",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-23T15:27:58+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "He made notably few concrete promises or policy proclamations on the campaign trail, repeatedly deflecting questions that sought to pin him down on specifics. That vagueness extends to Becerra’s potential climate and energy policies, as well. In California, which boasts the country's most ambitious climate agenda and some of its steepest gas prices, the stakes in this arena are especially high.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-24T06:31:41.353687+00:00"
+    },
+    {
+      "id": "ac0fd47cb9d15f3b",
+      "title": "The 5 Biggest Takeaways From a Year of Project Fights",
+      "url": "https://heatmap.news/plus/the-fight/spotlight/data-center-opposition-2026",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-23T16:26:21+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "In the energy and climate space, 2026 has been a lot. Conflict over our energy system redefined what politics looks like at a fundamental level, shaping our national midterm elections. There was the rise of the national data center backlash, Trump’s freeze on airspace permission for wind farms, the Bipartisan Affordability and American Jobs Act and the official phase-out of the Inflation Reduction Act, just to name but a few.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-24T06:31:40.766855+00:00"
+    },
     {
       "id": "507a13a6ddcd532f",
       "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
@@ -7743,99 +7838,6 @@
       "signal": "",
       "estimated_read_minutes": 25,
       "fetched_at": "2026-10-14T05:09:36.430886+00:00"
-    },
-    {
-      "id": "318a0d5fdf5a3d86",
-      "title": "Runway: Learning From Watching the World",
-      "url": "https://www.notboring.co/p/runway-learning-from-watching-the",
-      "source_name": "Not Boring",
-      "source_type": "substack",
-      "published_at": "2026-10-13T12:45:27+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate"
-      ],
-      "excerpt": "Join 281,011 smart, curious folks by subscribing here:\nHi friends 👋,\nHappy Tuesday! A couple of weeks ago, I mentioned that I was partnering with Runway this quarter as our presenting sponsor to bring some of my writing to life in the form of video. It took us a while to land on the right partner to form a deeper relationship with — it has to be a company I want to talk about a bunch — but when Runway reached out, it was a clear perfect fit.",
-      "signal": "",
-      "estimated_read_minutes": 53,
-      "fetched_at": "2026-10-14T05:09:33.579046+00:00"
-    },
-    {
-      "id": "274e79ebe6709c5f",
-      "title": "Learning to Play Like a Pro: Adaptive Motion Planning and Tracking for Humanoid Robots",
-      "url": "https://content.knowledgehub.wiley.com/learning-to-play-like-a-pro-adaptive-motion-planning-and-tracking-for-humanoid-robots/",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-12T10:00:03+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "This White Paper provides roboticists and control engineers with a comprehensive overview of how motion planning and motion tracking can be decoupled to preserve professional athletic style in humanoid robots, and why adaptive, speed-aware control is essential for closing the gap between simulation and real-world deployment. What you will learn about:\n- Why combining a professional athlete’s motion style with reliable task performance remains an open challenge in humanoid ball-sports robotics, and how separating a high-level planner from a low-level tracker addresses this trade-off. - How motion data extracted from broadcast video and motion-capture recordings can be reconstructed, retargeted, and physically corrected into reference motions a humanoid robot can safely track.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-13T06:57:10.113537+00:00"
-    },
-    {
-      "id": "b795e824f954fe02",
-      "title": "First Utility-Scale Enhanced Geothermal Plant Goes Live",
-      "url": "https://spectrum.ieee.org/fervo-cape-station-geothermal",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-12T13:00:02+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "The geothermal startup Fervo Energy is now selling power to the grid from its Cape Station project in Utah — marking the first time a utility-scale, next-generation geothermal facility has achieved such a feat worldwide. The Houston-based firm turned on an initial 33-megawatt unit late last week and has been testing and ramping up output since then. On Thursday, Fervo will officially begin commercial operations, supplying carbon-free electricity to Shell Energy, a retail power provider in California.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-10-13T06:57:08.301800+00:00"
-    },
-    {
-      "id": "5601d824d949d0d3",
-      "title": "Meet the Anthropic Engineer Keeping Its AI Agent Trustworthy",
-      "url": "https://spectrum.ieee.org/anthropic-engineer-ai-agent",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-12T18:00:02+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Gurmeet Saran works to find that answer every day as an engineer at Anthropic in San Francisco, the AI research company behind Claude. The IEEE senior member is developing an infrastructure to understand the mechanics behind the chatbot’s behavior and to ensure its underlying architecture produces reliable outputs. Gurmeet Saran\nEmployer\nAnthropic in San Francisco\nTitle\nMember of technical staff\nMember grade\nIEEE senior member\nAlma maters\nUniversity of Kalyani, in India; Birla Institute of Technology and Science, in Pilani, India\n“My job is to make sure the data is accurate, structured, and trustworthy, and that private data stays private,” he says.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-10-13T06:57:07.726468+00:00"
-    },
-    {
-      "id": "d1ef128980986ea5",
-      "title": "The ecologist revealing the invisible networks that revive rainforests",
-      "url": "https://www.technologyreview.com/2026/10/12/1145745/daisy-dent-ecologist-revealing-invisible-networks-revive-rainforests/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-12T09:00:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Daisy Dent aims to help forests rebuild themselves. In a research station in central Panama, you can walk through a century of forest time, watching scrubby plots of adolescent trees give way to cathedral-like canopies of mature growth. Forest ecologist Daisy Dent, a senior scientist at ETH Zurich, oversees this sequence of plots across the Barro Colorado Nature Monument, some of which date as far back as the 19th century.",
-      "signal": "",
-      "estimated_read_minutes": 9,
-      "fetched_at": "2026-10-13T06:57:04.960882+00:00"
-    },
-    {
-      "id": "82775f5f2f8c3e76",
-      "title": "Mars may be a hellhole, but the moon is not far behind",
-      "url": "https://www.technologyreview.com/2026/10/12/1145760/imagining-building-cities-on-the-moon/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-12T09:37:02+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate"
-      ],
-      "excerpt": "There are just a few obstacles in the way. You can be forgiven for experiencing déjà vu. Last time, it was the Soviet Union and the United States vying to be the first to plant some flags.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-13T06:57:04.397782+00:00"
     }
   ]
 }
