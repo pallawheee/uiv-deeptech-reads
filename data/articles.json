@@ -1,6 +1,85 @@
 {
-  "last_updated": "2026-12-24T06:32:02.616433+00:00",
+  "last_updated": "2026-12-25T06:41:45.159929+00:00",
   "articles": [
+    {
+      "id": "49d88478f081c925",
+      "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+      "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-25T01:17:38+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-25T06:41:36.399324+00:00"
+    },
+    {
+      "id": "2f1792d1573d1c2b",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-24T14:00:03+00:00",
+      "sectors": [
+        "Robotics"
+      ],
+      "excerpt": "So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-25T06:41:26.135410+00:00"
+    },
+    {
+      "id": "aacc14d8104b77ee",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure",
+        "Cybersecurity"
+      ],
+      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more.",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-25T06:41:24.319793+00:00"
+    },
+    {
+      "id": "f6adbfa6e8c63dbd",
+      "title": "Transcript: What 2026 Meant for Wind, Solar, Batteries — and Data Centers",
+      "url": "https://heatmap.news/podcast/shift-key-169-data-center-backlash-transcript",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-23T18:19:00+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Subscribe to “Shift Key” and find this episode on Apple Podcasts, Spotify, Amazon, YouTube, or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Robinson Meyer:\nHello, we are in the final working days of 2026.",
+      "signal": "",
+      "estimated_read_minutes": 35,
+      "fetched_at": "2026-12-25T06:41:22.388149+00:00"
+    },
+    {
+      "id": "f4c144c911a1f78c",
+      "title": "What 2026 Meant for Wind, Solar, Batteries — and Data Centers",
+      "url": "https://heatmap.news/podcast/shift-key-169-data-center-backlash",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-23T18:20:05+00:00",
+      "sectors": [
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "Robinson Meyer:\nHello, we are in the final working days of 2026. And so I wanted to take an opportunity to look back. As you may know, Heatmap has an in-house intelligence platform called Heatmap Pro.",
+      "signal": "",
+      "estimated_read_minutes": 35,
+      "fetched_at": "2026-12-25T06:41:21.769159+00:00"
+    },
     {
       "id": "e1d252eadd3f2b29",
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
@@ -7759,85 +7838,6 @@
       "signal": "",
       "estimated_read_minutes": 14,
       "fetched_at": "2026-10-14T05:09:41.478980+00:00"
-    },
-    {
-      "id": "922f233d2b026cbd",
-      "title": "The Download: open model trade-offs and geothermal power’s promise",
-      "url": "https://www.technologyreview.com/2026/10/13/1146382/the-download-open-models-trade-offs-geothermal-power/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-13T12:00:00+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Anthropic recently released a report arguing that a powerful new model released by the Chinese company Z.ai, poses a major cyberattack risk. Its core concern was that it is freely available for anyone to download and modify.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-14T05:09:40.848000+00:00"
-    },
-    {
-      "id": "efb37da81e4817f1",
-      "title": "The Wrong Kind of Abundance?",
-      "url": "https://heatmap.news/daily/math-problems-openai",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-13T01:33:33+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-10-14T05:09:38.654636+00:00"
-    },
-    {
-      "id": "5498c6393eb91aaa",
-      "title": "TotalEnergies Buys a Bunch of U.S. Solar After Axing Offshore Wind",
-      "url": "https://heatmap.news/am/totalenergies-solar",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-13T11:55:36+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-14T05:09:37.863923+00:00"
-    },
-    {
-      "id": "b86a8fdacdf4de1d",
-      "title": "How to Sue an Energy Project After the Permitting Bill",
-      "url": "https://heatmap.news/politics/permitting-bill-nepa",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-13T21:54:14+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 30,
-      "fetched_at": "2026-10-14T05:09:37.210627+00:00"
-    },
-    {
-      "id": "e91854d7a64e258a",
-      "title": "Is Trump Trying to Blow Up the Permitting Deal?",
-      "url": "https://heatmap.news/daily/trump-permitting-deal-offshore-wind",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-13T22:52:50+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-14T05:09:36.430886+00:00"
     }
   ]
 }
