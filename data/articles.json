@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-25T06:41:45.159929+00:00",
+  "last_updated": "2026-12-26T06:24:28.049022+00:00",
   "articles": [
+    {
+      "id": "17738bd29072dd58",
+      "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+      "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-25T10:02:49+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-26T06:24:21.391583+00:00"
+    },
+    {
+      "id": "85c48f5412e0ee23",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "sectors": [
+        "Defence",
+        "Climate",
+        "AI Infrastructure"
+      ],
+      "excerpt": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-26T06:24:08.527836+00:00"
+    },
     {
       "id": "49d88478f081c925",
       "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
@@ -7808,36 +7840,6 @@
       "signal": "",
       "estimated_read_minutes": 27,
       "fetched_at": "2026-10-15T04:58:24.514329+00:00"
-    },
-    {
-      "id": "7e09f99a14a2cb80",
-      "title": "The October Surprise Is Fossil Fuels",
-      "url": "https://heatmap.news/daily/trump-october-surprise-energy-policy",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-15T00:20:35+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-10-15T04:58:23.893310+00:00"
-    },
-    {
-      "id": "aa865376889f85c4",
-      "title": "Open models have real benefits. Do they outweigh the risks?",
-      "url": "https://www.technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-13T10:00:00+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Late last month, Anthropic released a report arguing that the model GLM-5.3 poses a major cyberattack risk. The report’s core concern is that the powerful new model, released in August by the Chinese company Z.ai, is freely available for anyone to download and modify. Anthropic’s assertion is only the latest move in a long-running debate about whether frontier AI models should be made open, like GLM-5.3, or should stay locked behind the doors of the frontier labs.",
-      "signal": "",
-      "estimated_read_minutes": 14,
-      "fetched_at": "2026-10-14T05:09:41.478980+00:00"
     }
   ]
 }
