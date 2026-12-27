@@ -1,6 +1,21 @@
 {
-  "last_updated": "2026-12-26T06:24:28.049022+00:00",
+  "last_updated": "2026-12-27T06:15:26.209048+00:00",
   "articles": [
+    {
+      "id": "e32776f420bb8da0",
+      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+      "source_name": "Construction Physics",
+      "source_type": "substack",
+      "published_at": "2026-12-26T13:37:13+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Instead, I thought I’d share the top five most popular Construction Physics posts of the last year, and give folks a chance to catch up on some of the bests posts that they might have missed. At number five, Helium is Hard to Replace. Helium Is Hard to Replace\nThe war in Iran, and the subsequent closure of the Strait of Hormuz, has unfortunately made us all familiar with details of the petroleum supply chain that we could formerly happily ignore.",
+      "signal": "",
+      "estimated_read_minutes": 2,
+      "fetched_at": "2026-12-27T06:15:08.035682+00:00"
+    },
     {
       "id": "17738bd29072dd58",
       "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
@@ -7824,22 +7839,6 @@
       "signal": "",
       "estimated_read_minutes": 25,
       "fetched_at": "2026-10-15T04:58:25.209335+00:00"
-    },
-    {
-      "id": "d7eea1f6476096d9",
-      "title": "An Unexpected Beneficiary of the Permitting Bill: Mini Marine Power",
-      "url": "https://heatmap.news/climate-tech/permitting-bill-marine-power",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-14T18:00:35+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 27,
-      "fetched_at": "2026-10-15T04:58:24.514329+00:00"
     }
   ]
 }
