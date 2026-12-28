@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-12-27T06:15:26.209048+00:00",
+  "last_updated": "2026-12-28T07:10:03.183474+00:00",
   "articles": [
+    {
+      "id": "970c01381978cd51",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-26T15:00:02+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure",
+        "Semiconductors"
+      ],
+      "excerpt": "AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles, where fast, low-power inference is of the essence.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2026-12-28T07:09:45.599260+00:00"
+    },
     {
       "id": "e32776f420bb8da0",
       "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
@@ -7824,21 +7841,6 @@
       "signal": "",
       "estimated_read_minutes": 7,
       "fetched_at": "2026-10-15T04:58:27.123421+00:00"
-    },
-    {
-      "id": "e108158d7e0373b2",
-      "title": "Trump Reopens the Fight Over Orsted’s Revolution Wind",
-      "url": "https://heatmap.news/am/revolution-wind-revisited",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-14T12:13:36+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-15T04:58:25.209335+00:00"
     }
   ]
 }
