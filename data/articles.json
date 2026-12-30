@@ -1,6 +1,98 @@
 {
-  "last_updated": "2026-12-29T07:31:35.747675+00:00",
+  "last_updated": "2026-12-30T06:58:08.584461+00:00",
   "articles": [
+    {
+      "id": "9d0ebf5dd8f721e9",
+      "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+      "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-29T16:26:05+00:00",
+      "sectors": [
+        "Cybersecurity"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-30T06:58:00.379583+00:00"
+    },
+    {
+      "id": "59f22c4fe2a56bec",
+      "title": "India’s Defence AI And The Missing Link",
+      "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+      "source_name": "Inc42",
+      "source_type": "publication",
+      "published_at": "2026-12-30T05:30:48+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Learn from India's top 1% D2C founders and experts through 40+ expert-led sessions, 1:1 mentorship and a personalised growth strategy. It closes with an in-person convocation and investor pitching. view\nRetailX by Inc42 is a 6-month, invite-only brand residency for the next generation of India's manufacturing, distribution and trading families.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-30T06:57:55.171818+00:00"
+    },
+    {
+      "id": "ce969faaa20834e2",
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-29T15:00:03+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "They’ll gather at the International Telecommunication Union’sWorld Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time, dedicated frequency bands for radio communication on and around the moon.",
+      "signal": "",
+      "estimated_read_minutes": 5,
+      "fetched_at": "2026-12-30T06:57:48.441347+00:00"
+    },
+    {
+      "id": "97c8a3f9b57abad4",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "sectors": [
+        "Defence",
+        "Cybersecurity"
+      ],
+      "excerpt": "Buckle up, because 2027 will likely be worse—but the pain could be temporary with the right changes. In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune.",
+      "signal": "",
+      "estimated_read_minutes": 11,
+      "fetched_at": "2026-12-30T06:57:47.180748+00:00"
+    },
+    {
+      "id": "db2e38410652bdab",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate"
+      ],
+      "excerpt": "After decades of hyped results, astrobiologists are trying to be more systematic about potential biosignatures. MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a clump of Martian dirt.",
+      "signal": "",
+      "estimated_read_minutes": 16,
+      "fetched_at": "2026-12-30T06:57:46.581554+00:00"
+    },
+    {
+      "id": "e6029adb2a524ea6",
+      "title": "A Eulogy for the Cybertruck",
+      "url": "https://heatmap.news/electric-vehicles/cybertruck-eulogy",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-29T15:54:04+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "Marine General Francis Donovan, the commander of U.S. “A military objective has been accomplished.”\nDonovan said “there were no shots fired at U.S. aircraft or ships,” noting that, while the military was prepared to escalate against “any follow-on threats, as of now, none have materialized.” In his own speech, Rubio described the future Cuba’s government as a “separate” issue.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-30T06:57:44.460385+00:00"
+    },
     {
       "id": "ff6ade31d56aac67",
       "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
@@ -7746,101 +7838,6 @@
       "signal": "",
       "estimated_read_minutes": 73,
       "fetched_at": "2026-10-17T04:47:02.529979+00:00"
-    },
-    {
-      "id": "29417f82bfbaa68a",
-      "title": "The Trump Administration Is Still Messing with Offshore Wind Farms",
-      "url": "https://heatmap.news/plus/the-fight/hotspots/the-trump-administration-is-still-messing-with-offshore-wind-farms",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T20:09:05+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-10-17T04:47:01.862913+00:00"
-    },
-    {
-      "id": "52481013c62f4bcf",
-      "title": "A Giant Data Center Offers a Permitting Reform Test Case",
-      "url": "https://heatmap.news/plus/the-fight/spotlight/project-jupiter-permitting",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T20:10:05+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-10-17T04:47:01.009713+00:00"
-    },
-    {
-      "id": "21c4931f956a1c60",
-      "title": "Weekly Dose of Optimism #215",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-215",
-      "source_name": "Not Boring",
-      "source_type": "substack",
-      "published_at": "2026-10-16T12:47:12+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "As bad as things have been for my Philadelphia Eagles, that’s how good they’ve been for humanity. This week’s Weekly Dose is brought to you by… Reducto\nThe Only Document Parsing Product You’ll Need\nReducto is the document ingestion layer trusted by AI teams at Scale AI, Harvey, Toast, and Vanta to reliably turn complex files into structured, grounded data for production AI systems at scale. Processing more than a billion pages per month, Reducto has built its reputation on the long tail of difficult documents that break conventional OCR: dense tables, unusual layouts, handwriting, low-quality scans, strikethroughs, and formatting-dependent information.",
-      "signal": "",
-      "estimated_read_minutes": 11,
-      "fetched_at": "2026-10-17T04:46:58.645400+00:00"
-    },
-    {
-      "id": "996712e3894539ee",
-      "title": "Origin Bags $20 Mn To Build Autonomous Construction Robots",
-      "url": "https://inc42.com/buzz/origin-bags-20-mn-to-build-autonomous-construction-robots/",
-      "source_name": "Inc42",
-      "source_type": "publication",
-      "published_at": "2026-10-15T19:15:59+00:00",
-      "sectors": [
-        "Robotics"
-      ],
-      "excerpt": "Learn from India's top 1% D2C founders and experts through actionable insights, proven strategies and tactics on how to 10X your D2C brand. view\nManagementX by Inc42 – India’s first Startup Management Program is a 6-month hands-on program that will take you on an intense journey that shatters the outdated “employee mindset” and equips you with the “leader mindset”. view\nD2CX Foundations by Inc42 is a 6 week hands-on program to help you launch your D2C brand successfully and profitably.",
-      "signal": "",
-      "estimated_read_minutes": 1,
-      "fetched_at": "2026-10-16T04:47:59.129106+00:00"
-    },
-    {
-      "id": "7777d103dc63469d",
-      "title": "Compact Analog Signal Generators for Fast RF Testing",
-      "url": "https://content.knowledgehub.wiley.com/fast-rf-device-testing-with-analog-sources-a-practical-guide-to-amplifier-and-receiver-characterization/",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-15T10:00:04+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "This White Paper shows RF and microwave engineers and technicians how compact analog signal generators support core amplifier and receiver test tasks, from gain and distortion measurements to blocker rejection, power calibration, and local oscillator substitution. What you will learn about:\n- How to measure amplifier gain and gain compression, including the P1dB point that marks the transition from linear operation into saturation. - How two-tone intermodulation distortion testing reveals unwanted signal products created by amplifier nonlinearities, and why third-order intercept (IP3) is used to compare amplifier linearity.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-16T04:47:44.320058+00:00"
-    },
-    {
-      "id": "3f83c7ceb84a572d",
-      "title": "Can a Radioactive Ore Break China’s Grip on Rare Earths?",
-      "url": "https://spectrum.ieee.org/monazite-rare-earth",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-15T14:53:02+00:00",
-      "sectors": [
-        "Defence",
-        "Robotics",
-        "Climate",
-        "Semiconductors"
-      ],
-      "excerpt": "Monazite ore holds the key to powerful motor magnets—if we can handle it\nThe global campaigns to break China’s dominance of vital rare-earth markets are shaping up into one of the signature geostrategic struggles of the early 21st century. Hundreds of mining companies, government agencies, and industrial facilities scattered across North America, Australasia, and Europe are striving to wrest share from Chinese firms, which control roughly 90 percent of the markets for rare-earth oxides and rare-earth metals. Rare earths are the ingredients on which vast and crucial manufacturing categories depend: semiconductors, LEDs, lasers, displays, metal alloys, optical lenses, and catalysts for petroleum and chemical processing.",
-      "signal": "",
-      "estimated_read_minutes": 25,
-      "fetched_at": "2026-10-16T04:47:42.548811+00:00"
     }
   ]
 }
