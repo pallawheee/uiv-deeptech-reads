@@ -1,6 +1,129 @@
 {
-  "last_updated": "2026-12-30T06:58:08.584461+00:00",
+  "last_updated": "2026-12-31T07:00:30.374251+00:00",
   "articles": [
+    {
+      "id": "640ce6d647bc0db8",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-29T23:09:36+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed.",
+      "signal": "",
+      "estimated_read_minutes": 18,
+      "fetched_at": "2026-12-31T07:00:13.031857+00:00"
+    },
+    {
+      "id": "75fdc423bfc69810",
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-30T13:51:35+00:00",
+      "sectors": [
+        "Robotics",
+        "AI Infrastructure"
+      ],
+      "excerpt": "On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes.",
+      "signal": "",
+      "estimated_read_minutes": 1,
+      "fetched_at": "2026-12-31T07:00:12.464365+00:00"
+    },
+    {
+      "id": "d02c76042aeec2e7",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-30T15:00:03+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone.",
+      "signal": "",
+      "estimated_read_minutes": 7,
+      "fetched_at": "2026-12-31T07:00:11.833794+00:00"
+    },
+    {
+      "id": "df3ff98473c97ac1",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "sectors": [
+        "MedTech"
+      ],
+      "excerpt": "Available only for MIT Technology Review subscribers. Tuesday, January 12, 2027\nEach year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at the advances that we think will drive progress or incite the most change—for better or worse—in the years ahead.",
+      "signal": "",
+      "estimated_read_minutes": 2,
+      "fetched_at": "2026-12-31T07:00:10.374883+00:00"
+    },
+    {
+      "id": "d71fd2ebd06b7d12",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year.",
+      "signal": "",
+      "estimated_read_minutes": 9,
+      "fetched_at": "2026-12-31T07:00:09.672223+00:00"
+    },
+    {
+      "id": "9d115d4bddf39154",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "sectors": [
+        "Climate",
+        "MedTech"
+      ],
+      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no longer carry out so that algorithms could translate them into words on a computer display. By the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say them.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2026-12-31T07:00:08.970382+00:00"
+    },
+    {
+      "id": "47a6e82c60421522",
+      "title": "Is Cuba Really a Threat to America’s Energy Exports?",
+      "url": "https://heatmap.news/energy/cuba-lng",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-30T00:45:31+00:00",
+      "sectors": [
+        "Defence",
+        "Climate"
+      ],
+      "excerpt": "After initially accusing Cuba of assembling drones that could reach across the 90-mile channel separating the communist island from Cuba and attack Americans, the administration posted a map to the White House’s official social media accounts highlighting the two routes tankers take to ferry U.S. liquified natural gas and oil out of the Gulf of Mexico, the Florida Strait and the Yucatán Channel. theoretically vulnerable to the same strategy Iran has employed to choke off traffic through the Strait of Hormuz.",
+      "signal": "",
+      "estimated_read_minutes": 15,
+      "fetched_at": "2026-12-31T07:00:07.226468+00:00"
+    },
+    {
+      "id": "589995ca5b863638",
+      "title": "Shift Key Classic: The Year of the Super El Niño",
+      "url": "https://heatmap.news/podcast/shift-key-classic-171-el-nino",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-30T10:10:06+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "I caught up with him on Tuesday morning to get his view on whether Cuba posed a real threat, what really motivated the Trump administration, and what lies beyond the fog of war. This interview has been edited and condensed for clarity and length. What do you see as the main motivator for the Trump administration?",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2026-12-31T07:00:06.666460+00:00"
+    },
     {
       "id": "9d0ebf5dd8f721e9",
       "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
@@ -7714,130 +7837,6 @@
       "signal": "",
       "estimated_read_minutes": 5,
       "fetched_at": "2026-10-17T04:47:09.947713+00:00"
-    },
-    {
-      "id": "5d14fcc11ae3e389",
-      "title": "This implant can restore sight for patients with macular degeneration",
-      "url": "https://www.technologyreview.com/2026/10/16/1145840/prima-implant-restores-sight-macular-degeneration-patients/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-16T09:00:00+00:00",
-      "sectors": [
-        "Climate",
-        "MedTech"
-      ],
-      "excerpt": "More than 5 million people around the world with age-related macular degeneration (AMD) experience atrophy in their retinas. And until now, no treatment could restore their vision. The PRIMA system, which was approved in Europe in July and is awaiting FDA clearance in the US, changes that.",
-      "signal": "",
-      "estimated_read_minutes": 3,
-      "fetched_at": "2026-10-17T04:47:09.171674+00:00"
-    },
-    {
-      "id": "1f4f0291f8277f6c",
-      "title": "The Download: failed social media bans, and extending pets’ lives",
-      "url": "https://www.technologyreview.com/2026/10/16/1146864/the-download-failed-social-media-bans-and-extending-pets-lives/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-16T12:10:00+00:00",
-      "sectors": [
-        "Climate",
-        "MedTech"
-      ],
-      "excerpt": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. —Michal Luria, Aliya Bhatia, and Danah Boyd\nSocial media bans are stacking up. In July, France joined Australia in restricting minors from accessing social media—barring children under 15 from major platforms, before the ban was blocked by the country’s top court on human rights grounds.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-17T04:47:08.561123+00:00"
-    },
-    {
-      "id": "d7f9dafe0b002b49",
-      "title": "Roundtables: A Conversation With the Creator of AI-Designed Viruses",
-      "url": "https://www.technologyreview.com/2026/10/16/1146224/roundtables-a-conversation-with-the-creator-of-ai-designed-viruses/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-16T18:00:00+00:00",
-      "sectors": [
-        "AI Infrastructure"
-      ],
-      "excerpt": "Available only for MIT Technology Review subscribers. Listen to the session or watch below\nCan AI design new life forms? In 2025, Stanford University PhD student Samuel King came up with a preliminary answer when he used a generative AI model to propose genetic blueprints for microscopic viruses.",
-      "signal": "",
-      "estimated_read_minutes": 2,
-      "fetched_at": "2026-10-17T04:47:07.946352+00:00"
-    },
-    {
-      "id": "08afa893e506a7b7",
-      "title": "Transcript: Should Climate Activists Keep Fighting Fossil Fuel Infrastructure?",
-      "url": "https://heatmap.news/podcast/shift-key-156-peter-erickson-transcript",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T09:00:05+00:00",
-      "sectors": [
-        "Defence",
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 67,
-      "fetched_at": "2026-10-17T04:47:06.327519+00:00"
-    },
-    {
-      "id": "501356ce88217044",
-      "title": "Should Climate Activists Keep Fighting Fossil Fuel Infrastructure?",
-      "url": "https://heatmap.news/podcast/shift-key-156-peter-erickson",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T09:00:05+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 67,
-      "fetched_at": "2026-10-17T04:47:05.343342+00:00"
-    },
-    {
-      "id": "9bfe1e17b6aa4c03",
-      "title": "The Amazon Is Burning as Another Bolsonaro Nears the Presidency",
-      "url": "https://heatmap.news/am/amazon-fires-election",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T12:11:34+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 70,
-      "fetched_at": "2026-10-17T04:47:04.704986+00:00"
-    },
-    {
-      "id": "2489eedd3c0f4b3a",
-      "title": "The Developer that Builds Local Support with ‘Right-sized’ Data Centers",
-      "url": "https://heatmap.news/plus/the-fight/qa/harmol-samra-host-digital",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T19:53:59+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "Log in\nTo continue reading, log in to your account. Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap.",
-      "signal": "",
-      "estimated_read_minutes": 23,
-      "fetched_at": "2026-10-17T04:47:03.548793+00:00"
-    },
-    {
-      "id": "4c0256ecc06e42c3",
-      "title": "Climate Races to Watch This November",
-      "url": "https://heatmap.news/politics/2026-midterm-races-to-watch",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-16T19:57:59+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 73,
-      "fetched_at": "2026-10-17T04:47:02.529979+00:00"
     }
   ]
 }
