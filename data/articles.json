@@ -1,6 +1,68 @@
 {
-  "last_updated": "2026-12-31T07:00:30.374251+00:00",
+  "last_updated": "2027-01-01T07:25:35.716294+00:00",
   "articles": [
+    {
+      "id": "162227bf2553824a",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-31T14:00:03+00:00",
+      "sectors": [
+        "Robotics",
+        "Climate",
+        "Semiconductors"
+      ],
+      "excerpt": "By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2027-01-01T07:25:14.961664+00:00"
+    },
+    {
+      "id": "b2042c14f6b7edc0",
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2026-12-31T19:00:02+00:00",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "excerpt": "The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS\nEMPLOYER:\nBank of America in Hopewell, N.J. JOB TITLE:\nVice president of global technology\nMEMBER GRADE:\nMember\nALMA MATERS:\nDrexel University, Philadelphia\nNational Technological University, Fort Collins, Colo.",
+      "signal": "",
+      "estimated_read_minutes": 11,
+      "fetched_at": "2027-01-01T07:25:14.382610+00:00"
+    },
+    {
+      "id": "3be0fbc4d3827562",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source_name": "MIT Technology Review",
+      "source_type": "publication",
+      "published_at": "2026-12-31T10:00:00+00:00",
+      "sectors": [
+        "Climate"
+      ],
+      "excerpt": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as it zips over Copenhagen’s inner harbor.",
+      "signal": "",
+      "estimated_read_minutes": 4,
+      "fetched_at": "2027-01-01T07:25:12.947595+00:00"
+    },
+    {
+      "id": "6f3d7863dceff07d",
+      "title": "The Year’s 7 Biggest Little Island Stories",
+      "url": "https://heatmap.news/climate/2026-islands",
+      "source_name": "Heatmap News",
+      "source_type": "newsletter",
+      "published_at": "2026-12-30T16:43:04+00:00",
+      "sectors": [
+        "Defence"
+      ],
+      "excerpt": "I caught up with him on Tuesday morning to get his view on whether Cuba posed a real threat, what really motivated the Trump administration, and what lies beyond the fog of war. This interview has been edited and condensed for clarity and length. What do you see as the main motivator for the Trump administration?",
+      "signal": "",
+      "estimated_read_minutes": 14,
+      "fetched_at": "2027-01-01T07:25:11.293574+00:00"
+    },
     {
       "id": "640ce6d647bc0db8",
       "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -7771,72 +7833,6 @@
       "signal": "",
       "estimated_read_minutes": 7,
       "fetched_at": "2026-10-18T04:53:42.151283+00:00"
-    },
-    {
-      "id": "b7fac977dd746229",
-      "title": "Reading List 10/17/26",
-      "url": "https://www.construction-physics.com/p/reading-list-101726",
-      "source_name": "Construction Physics",
-      "source_type": "substack",
-      "published_at": "2026-10-17T12:03:37+00:00",
-      "sectors": [
-        "Robotics",
-        "Climate",
-        "AI Infrastructure",
-        "Semiconductors"
-      ],
-      "excerpt": "This week we look at Icon’s fundraising, employment in China’s solar industry, grid-scale battery reliability, Tesla’s flying roadster, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. Housekeeping items this week:\nI was on MTS Live talking about robots, prefabricated construction, and other things.",
-      "signal": "",
-      "estimated_read_minutes": 4,
-      "fetched_at": "2026-10-18T04:53:39.364050+00:00"
-    },
-    {
-      "id": "244d31d329aba9fa",
-      "title": "Scimplify Raises 25 Million Powering Indias 1 Trillion Materials Decade",
-      "url": "https://3one4capital.com/blogs/scimplify-raises-25-million-powering-indias-1-trillion-materials-decade",
-      "source_name": "3one4 Capital",
-      "source_type": "blog",
-      "published_at": "2026-10-17T04:47:16.444973+00:00",
-      "sectors": [
-        "Defence",
-        "Semiconductors"
-      ],
-      "excerpt": "Now, India's $1 trillion materials decade has begun as the nation transitions from importing core formulations to manufacturing them at global scale. Co-founded in 2023 by Sachin Santhosh, Salil Srivastava, Dheeraj Dhingra, and Hersh Manek, Scimplify was built to lead this structural shift, unifying R&D, process engineering, and distributed manufacturing into a single science-first operating system. The platform has now raised $25 million in a strategic funding round led by Hitachi Ventures, with participation from Teknor Apex, Henkel, a leading Japanese chemical enterprise, Accel, Bertelsmann India Investments, Omnivore, and 3one4 Capital.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-17T04:47:16.445757+00:00"
-    },
-    {
-      "id": "870805f422bc5e88",
-      "title": "Simulation App Speeds Up Electric Truck Battery Design",
-      "url": "https://spectrum.ieee.org/electric-truck-battery-design-simulation",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-16T16:49:18+00:00",
-      "sectors": [
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "These days, no one blinks an eye at two-day, one-day, and even same-day package deliveries. Despite the plethora of localized fulfillment and distribution centers that have cropped up to meet the demand, delivery trucks still need to make considerably long drives, often over highways. To reduce fuel and maintenance costs as well as carbon emissions, companies are investing in electric trucks for their delivery fleets.",
-      "signal": "",
-      "estimated_read_minutes": 6,
-      "fetched_at": "2026-10-17T04:47:11.233077+00:00"
-    },
-    {
-      "id": "71a989bb39cdf906",
-      "title": "Can’t bear to say goodbye to your pet? Biotech’s got you covered.",
-      "url": "https://www.technologyreview.com/2026/10/16/1146766/pet-biotech-longevity-cloning-cryonics/",
-      "source_name": "MIT Technology Review",
-      "source_type": "publication",
-      "published_at": "2026-10-16T09:00:00+00:00",
-      "sectors": [
-        "Defence",
-        "MedTech"
-      ],
-      "excerpt": "I don’t remember much about Peppy, my first and only pet cat. I can conjure the sensation of stroking her while she purred, recall how she used to get stuck in trees (just like in cartoons!), and chuckle about the time she pooed in my baby sister’s cot. What I do vividly remember, though, is the day she went missing.",
-      "signal": "",
-      "estimated_read_minutes": 5,
-      "fetched_at": "2026-10-17T04:47:09.947713+00:00"
     }
   ]
 }
