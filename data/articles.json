@@ -1,6 +1,37 @@
 {
-  "last_updated": "2027-01-01T07:25:35.716294+00:00",
+  "last_updated": "2027-01-02T06:54:52.713338+00:00",
   "articles": [
+    {
+      "id": "0abcbc34506f020f",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source_name": "IEEE Spectrum",
+      "source_type": "publication",
+      "published_at": "2027-01-01T14:00:02+00:00",
+      "sectors": [
+        "Climate",
+        "Semiconductors"
+      ],
+      "excerpt": "and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you correct for purchasing power parity (PPP). China spent US $859 billion while the U.S.",
+      "signal": "",
+      "estimated_read_minutes": 3,
+      "fetched_at": "2027-01-02T06:54:34.996466+00:00"
+    },
+    {
+      "id": "68633fd176fd84c0",
+      "title": "Weekly Dose of Optimism #226",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+      "source_name": "Not Boring",
+      "source_type": "substack",
+      "published_at": "2027-01-01T13:58:40+00:00",
+      "sectors": [
+        "MedTech"
+      ],
+      "excerpt": "We finally have a slow week (which in 2026 means just the biggest week in the history of mathematics)! We’ll keep it tight, focus on the 2026 in Optimism video, and let you get back to sleep. Thank you all for letting me do the greatest job in the universe.",
+      "signal": "",
+      "estimated_read_minutes": 8,
+      "fetched_at": "2027-01-02T06:54:31.165908+00:00"
+    },
     {
       "id": "162227bf2553824a",
       "title": "Here’s to a Year of Innovating Interestingly",
@@ -7801,38 +7832,6 @@
       "signal": "",
       "estimated_read_minutes": 22,
       "fetched_at": "2026-10-20T05:05:13.868594+00:00"
-    },
-    {
-      "id": "5195c45917929073",
-      "title": "China’s Thriving New Energy Exports",
-      "url": "https://heatmap.news/daily/china-export-boom",
-      "source_name": "Heatmap News",
-      "source_type": "newsletter",
-      "published_at": "2026-10-20T00:49:08+00:00",
-      "sectors": [
-        "Climate"
-      ],
-      "excerpt": "Create a Free Account\nTo unlock more free articles, please create a free account. By continuing, you agree to the Terms of Service and acknowledge our Privacy Policy\nWelcome to Heatmap\nThank you for registering with Heatmap. Climate change is one of the greatest challenges of our lives, a force reshaping our economy, our politics, and our culture.",
-      "signal": "",
-      "estimated_read_minutes": 24,
-      "fetched_at": "2026-10-20T05:05:13.205897+00:00"
-    },
-    {
-      "id": "33216f8cfc712848",
-      "title": "This Hidden Device Could Free Up Gigawatts of Grid Power",
-      "url": "https://spectrum.ieee.org/variable-frequency-drives",
-      "source_name": "IEEE Spectrum",
-      "source_type": "publication",
-      "published_at": "2026-10-17T13:00:02+00:00",
-      "sectors": [
-        "Defence",
-        "Climate",
-        "AI Infrastructure"
-      ],
-      "excerpt": "America’s energy supply crunch is driving a surge of federal and private investment in new electricity generation — from polluting gas turbines to cleaner developments like solar farms and geothermal plants. But gigawatts of power are already available for the taking across the U.S. economy in the form of wasted energy from an unexpected source: motors.",
-      "signal": "",
-      "estimated_read_minutes": 7,
-      "fetched_at": "2026-10-18T04:53:42.151283+00:00"
     }
   ]
 }

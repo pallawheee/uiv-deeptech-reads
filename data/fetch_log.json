@@ -3,17 +3,6 @@
     "url": "https://event.on24.com/wcc/r/5510255/64A1C3695631E727E756BFCA0490437A?utm_source=IEEE",
     "source": "IEEE Spectrum",
     "reason": "scrape_failed",
-    "timestamp": "2026-10-10T06:09:38.649512+00:00"
-  },
-  {
-    "source": "Stellaris",
-    "reason": "scrape_index_returned_no_links",
-    "timestamp": "2026-10-10T06:09:49.780732+00:00"
-  },
-  {
-    "url": "https://event.on24.com/wcc/r/5510255/64A1C3695631E727E756BFCA0490437A?utm_source=IEEE",
-    "source": "IEEE Spectrum",
-    "reason": "scrape_failed",
     "timestamp": "2026-10-11T06:07:10.437352+00:00"
   },
   {
@@ -515,5 +504,16 @@
     "source": "Stellaris",
     "reason": "scrape_index_returned_no_links",
     "timestamp": "2027-01-01T07:25:18.877303+00:00"
+  },
+  {
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "source": "MIT Technology Review",
+    "reason": "scrape_failed",
+    "timestamp": "2027-01-02T06:54:34.458948+00:00"
+  },
+  {
+    "source": "Stellaris",
+    "reason": "scrape_index_returned_no_links",
+    "timestamp": "2027-01-02T06:54:40.145277+00:00"
   }
 ]
